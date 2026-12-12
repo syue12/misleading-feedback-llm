@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.lock
+
+# rebuilt by `python -m src.report`
+outputs/*/figures/
+outputs/*/cases/
+outputs/*/SUMMARY.md
+outputs/*/checks.txt
+outputs/*/contract_disagreements.csv
+outputs/*/tables/*.md
+outputs/slides/
+outputs/_test_*/

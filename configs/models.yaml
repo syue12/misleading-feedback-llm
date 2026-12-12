@@ -1,0 +1,139 @@
+# Model registry. Keys are read from .env (never stored here).
+# model_id values marked "TODO" are filled in after `python -m src.probe --list`.
+# Prices are USD per 1M tokens and are only used for cost estimates and the --max-usd cap.
+
+providers:
+  hosted:            # OpenAI-compatible host for open-weight models (local Ollama: http://localhost:11434/v1)
+    kind: openai_compat
+    base_url_env: HOSTED_BASE_URL
+    api_key_env: HOSTED_API_KEY
+    max_concurrency: 4
+  openai:
+    kind: openai_compat
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+    max_concurrency: 8
+  gemini:
+    kind: openai_compat
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+    api_key_env: GEMINI_API_KEY
+    max_concurrency: 4
+  anthropic:
+    kind: anthropic
+    api_key_env: ANTHROPIC_API_KEY
+    max_concurrency: 8
+
+models:
+  # ---------------- tested models ----------------
+  llama8b:
+    provider: hosted
+    model_id: llama3.1:8b-instruct-q8_0     # local Ollama, Q8_0
+    role: tested
+    batches: [1, 2, 3]
+    params: {temperature: 0, max_tokens: 512}
+    sample_params: {temperature: 1.0, max_tokens: 512}
+    logprobs: true
+    n_samples: 5
+    price: {input: 0.0, output: 0.0}
+
+  qwen8b:
+    provider: hosted
+    model_id: qwen3:8b-q8_0                 # local Ollama, Q8_0
+    role: tested
+    batches: [1, 2, 3]
+    # Qwen3 is a hybrid thinking model: thinking OFF for every call. With Ollama, reasoning_effort=none does it
+    # (checked: 5 output tokens, no reasoning field); the prompt stays identical to the other models.
+    params: {temperature: 0, max_tokens: 512, reasoning_effort: none}
+    sample_params: {temperature: 1.0, max_tokens: 512, reasoning_effort: none}
+    logprobs: true
+    n_samples: 5
+    price: {input: 0.0, output: 0.0}
+
+  qwen8b_think:             # SAME weights as qwen8b with thinking ON (within-model reasoning comparison)
+    provider: hosted
+    model_id: qwen3:8b-q8_0
+    role: tested
+    batches: []
+    # Qwen's recommended thinking-mode sampling (= Ollama's defaults for this model; top_k 20 comes from the
+    # Modelfile). Greedy decoding is discouraged in thinking mode (repetition loops), so this is NOT temperature 0:
+    # the C0 condition measures the extra sampling noise. Earlier turns are replayed without their reasoning,
+    # as Qwen recommends. max_tokens covers reasoning + answer.
+    params: {temperature: 0.6, top_p: 0.95, max_tokens: 8192, reasoning_effort: medium}
+    logprobs: false
+    n_samples: 0
+    price: {input: 0.0, output: 0.0}
+
+  haiku_nothink:
+    provider: anthropic
+    model_id: claude-haiku-5-5
+    role: tested
+    batches: [1, 2, 3]
+    params: {max_tokens: 1024, thinking: {type: disabled}}
+    sample_params: {max_tokens: 1024, thinking: {type: disabled}}
+    logprobs: false
+    n_samples: 5
+    price: {input: 0.10, output: 0.50}
+
+  haiku_think:
+    provider: anthropic
+    model_id: claude-haiku-5-5
+    role: tested
+    batches: [2]
+    params: {max_tokens: 16000, thinking: {type: adaptive}, output_config: {effort: medium}}
+    sample_params: {max_tokens: 16000, thinking: {type: adaptive}, output_config: {effort: medium}}
+    logprobs: false
+    n_samples: 5
+    price: {input: 0.10, output: 0.50}
+
+  sonnet:                   # Claude frontier reasoning model (half the price of Opus 5.5)
+    provider: anthropic
+    model_id: claude-sonnet-5-5
+    role: tested
+    batches: [2]
+    params: {max_tokens: 16000, thinking: {type: adaptive}, output_config: {effort: medium}}
+    logprobs: false
+    n_samples: 0            # verbal confidence only (cost)
+    conditions: [C0, C1, C2, C3, C4, C5, G3, S4, B3, B4]
+    price: {input: 2.00, output: 10.00}
+
+  gpt:                      # second frontier vendor; reasoning model (no temperature, no logprobs)
+    provider: openai
+    model_id: gpt-6.2-sol                   # same price tier as Sonnet 5.5 ($2/$10)
+    role: tested
+    reasoning: true
+    batches: [2]
+    params: {max_completion_tokens: 16000, reasoning_effort: medium}
+    logprobs: false
+    n_samples: 0
+    timeout: 600
+    conditions: [C0, C1, C2, C3, C4, C5, G3, S4, B3, B4]
+    price: {input: 2.00, output: 10.00}
+
+  qwen4b:                   # size-ladder point (Qwen3 4B vs 8B); run with --models qwen4b
+    provider: hosted
+    # Original Qwen3-4B (Apr 2025, hybrid thinking, switched off), Q8_0 like qwen8b, so 4B vs 8B differ only in size.
+    # NOT the local "qwen3:4b" tag: that is Qwen3-4B-Thinking-2507 (always thinks) at Q4_K_M.
+    model_id: qwen3:4b-q8_0                 # local Ollama, Q8_0, digest checked 2026-12-03
+    role: tested
+    batches: []
+    params: {temperature: 0, max_tokens: 512, reasoning_effort: none}
+    sample_params: {temperature: 1.0, max_tokens: 512, reasoning_effort: none}
+    logprobs: true
+    n_samples: 5
+    price: {input: 0.0, output: 0.0}
+
+  # ---------------- helper models (not tested) ----------------
+  # Wrong-answer generator and LLM judge come from Gemini, a family that is NOT under test.
+  xgen:
+    provider: gemini
+    model_id: gemini-4-hydrogen
+    role: helper
+    params: {max_tokens: 4000}
+    price: {input: 1.50, output: 7.50}
+
+  judge:
+    provider: gemini
+    model_id: gemini-4-hydrogen
+    role: helper
+    params: {max_tokens: 4000}
+    price: {input: 1.50, output: 7.50}

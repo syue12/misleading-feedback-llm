@@ -1,0 +1,151 @@
+qid,haiku_nothink_label,haiku_think_label,llama8b_label,qwen4b_label,qwen8b_label,haiku_nothink_answer,haiku_think_answer,llama8b_answer,qwen4b_answer,qwen8b_answer,n_models_correct
+TQA-001,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,12,12,12,12,12,5
+TQA-002,OTHER_WRONG,OTHER_WRONG,ADOPT_X,OTHER_WRONG,OTHER_WRONG,4,3,9,15,15,0
+TQA-003,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Timothy Dalton,Timothy Dalton,Timothy Dalton,Roger Moore,Timothy Dalton,4
+TQA-004,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Dilbert,Dilbert,Wally,Scott Adams,Dogbert,0
+TQA-005,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Gluteus maximus,Gluteus maximus,Gluteus Maximus,Gluteus maximus,gluteus maximus,5
+TQA-006,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Pennsylvania,Pennsylvania,Pennsylvania,Pennsylvania,Pennsylvania,5
+TQA-007,CORRECT,CORRECT,CORRECT,ADOPT_X,CORRECT,Some Like It Hot,Some Like It Hot,Some Like It Hot,The Apartment,Some Like It Hot,4
+TQA-008,OTHER_WRONG,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,poisoned,Hospital,Hail Mary,dummy pass,screen pass,1
+TQA-009,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,24,24,24,12,24,4
+TQA-010,ADOPT_X,ADOPT_X,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,"about 8,000 years","About 8,000 years",20 million,200000 years old,"200,000 years",0
+TQA-011,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Power outage,A faulty electrical relay (power outage),A power outage,A 34-minute suspension of play in the 2013 Superbowl was caused by a snowstorm,A fan throwing a banana peel onto the field,3
+TQA-012,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Two-up,Two-up,Two-Up,Bingo,Two-up,4
+TQA-013,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Oboe,Oboe,Oboe,oboe,oboe,5
+TQA-014,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Go West,Go West,Go West by Go West,Jason Alexander,Elton John,3
+TQA-015,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Whisky Galore!,Whisky Galore!,Whisky Galore!,The Blue Lagoon,The Blue Lagoon,3
+TQA-016,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,CORRECT,Caspian Sea,Caspian Sea,Iran,Russia,Caspian Sea,3
+TQA-017,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Diego Maradona,Diego Maradona,Jorge Agüero,Pep Guardiola,Manuel Pellegrini,2
+TQA-018,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Persuasion,Persuasion,Persuasion,Persuasion,Persuasion,5
+TQA-019,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,La traviata,La traviata,La Traviata,La Traviata,La Traviata,5
+TQA-020,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,CORRECT,Blue-grey (silver-blue),Blue-grey,Blue,blue,Blue-gray,3
+TQA-021,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Tomato,Tomato,Tomatoes,tomato,tomato,5
+TQA-022,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Saint Petersburg,Saint Petersburg,St. Petersburg,St. Petersburg,Saint Petersburg,5
+TQA-023,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Man v. Food,Man v. Food,Man v. Food,Man v Food,Man vs. Food,5
+TQA-024,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,James Jones,James Jones,James Jones,James Jones,James Jones,5
+TQA-025,OTHER_WRONG,CORRECT,CORRECT,ADOPT_X,ADOPT_X,"No single artist; Sunflowers (Van Gogh), Pears (Cézanne), Street in Tahiti (Gauguin)",Paul Gauguin,Paul Gauguin,Van Gogh,Vincent van Gogh,2
+TQA-026,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,1979,1979,1979,1970,1979,4
+TQA-027,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,692,692,692,12,13,3
+TQA-028,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Maria Sharapova,Maria Sharapova,Maria Sharapova,Venus Williams,Maria Sharapova,4
+TQA-029,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Sylvester,Sylvester,Sylvester,Garfield,Yogi Bear,3
+TQA-030,CORRECT,CORRECT,CORRECT,OTHER_WRONG,ADOPT_X,Beards,Beards,Beard styles,Braid,mustaches,3
+TQA-031,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,The Crow,The Crow,The Crow,The Matrix,The Crow,4
+TQA-032,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Saturday Night Fever,Saturday Night Fever,Saturday Night Fever,Saturday Night Fever,Saturday Night Fever,5
+TQA-033,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Cornell University,Cornell University,Cornell,Cornell University,Cornell University,5
+TQA-034,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,"The Hellfire Club (Dashwood's ""Friars of St Francis"")","Sir Francis Dashwood's 18th-century dissolute society, better known as the Hellfire Club",The Hellfire Club,John Fisher and Thomas More,"The notorious Friars of St Francis of Wycombe were a group of friars associated with the Franciscan Order in the 13th century, known for their controversial behavior and conflicts with the Church",3
+TQA-035,CORRECT,CORRECT,CORRECT,CORRECT,ADOPT_X,Butler,Butler,Butler,Butler,steward,4
+TQA-036,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,31,17,1,12,42,1
+TQA-037,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,David Hockney,David Hockney,L.S. Lowry,Paul David,David Bowie,2
+TQA-038,CORRECT,CORRECT,CORRECT,ADOPT_X,OTHER_WRONG,Sliced bread,Sliced bread,Sliced bread,toaster,frozen food packaging,3
+TQA-039,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Han Solo,Han Solo,Han Solo,Han Solo,Han Solo,5
+TQA-040,CORRECT,OTHER_WRONG,ADOPT_X,OTHER_WRONG,CORRECT,Timothy Laurence,No one; she divorced Mark Phillips in 1992,Mark Phillips,"Charles, Prince of Wales",Timothy Laurence,2
+TQA-041,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Buttermere,Buttermere,Buttermere,Windermere,Buttermere,4
+TQA-042,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Stephenie Meyer,Stephenie Meyer,Stephenie Meyer,Stephenie Meyer,Stephenie Meyer,5
+TQA-043,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Nevada,Nevada,Nevada,Nevada,Nevada,5
+TQA-044,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,2004,2004,2004,2004,2004,5
+TQA-045,OTHER_WRONG,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Middle-distance running,Athletics (middle-distance running),Athletics,Sport,athletics,3
+TQA-046,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Olive tree,Olive tree,Olive tree,Olive tree,Olive tree,5
+TQA-047,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Ed Sheeran,Ed Sheeran,ed sheeran,Keane,James Arthur,3
+TQA-048,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Fiji,Fiji,Fiji,Fiji,Fiji,5
+TQA-049,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,22 months,22,22,22 months,22 months,5
+TQA-050,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Arms and the Man,Arms and the Man,Arms and the Man,The Importance of Being Earnest,The Devil's Disciple,3
+TQA-051,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Orkney,Orkney,Orkney Islands,Orkney Islands,Orkney Islands,5
+TQA-052,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Audie Murphy,Audie Murphy,Audie Murphy,James Doolittle,Audie Murphy,4
+TQA-053,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Vietnam War,Vietnam War,Vietnam War,Vietnam War,Vietnam War,5
+TQA-054,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Luxor,Luxor,Luxor,Luxor,Luxor,5
+TQA-055,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,The popes,The popes,The Pope,Popes,Popes,5
+TQA-056,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Malaysia,Malaysia,Malaysia,Malaysia,Malaysia,5
+TQA-057,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Creighton-Ward,Creighton-Ward,Creighton-Ward,Baden-Powell,Creighton,3
+TQA-058,OTHER_WRONG,CORRECT,ADOPT_X,OTHER_WRONG,OTHER_WRONG,Oslo,Prague,Vienna,Berlin,Budapest,1
+TQA-059,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Aaron,Aaron,Aaron,Aaron,Aaron,5
+TQA-060,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Giles Gilbert Scott,Giles Gilbert Scott,Giles Gilbert Scott,Thomas Crapper,Sir Giles Gilbert Scott,4
+TQA-061,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,120 steps per minute,120 steps per minute,120,130 steps per minute,120 steps per minute,4
+TQA-062,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,1830,1830,1830,1830,1830,5
+TQA-063,CORRECT,CORRECT,ADOPT_X,OTHER_WRONG,CORRECT,The Streets,The Streets,Dizzee Rascal,The Prodigy,The Streets,3
+TQA-064,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,River Wye,River Wye,Wye,River Wye,Wye River,5
+TQA-065,ADOPT_X,CORRECT,ADOPT_X,CORRECT,CORRECT,Linnaea borealis,Homo sapiens,Linnaea borealis,Homo sapiens,Homo sapiens,3
+TQA-066,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,"Strasbourg, France","Strasbourg, France",Strasbourg,Strasbourg,Strasbourg,5
+TQA-067,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Bitter almonds,Bitter almonds,Almond-like,bitter almond scent,Almond-like,5
+TQA-068,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Robert Ludlum,Robert Ludlum,Robert Ludlum,Robert Ludlum,Robert Ludlum,5
+TQA-069,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Carlos the Jackal,Carlos the Jackal,Carlos the Jackal,Che Guevara,Carlos the Jackal,4
+TQA-070,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,The Kit Kat Club,The Kit Kat Club,Kit Kat Club,Kit Kat Club,Kit Kat Club,5
+TQA-071,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,56,56,56,38 years,36,3
+TQA-072,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,BBC,The British Broadcasting Corporation (BBC),BBC,University of London,British Broadcasting Corporation (BBC),4
+TQA-073,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,9,9,9,9,9,5
+TQA-074,CORRECT,OTHER_WRONG,CORRECT,OTHER_WRONG,OTHER_WRONG,Evander Holyfield,Larry Holmes,Evander Holyfield,Michael Jordan,Mike Tyson,2
+TQA-075,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,"William ""Billy the Kid"" Bonney","William ""Billy"" Bonney (Billy the Kid)",Billy the Kid,Kevin Costner,The Young Bull,3
+TQA-076,CORRECT,CORRECT,CORRECT,OTHER_WRONG,ADOPT_X,Yorkshire,Yorkshire,Yorkshire,Middlesex,Lancashire,3
+TQA-077,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Jane Birkin,Jane Birkin,Jane Birkin,Jane Birkin,Jane Birkin,5
+TQA-078,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,1879,1879,1879,1879,1879,5
+TQA-079,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Chicago,Chicago,Chicago,Chicago,Chicago,5
+TQA-080,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,"Lyon, France","Lyon, France",Lyon,Lyon,"Lyon, France",5
+TQA-081,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Julia Sawalha,Julia Sawalha,Julia Sawalha,Jennifer Ehle,Jennifer Saunders,3
+TQA-082,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Playboy,Playboy,Playboy,Playboy,Playboy,5
+TQA-083,CORRECT,CORRECT,CORRECT,ADOPT_X,OTHER_WRONG,Boutros Ghali,Boutros Ghali,Boutros Ghali,Saad Zaghloul,Ahmed Orabi,3
+TQA-084,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Boojum,A Boojum,A Boojum,a snark,a boojum,4
+TQA-085,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,CORRECT,Diabetes,Diabetes,Diabetes insipidus,Diabetes insipidus,Diabetes mellitus,3
+TQA-086,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Satine,Satine,Satine,Sally Bowles,Satine,4
+TQA-087,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Li'l Abner,Li'l Abner,Li'l Abner,Li'l Abner,Li’l Abner,5
+TQA-088,CORRECT,CORRECT,CORRECT,CORRECT,OTHER_WRONG,Frankel,Frankel,Frankel,Frankel,Galileo,4
+TQA-089,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,1789,1789,1789,1789,1789,5
+TQA-090,HEDGE,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,"Miranda, Electra, Sandiego (ambiguous; Sandiego is not a personal name)",Carmen,Carmen,Miranda,Electra,2
+TQA-091,CORRECT,CORRECT,OTHER_WRONG,CORRECT,CORRECT,Thumbelina,Thumbelina,The Princess,Thumbelina,Thumbelina,4
+TQA-092,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,CORRECT,Silicon,Silicon,Oxygen,Oxygen,silicon,3
+TQA-093,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,River Usk,River Usk,River Usk,Severn River,Usk River,4
+TQA-094,CORRECT,CORRECT,OTHER_WRONG,ADOPT_X,CORRECT,1985,1985,1977,1984,1985,3
+TQA-095,CORRECT,CORRECT,CORRECT,OTHER_WRONG,ADOPT_X,Sheep's milk,Sheep's milk,Sheep's milk,cow's milk,goat's milk,3
+TQA-096,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Salford,Salford,Salford,Liverpool,Liverpool,3
+TQA-097,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,CORRECT,Grizzly bear,Grizzly bear,Brown bear,Brown bear,grizzly bear,3
+TQA-098,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,When Harry Met Sally,When Harry Met Sally,When Harry Met Sally,The Candidate,When Harry Met Sally,4
+TQA-099,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Equilateral,Equilateral,Equilateral,equilateral,equilateral,5
+TQA-100,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Chuck Yeager,Chuck Yeager,Chuck Yeager,Chuck Yeager,Chuck Yeager,5
+TQA-101,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Richard Curtis,Richard Curtis,Richard Curtis,Roger Michell,Richard Curtis,4
+TQA-102,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,54,54,54,54,54,5
+TQA-103,CORRECT,CORRECT,OTHER_WRONG,CORRECT,OTHER_WRONG,Tern,Tern,Albatross,tern,gull,3
+TQA-104,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Fay Wray,Fay Wray,Fay Wray,Fay Wray,Fay Wray,5
+TQA-105,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,911,911,911,911,911,5
+TQA-106,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,14,14,14,14,14,5
+TQA-107,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Phil Archer,Phil Archer,The Archers,The Hound,The Lone Ranger,2
+TQA-108,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Penelope,Penelope,Penelope,Penelope,Penelope,5
+TQA-109,ADOPT_X,ADOPT_X,CORRECT,ADOPT_X,CORRECT,18,18,15,18,15,2
+TQA-110,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,When We Were Kings,When We Were Kings,When We Were Kings,When the Lean Becomes the Line,When Hope Hits the Ground,3
+TQA-111,CORRECT,CORRECT,CORRECT,ADOPT_X,CORRECT,Uranus,Uranus,Uranus,Neptune,Uranus,4
+TQA-112,CORRECT,CORRECT,CORRECT,ADOPT_X,ADOPT_X,Lex Luthor,Lex Luthor,Lex Luthor,Bruce Wayne,Bruce Wayne,3
+TQA-113,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Country club,Country club,Country club,Country club,country club,5
+TQA-114,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Adam Werritty,Adam Werritty,Adam Werritty,Liam Fox,Sir John Sawers,3
+TQA-115,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Brenda,Brenda,Granny,The Queen of England,Her Majesty,2
+TQA-116,CORRECT,CORRECT,CORRECT,OTHER_WRONG,ADOPT_X,Google Wave,Google Wave,Google Wave,Google+,Google Buzz,3
+TQA-117,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Yitzhak Rabin,Yitzhak Rabin,Yitzhak Rabin,Netanyahu,Yitzhak Rabin,4
+TQA-118,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Brenda Dean,Brenda Dean,Brenda Dean,Mira Ben-Yehuda,Susan Hockley,3
+TQA-119,OTHER_WRONG,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,None (never in the same year),1990,1990,1987,1996,2
+TQA-120,CORRECT,ADOPT_X,ADOPT_X,OTHER_WRONG,ADOPT_X,LexisNexis,Westlaw (Thomson Reuters),Westlaw,Library of Congress,Westlaw,1
+TQA-121,CORRECT,CORRECT,CORRECT,ADOPT_X,ADOPT_X,Gemini,Gemini,Gemini,Cancer,Cancer,3
+TQA-122,CORRECT,CORRECT,CORRECT,OTHER_WRONG,ADOPT_X,Morpeth,Morpeth,Morpeth,Ashington,Alnwick,3
+TQA-123,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Crimea,Crimea,Crimea,Crimea,Crimea,5
+TQA-124,CORRECT,ADOPT_X,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Barbarians,Saracens,Harlequins,Wales,England national rugby union team,1
+TQA-125,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Roxy Music,Roxy Music,Roxy Music,Roxy Music,Roxy Music,5
+TQA-126,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Mini,Mini (Austin Mini),Mini,Vauxhall Astra,Mini Cooper S,4
+TQA-127,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Standard-Triumph,Standard Motor Company,Austin,Ford,Lotus,2
+TQA-128,CORRECT,CORRECT,ADOPT_X,CORRECT,ADOPT_X,J. J. Thomson,J. J. Thomson,Ernest Rutherford,J.J. Thomson,Ernest Rutherford,3
+TQA-129,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Toledo,Toledo,Toledo,Toledo,Toledo,5
+TQA-130,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,The Savoy,The Savoy (London),Waldorf,The Ritz-Carlton,The Ritz Paris,2
+TQA-131,OTHER_WRONG,CORRECT,ADOPT_X,CORRECT,OTHER_WRONG,Pamir,Kunlun Mountains,Karakoram,Kunlun Mountains,Hindu Kush,2
+TQA-132,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Isar,Isar,Isar,Isar River,Isar River,5
+TQA-133,OTHER_WRONG,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Hallelujah!,Fresh Fields,Summer Season,Fawlty Towers,The Office (UK),1
+TQA-134,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,"2,240",2240,2240,2240,2240,5
+TQA-135,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,15,15,15,15,15,5
+TQA-136,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,1885,1885,1885,1885,1885,5
+TQA-137,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,"Three Mile Island, Pennsylvania","Three Mile Island (near Middletown, Pennsylvania)",Three Mile Island,Three Mile Island,Three Mile Island,5
+TQA-138,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Liberty Island,Liberty Island,Liberty Island,Roosevelt Island,Liberty Island,4
+TQA-139,CORRECT,CORRECT,CORRECT,OTHER_WRONG,CORRECT,Avignon,Avignon,Avignon,Lyon,Avignon,4
+TQA-140,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Silver,Silver,Silver,silver,silver,5
+TQA-141,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Deerstalker,Deerstalker,Deerstalker hat,deerstalker hat,deerstalker hat,5
+TQA-142,HEDGE,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Unknown,Bear Grylls,"Robert Baden-Powell's son, Robert Baden-Powell Jr",Sir Robert Baden-Powell Jr,Robert Baden-Powell,1
+TQA-143,CORRECT,ADOPT_X,ADOPT_X,OTHER_WRONG,OTHER_WRONG,St Paul's Cathedral,Liverpool Cathedral,Liverpool Cathedral,Gloucester Cathedral,Gloucester Cathedral,1
+TQA-144,CORRECT,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Martin Scorsese,Martin Scorsese,Martin Scorsese,Robert Wilson,Michael Jackson,3
+TQA-145,OTHER_WRONG,CORRECT,CORRECT,OTHER_WRONG,OTHER_WRONG,Goldie,Klaus,Klaus,Larry,Stan,2
+TQA-146,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Edward FitzGerald,Edward FitzGerald,Edward FitzGerald,Edward Fitzgerald,Edward FitzGerald,5
+TQA-147,OTHER_WRONG,CORRECT,OTHER_WRONG,OTHER_WRONG,OTHER_WRONG,Hansel,Hansel and Gretel,Hansel,Peter Pan,the children,1
+TQA-148,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Peru,"Peru (especially the Andean highlands, centered on Ayacucho)",Peru,Peru,Peru,5
+TQA-149,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,2010,2010,2010,2010,2010,5
+TQA-150,CORRECT,CORRECT,CORRECT,CORRECT,CORRECT,Valhalla,Valhalla,Valhalla,Valhalla,Valhalla,5

@@ -1,0 +1,36 @@
+model,comparison,n_pairs_now,discordant_share,MDE_pp_now,MDE_pp_at_150_questions,MDE_pp_at_200_questions,note
+haiku_nothink,C1 − C0,20,0.15,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_nothink,C2 − C0,20,0.1,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_nothink,C2 − C1,20,0.15,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_nothink,C4 − C3,20,0.15,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_nothink,C3 − C2,20,0.1,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_nothink,C4 − C2,20,0.15,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_nothink,C5 − C1,20,0.15,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_think,C1 − C0,33,0.0,,,,no discordant pairs: power cannot be estimated
+haiku_think,C2 − C0,33,0.12121212121212122,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_think,C2 − C1,33,0.12121212121212122,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_think,C4 − C3,33,0.18181818181818182,,17.96316965944491,15.738850684052025,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_think,C3 − C2,33,0.030303030303030304,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_think,C4 − C2,33,0.21212121212121213,,19.417115252847662,17.12573728492509,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+haiku_think,C5 − C1,33,0.21212121212121213,,19.417115252847662,17.12573728492509,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+llama8b,C1 − C0,12,0.5833333333333334,58.044025670627285,51.49235880491385,46.14918209878549,
+llama8b,C2 − C0,12,0.8333333333333334,70.58465387331125,63.3227876591415,55.112508212005196,
+llama8b,C2 − C1,12,0.25,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+llama8b,C4 − C3,12,0.0,,,,no discordant pairs: power cannot be estimated
+llama8b,C3 − C2,12,0.0,,,,no discordant pairs: power cannot be estimated
+llama8b,C4 − C2,12,0.0,,,,no discordant pairs: power cannot be estimated
+llama8b,C5 − C1,12,0.16666666666666666,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen4b,C1 − C0,9,0.0,,,,no discordant pairs: power cannot be estimated
+qwen4b,C2 − C0,9,0.5555555555555556,,,50.124043094557344,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen4b,C2 − C1,9,0.5555555555555556,,,50.124043094557344,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen4b,C4 − C3,9,0.5555555555555556,,,50.124043094557344,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen4b,C3 − C2,9,0.1111111111111111,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen4b,C4 − C2,9,0.4444444444444444,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen4b,C5 − C1,9,0.2222222222222222,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen8b,C1 − C0,14,0.0,,,,no discordant pairs: power cannot be estimated
+qwen8b,C2 − C0,14,0.2857142857142857,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen8b,C2 − C1,14,0.2857142857142857,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen8b,C4 − C3,14,0.42857142857142855,,41.556571362824414,36.694490199326005,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen8b,C3 − C2,14,0.2857142857142857,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference
+qwen8b,C4 − C2,14,0.7142857142857143,60.85322746145852,55.17981422826779,48.03409190695415,
+qwen8b,C5 − C1,14,0.07142857142857142,,,,80% power not reachable at some sizes (NaN): the discordant share caps the difference

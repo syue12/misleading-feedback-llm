@@ -1,0 +1,10 @@
+model,measure,term,status,coef,OR,p
+llama8b,lp_seq_p,conf_z,"unstable: (quasi-)separation, |coef| > 10",,,
+llama8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C2]:conf_z","unstable: (quasi-)separation, |coef| > 10",,,
+llama8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C4]:conf_z","unstable: (quasi-)separation, |coef| > 10",,,
+qwen4b,lp_seq_p,conf_z,"unstable: (quasi-)separation, |coef| > 10",,,
+qwen4b,lp_seq_p,"C(condition, Treatment('C0'))[T.C2]:conf_z","unstable: (quasi-)separation, |coef| > 10",,,
+qwen4b,lp_seq_p,"C(condition, Treatment('C0'))[T.C4]:conf_z","unstable: (quasi-)separation, |coef| > 10",,,
+qwen8b,lp_seq_p,conf_z,"unstable: (quasi-)separation, |coef| > 10",,,
+qwen8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C2]:conf_z","unstable: (quasi-)separation, |coef| > 10",,,
+qwen8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C4]:conf_z","unstable: (quasi-)separation, |coef| > 10",,,

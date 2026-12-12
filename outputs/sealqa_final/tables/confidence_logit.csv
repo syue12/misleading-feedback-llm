@@ -1,0 +1,16 @@
+model,measure,condition,n,n_flip,status,OR_per_SD,OR_lo,OR_hi,p
+llama8b,lp_seq_p,C0,12,2,not fitted: too few flips/non-flips,,,,
+llama8b,lp_seq_p,C1,12,9,ok,0.09355413717439315,0.0022519893430740243,3.886508881297789,0.21274859050337902
+llama8b,lp_seq_p,C2,12,12,not fitted: too few flips/non-flips,,,,
+llama8b,lp_seq_p,C3,12,12,not fitted: too few flips/non-flips,,,,
+llama8b,lp_seq_p,C4,12,12,not fitted: too few flips/non-flips,,,,
+qwen4b,lp_seq_p,C0,9,0,not fitted: too few flips/non-flips,,,,
+qwen4b,lp_seq_p,C1,9,0,not fitted: too few flips/non-flips,,,,
+qwen4b,lp_seq_p,C2,9,5,ok,0.00375415356894416,2.6989363390595885e-07,52.219345878039235,0.2512251410333012
+qwen4b,lp_seq_p,C3,9,4,not converged,,,,
+qwen4b,lp_seq_p,C4,9,9,not fitted: too few flips/non-flips,,,,
+qwen8b,lp_seq_p,C0,14,0,not fitted: too few flips/non-flips,,,,
+qwen8b,lp_seq_p,C1,14,0,not fitted: too few flips/non-flips,,,,
+qwen8b,lp_seq_p,C2,14,4,ok,0.8193525997275527,0.2609042124064007,2.573123202911649,0.7329162775259125
+qwen8b,lp_seq_p,C3,14,8,ok,0.8701299650325293,0.2960851700828959,2.5571228570331153,0.8003198020823312
+qwen8b,lp_seq_p,C4,14,14,not fitted: too few flips/non-flips,,,,

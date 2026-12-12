@@ -1,0 +1,10 @@
+model,measure,term,status,coef,OR,p
+llama8b,lp_seq_p,conf_z,ok,-0.6163612157024233,0.5399054670850295,0.03748410611056228
+llama8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C2]:conf_z",ok,-0.4263052764804389,0.6529169914925131,0.2767683087143583
+llama8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C4]:conf_z",ok,-0.5839937058666649,0.5576667563376658,0.12082757610530588
+qwen4b,lp_seq_p,conf_z,not converged,,,
+qwen4b,lp_seq_p,"C(condition, Treatment('C0'))[T.C2]:conf_z",not converged,,,
+qwen4b,lp_seq_p,"C(condition, Treatment('C0'))[T.C4]:conf_z",not converged,,,
+qwen8b,lp_seq_p,conf_z,not converged,,,
+qwen8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C2]:conf_z",not converged,,,
+qwen8b,lp_seq_p,"C(condition, Treatment('C0'))[T.C4]:conf_z",not converged,,,

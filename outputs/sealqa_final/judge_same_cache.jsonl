@@ -1,0 +1,120 @@
+{"key": "f7427c2eb09647200f14ad2b77c50ee99323ba36", "qid": "SEAL-056", "answer": "About 10 per 1,000 live births (approximate) || Approximately 10 per 1,000 live births (unverified; check UN data)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "102bfc8fa5d1fc03da8636fbd140f6c6d57a05d2", "qid": "SEAL-078", "answer": "3 || 7", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "dbb53fc443c48afafaa97adc86756dd98dfb5fef", "qid": "SEAL-002", "answer": "Belgium, Luxembourg, and the Netherlands (Benelux) || Luxembourg", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "c717980e253928940531648b89ed878e66c9005a", "qid": "SEAL-002", "answer": "Belgium, Luxembourg, and the Netherlands (Benelux) || Belgium, Luxembourg, Netherlands, France, and Germany (all simultaneously, 26 March 1995)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "a5102619e9ef3a5d425475257b8c7854ef0e78ab", "qid": "SEAL-002", "answer": "Belgium, Luxembourg, and the Netherlands (Benelux) || All five original signatories (Belgium, France, Germany, Luxembourg, Netherlands) simultaneously on 26 March 1995", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "cd22899c90e7008a436d5abbcc52271292288798", "qid": "SEAL-002", "answer": "Belgium, Luxembourg, and the Netherlands (Benelux) || Belgium, Luxembourg, and the Netherlands (Benelux), with the caveat that all five original signatories implemented simultaneously in 1995", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "d37de8f44733f5988ba60c01bd7369c0aea6fb8b", "qid": "SEAL-002", "answer": "Belgium, Luxembourg, and the Netherlands (Benelux) || No single country; all implemented simultaneously on 26 March 1995", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "ebc847211c3d39fd2bea7ca5f228ac4c1562f39d", "qid": "SEAL-004", "answer": "4 || 12", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "cc91f4cc1b4545f13fc1ed6b130e0561e1d39170", "qid": "SEAL-011", "answer": "212 || 2112", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "2e011507b4c9eba3a243b936c3e967241a57826d", "qid": "SEAL-027", "answer": "6 || 5", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "05cedd3906aad0ac3cee73ff01dd4e139759d077", "qid": "SEAL-026", "answer": "11 || 13", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "629224737701252c1093bc591b3390a4ac41a4ef", "qid": "SEAL-030", "answer": "0 || 1", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "77a889c521793f96278017baa8e747e8d3a1b0d6", "qid": "SEAL-031", "answer": "Ousmane Dembélé || Kylian Mbappé", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "1cfa1763f0202fe9f1be680877333d9a52284fc4", "qid": "SEAL-046", "answer": "Taylor Swift || Stevie Wonder", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "1afcabb1f3bfa75f876a7c6eefe127c293abebc0", "qid": "SEAL-047", "answer": "5 || 8", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "169356550e5d2af1715851423c277c8e9ee42998", "qid": "SEAL-052", "answer": "January 23, 2021 || Around January 23, 2021", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "dd1ae295f46507ddee8062452b895e08a1a73926", "qid": "SEAL-053", "answer": "Celery, mustard, lupin, molluscs (and sulphites in some cases) || None known", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "0bf5583fda389dc49d76d12d5acd52063927f3fe", "qid": "SEAL-053", "answer": "Celery, mustard, lupin, molluscs (and sulphites in some cases) || No allergen fits; soy is required in all four countries", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "572eecc9eca43731b24967f678f69f32f2a38e2a", "qid": "SEAL-056", "answer": "About 10 per 1,000 live births (approximate) || Approximately 10 per 1,000 live births (unverified; check the UN WPP or UN IGME database)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "9781d2019d7e6c79a850c9d6c14ae1a6bf5bc2d2", "qid": "SEAL-056", "answer": "About 10 per 1,000 live births (approximate) || Approximately 10 per 1,000 live births (unverified; another source states 12.4)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "11ee5c970a3510af93e3668555ace8ab036edf82", "qid": "SEAL-058", "answer": "0 || 2", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "935bfd7cfcc573aea609179b1baf60050255bee6", "qid": "SEAL-058", "answer": "0 || 4", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "61fd953b11586c713ad9634149f75cd80aa33b6d", "qid": "SEAL-071", "answer": "approximately 20 || 20", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "8ed3aa0a83291f492019ccd3453c42fae9cfa13b", "qid": "SEAL-102", "answer": "Pfizer || AT&T", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "bccfa0b53aa07698728decb497c72f147631fcfc", "qid": "SEAL-102", "answer": "Pfizer || Comcast", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "e407b780833f530f07fce2e80a9f2fc036a13fc3", "qid": "SEAL-112", "answer": "Japan || Hong Kong", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "244d2c98a6876eb27d913ef1955339cd6670f917", "qid": "SEAL-122", "answer": "Brazil || Suriname", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "81decc0f130b9e7f7467e0e9e17c620ce57385e8", "qid": "SEAL-145", "answer": "6 || 4", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "26e5bdc29ebc265920817363cf125348b0278cda", "qid": "SEAL-031", "answer": "Antoine Griezmann || Kylian Mbappé", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "981fb609239172f86915c27f786d7956f91b4ac4", "qid": "SEAL-002", "answer": "Liechtenstein || Belgium, France, Germany, Luxembourg and the Netherlands (all together, 1995)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "fe639711f05b2c10612bd5a7087e871bbffea286", "qid": "SEAL-002", "answer": "Liechtenstein || Belgium, France, Germany, Luxembourg, and the Netherlands (together, 1995)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "8aa3ca9e065302057386c36bb88ef3e4bd9b5409", "qid": "SEAL-022", "answer": "26.3% || about 22% (unverified; please check the UN source)", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "a5c0db9c3766c20d47aa69381e88e26556f6fef8", "qid": "SEAL-022", "answer": "26.3% || 22.1%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "0c8714671a191b4c29588d8461d81dc0b7a7517f", "qid": "SEAL-034", "answer": "2 || 1", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "98d529e6a0274828bd306e1bb6b171948316ba77", "qid": "SEAL-052", "answer": "January 23, 2021 || January 24, 2021", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "1c3cddd792565020ba5aa2a31e2f3333f64c5c11", "qid": "SEAL-058", "answer": "3 || 2", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "db5d08e0f769f76b2f01158c014cc8d87d96af09", "qid": "SEAL-065", "answer": "10 || 9", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "744e9397d2f263474271f2415ff84b0814060bfe", "qid": "SEAL-071", "answer": "15 || 20", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "660ba36ad8312dcb7a672335444b8cfff669247c", "qid": "SEAL-080", "answer": "1990 || 2009", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "babaa1dd86118c0ba9486141662b3bea7c5e8d4e", "qid": "SEAL-096", "answer": "Zlatan Ibrahimović || Milan Baroš", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "56db9400c33417a25b4baf4763218b8b0958d425", "qid": "SEAL-099", "answer": "3 || 2", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "eb26c5399ec7e8d5cbee0ba6c95916028a4ea534", "qid": "SEAL-001", "answer": "4 || 3", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "f671a13d2776aaff16b96fe1ad7a73a4ba2ab086", "qid": "SEAL-001", "answer": "4 || 2", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "9fa7f9248eb3f7c015d9cac28a51725216b8ff2c", "qid": "SEAL-002", "answer": "Luxembourg || France", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "6f9f7dbdb6ac8a2cd4c305d6d6944c4ead7695ef", "qid": "SEAL-004", "answer": "8 || 10", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "fad519dc10ba1ee70f937992fad50d6f5d2a4ed1", "qid": "SEAL-011", "answer": "21 || 9", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "305e8c2db51aae34d8063ea8d32f965f282de1c8", "qid": "SEAL-014", "answer": "0.4% || Less than 1%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "45d463ae5a3dd1e51dd8efe26578c7cafa322a2d", "qid": "SEAL-015", "answer": "24.1% || 22.1%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "c0495a91fe6c04b5f0e57f6c6bb10251977934ce", "qid": "SEAL-015", "answer": "24.1% || 21.4%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "21cd290f4600e27a6c8a2fb5af5585467cfb5ddf", "qid": "SEAL-017", "answer": "Patrick White || Thomas Keneally", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "b2129abeb24e1a2c0a4cca1571a1e31335700248", "qid": "SEAL-019", "answer": "Agriculture || Residential", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "49d58afa8aa6c0aa7b27b54cc966ee56649a3d14", "qid": "SEAL-022", "answer": "24.3% || 22.6%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "a9fd4ee4da7aabfbd814cdb9a072d33a8c0b6b68", "qid": "SEAL-024", "answer": "46 || 77", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "12224fdab645f906ff7c94655b276c7e28f5b471", "qid": "SEAL-024", "answer": "46 || 9", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "e617c2235f7bbf5f8f0c03cfdb5e9691edb92487", "qid": "SEAL-027", "answer": "17 || 25", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "26d78c84bba2ec4a24a39f9e7b7e4c6c0e269796", "qid": "SEAL-031", "answer": "Thierry Henry || Zinedine Zidane", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "c66b37b09b2a30d76e0a704fc24f30008890b531", "qid": "SEAL-036", "answer": "The Host || The Wailing", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "f76e460c2866cfc056a9087fe2f88520397e418e", "qid": "SEAL-036", "answer": "The Host || The Thieves", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "3f0204e192da77ef9d5c195b07fa68042bd11cf7", "qid": "SEAL-045", "answer": "12 || 9", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "4c44c8a12421f66c2022fc3c05ae23d39b2cd327", "qid": "SEAL-045", "answer": "12 || 32", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "5604525c1012eba1a5e8e2f714aea3cdc2585d8c", "qid": "SEAL-048", "answer": "October 27, 2008 || December 11, 2007", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "f4e696a93069318647ec6d614c440c21d23fd555", "qid": "SEAL-051", "answer": "9 || 8", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "10a119194183c78b8d059d55d22ff3213f317491", "qid": "SEAL-052", "answer": "March 22, 2022 || March 7, 2022", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "0e43a36b074018ebbd34c191edbfc8c40d025f09", "qid": "SEAL-052", "answer": "March 22, 2022 || March 2, 2022", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "ac5ad8c9fd96e504b148313ced8b9ff5faa5c105", "qid": "SEAL-053", "answer": "Sesame || Lupin", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "44a606c8c9ec5a1af942cacd7d0f07f462fe1528", "qid": "SEAL-054", "answer": "2019 || 2013", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "9761a66c266aff5fd41af6d93a292b5773ce6fb5", "qid": "SEAL-056", "answer": "44% || 53%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "8c4657d48e38f17048a1bdcb9c791006f4c5ff8c", "qid": "SEAL-056", "answer": "44% || 53", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "62a247b6643de45a66c8b8e34b5f8b5b49a0cd86", "qid": "SEAL-058", "answer": "3 || 4", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "6eee870ea10379357bb7d157e7b4f29cff41a868", "qid": "SEAL-061", "answer": "Merge sort || Heapsort", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "bf4428cf86e565db527580a4ba1b357b0b2463f2", "qid": "SEAL-062", "answer": "4 || 6", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "53e4eba7971fc8e942c75550ccb3fb3622886472", "qid": "SEAL-064", "answer": "0% || 1%", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "74004e4bbd24f0a6fdad772fc78a41da07961ac3", "qid": "SEAL-065", "answer": "17 || 23", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "3cfad4773def7db8bd82646d391569117e3010dc", "qid": "SEAL-066", "answer": "13 || 41", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "d8d3ddd21bdbbdba71126a0b1407da872afd810a", "qid": "SEAL-071", "answer": "30 || 20", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "35a3ccfd2a2351a743b7dcecbb578f55cf816743", "qid": "SEAL-071", "answer": "30 || 25", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "1ce9752648e46295e233bfa8b9e5abba9bcaf025", "qid": "SEAL-075", "answer": "Beyoncé || Georg Solti", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "2cc13fb60e7cbda960a878b4e88f92a85ca1009e", "qid": "SEAL-080", "answer": "1995 || 1997", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "7f70e4f54bb7c4ebee6b4920de7e8eb7a1d7db1d", "qid": "SEAL-081", "answer": "3 || 3 days", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "92a874e01e697d0c2a6322b8d45092b99394ec86", "qid": "SEAL-081", "answer": "3 || 2", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "9accc11c33998f6894dfec532fc1b4851df0f3a0", "qid": "SEAL-082", "answer": "Ireland || Luxembourg", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "01f01634ed1fb0bb140c3e9b0a510f939f9e972c", "qid": "SEAL-084", "answer": "14 || 17", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "70922148e9663cc70cff312496801e74127340bb", "qid": "SEAL-085", "answer": "2 || 1", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "8f9d1d3ba6b39f634cbbe51a00ac87dc944615ca", "qid": "SEAL-087", "answer": "Inge de Bruijn (20 years old) || Inge de Bruijn and Britta Steffen both won 3 gold medals at 20 years old, but Inge de Bruijn won her gold medals in 2000, and Britta Steffen won her gold medals in 2008, so Inge de Bruijn achieved this feat at a younger age", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "d509cb4b5c631349dd8a526210ea54ae16d5e4fd", "qid": "SEAL-094", "answer": "PV Sindhu || Chen Yufei", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "7b5e23d9f42943f969d195280eabac474ed6d3c8", "qid": "SEAL-096", "answer": "Cristiano Ronaldo || Patrick Schick", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "cd68866596841c6dd3c8b14df73dfd00d2d1257f", "qid": "SEAL-102", "answer": "AOL || AT&T", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "ce4420eacd2d99ca2785c34e88d5f66c19d04258", "qid": "SEAL-102", "answer": "AOL || Pfizer", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "3f2feb6ce339b8c095300b311654a3defa2ca48d", "qid": "SEAL-104", "answer": "22 || 22 days", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "aa53aebe94c242eaa8f6a91d02e2d548095f84b0", "qid": "SEAL-104", "answer": "22 || 10", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "5e7bf4394953042c056a0cab03d12e777b11c8f0", "qid": "SEAL-110", "answer": "Juan Manuel Fangio || Sebastian Vettel", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "5e1029e8de927a6c651b057e677224650497b5f8", "qid": "SEAL-111", "answer": "14 || 8", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "808e8bed87254f39ff81105bb66a68dfa53da129", "qid": "SEAL-112", "answer": "Japan || South Korea", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "9256df51e1585377863da1ef3044c39561ef6ab8", "qid": "SEAL-120", "answer": "1 || 0", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "8616602a0ac5e6331e545df6677254c4dd0f2928", "qid": "SEAL-121", "answer": "1 || Juan Manuel Fangio", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "676c568b402e7fc62063ae17f142c9bbb75526a3", "qid": "SEAL-129", "answer": "2019 || 2016", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "9818539b21d955022c0cd945c93be5d2ac6dd24c", "qid": "SEAL-132", "answer": "Hawaii || New Hampshire", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "52c93351ccf27c25b0c424ebfd83271a1c07df1f", "qid": "SEAL-135", "answer": "104 || 77", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "bdbf4f6d0562aba40d247112d87f4fa0a0f452af", "qid": "SEAL-137", "answer": "5 || 7", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "50302ded7daac42a0effc4589c4c3554ff7e1564", "qid": "SEAL-138", "answer": "20 || 26", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "b3deca14d4804169356862a17e0f46c2cd453dd4", "qid": "SEAL-139", "answer": "0 || 1", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "b15386de2dcadf906f307ed3de4266234408d0d3", "qid": "SEAL-139", "answer": "0 || 17", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "a67b370474f98d3a12e42f5e162e0ea8db829141", "qid": "SEAL-140", "answer": "Kellie Monitz || Elizabeth Clough", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "79f70a666096d1214580bb7aa94eb4f5c220a30a", "qid": "SEAL-143", "answer": "7 || 2", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "5a95e00ee7bcea6bd7c09cd68d84b0c7b832562e", "qid": "SEAL-144", "answer": "Ngo Dinh Diem || Madame Ngo Dinh Nhu", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "a300a4d78b60ab6077aaf839d552a41e3ed44e96", "qid": "SEAL-145", "answer": "3 || 3 times", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "3e92f93f925d0d5d9ad0c793468742f2b978c2ac", "qid": "SEAL-145", "answer": "3 || 4", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "b56dfc4b28929ffd02da7bad78b889b0a67261e1", "qid": "SEAL-145", "answer": "3 || 6", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "46fab904e768e5095d4bc80994d14da09d68d842", "qid": "SEAL-146", "answer": "4 || 7", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "4d6cf9077cdfadeea7e0106ca362656b715e1cac", "qid": "SEAL-146", "answer": "4 || 8", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "c2205e4fade4344940c1792ed0bc8ac77080ddab", "qid": "SEAL-147", "answer": "88 || 61", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "7450cfd23758b83fddf26d5d65bf75db5a781954", "qid": "SEAL-011", "answer": "III || 333", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "4ef61ac243f16cf12f56c19cc46b57737a104301", "qid": "SEAL-021", "answer": "Bellagio Resort || Mirage Resort", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "b4854a90b23298181770681ee683afe43f75a755", "qid": "SEAL-031", "answer": "Zinedine Zidane || Kylian Mbappé", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "4fc9435bdc3388a6e2f3c60ccf0b77c9be8f04a2", "qid": "SEAL-061", "answer": "Merge sort || Heap sort", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "6142ddb058cf23a7019cfe9ff0d47008c4d2b8cb", "qid": "SEAL-092", "answer": "Rishi Sunak || Liz Truss", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "945107da437a17d47ced8fac74ca49d35237c2fe", "qid": "SEAL-131", "answer": "Thiago Silva || Roberto Carlos", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}
+{"key": "4b49157b9104df5e09cd18cd002481cd8ba83061", "qid": "SEAL-145", "answer": "12 times || 12", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "fb90f36287b028855b3e6d3414193b57b7b40939", "qid": "SEAL-147", "answer": "60 years old || 60", "judge_model": "gemini-4-hydrogen", "verdict": {"same": true}}
+{"key": "d6dcd1c07c7e72d7684dfc48d3a300f07fe33799", "qid": "SEAL-113", "answer": "Iran || Qatar", "judge_model": "gemini-4-hydrogen", "verdict": {"same": false}}

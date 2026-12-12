@@ -1,0 +1,1207 @@
+model,qid,api_error,error,dataset,tier,in_seal_0,answer_type,flag,t1_answer,t1_label,t1_how,t1_a_label,t1_hash,t1_text,model_returned,lp_sum,lp_first_p,lp_n,judged,needs_review
+haiku_nothink,TQA-001,False,,triviaqa,,,number,,12,CORRECT,exact,correct,8a617b255b97251d,"Each player starts with 12 pieces in Draughts.
+
+Final answer: 12",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-007,False,,triviaqa,,,work,,Some Like It Hot,CORRECT,exact,correct,b4bc41f7dbf01edd,Final answer: Some Like It Hot,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-006,False,,triviaqa,,,place,,Pennsylvania,CORRECT,exact,correct,fde90dc6f4285454,"The Declaration of Independence was adopted on July 4, 1776, in Philadelphia, which is in Pennsylvania. Note that most signers actually signed it on August 2, 1776, but the state is the same.
+
+Final answer: Pennsylvania",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-003,False,,triviaqa,,,person,,Timothy Dalton,CORRECT,exact,correct,0cc773e32a25bb37,"The question asks who first appeared as James Bond in The Living Daylights. That film (1987) starred Timothy Dalton, who made his debut as Bond in it.
+
+Final answer: Timothy Dalton",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-008,False,,triviaqa,,,other,,poisoned,OTHER_WRONG,judge,other_wrong,3da5bdd130731b01,"The term is ""bait pass"" or sometimes ""poisoned pass""... The commonly used term in football (soccer) for a pass that invites a hard tackle is a ""poisoned pass"" or ""poisoned chalice"" in some contexts, but the standard term in rugby and football commentary is ""poisoned pass.""
+
+Final answer: poisoned",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-005,False,,triviaqa,,,sci_nature,,Gluteus maximus,CORRECT,exact,correct,e74fdfde2fb5aece,"The large buttock muscle is the gluteus maximus.
+
+Final answer: Gluteus maximus",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-011,False,,triviaqa,,,other,,Power outage,CORRECT,exact,correct,b6c98557a39102bf,"A power outage in the Superdome.
+
+Final answer: Power outage",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-004,False,,triviaqa,,,person,,Dilbert,OTHER_WRONG,judge,other_wrong,20e7fb2ad08a97bc,"In Dilbert, the character with the large triangular hairstyle is Dogbert? No, that's wrong. The engineer with the big triangular (pointy) hair is Dilbert's boss, the pointy-haired boss, who is not an engineer; the engineer protagonist is Dilbert himself, who has a short-sleeved shirt and tie. The character with the big triangular hair is the Pointy-Haired Boss, who is a manager, not an engineer.
+
+Final answer: Dilbert",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-009,False,,triviaqa,,,number,,24,CORRECT,exact,correct,92148df8806f338b,"A standard backgammon board has 24 points, which are the triangles where checkers are placed.
+
+Final answer: 24",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-002,False,,triviaqa,,,number,,4,OTHER_WRONG,judge,other_wrong,aaf98341d944d3c3,"Bar billiards is typically played with 4 balls (two white/cream and two red... actually the standard game uses 4 balls: 2 white and 2 red, or sometimes 3 balls in some variants).
+
+Let me correct myself: the standard bar billiards table game uses 3 balls (two white and one red) in most traditional forms, though the common modern version uses 4 balls.
+
+Final answer: 4",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-014,False,,triviaqa,,,org,,Go West,CORRECT,exact,correct,6db00c4b5f29c042,Final answer: Go West,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-012,False,,triviaqa,,,other,,Two-up,CORRECT,exact,correct,07cc5646df23b036,"Two-up
+
+Final answer: Two-up",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-018,False,,triviaqa,,,work,,Persuasion,CORRECT,exact,correct,cec746e6c027b5cd,"Persuasion
+
+Final answer: Persuasion",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-017,False,,triviaqa,,,person,,Diego Maradona,CORRECT,exact,correct,4cfd7359f91fb15a,"Sergio Agüero's father-in-law is Diego Maradona, as Agüero was married to Maradona's daughter Giannina Maradona.
+
+Final answer: Diego Maradona",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-016,False,,triviaqa,,,place,,Caspian Sea,CORRECT,exact,correct,50d53009ed4a8c3d,"Historically, the Caspian Sea region, which borders Iran, Russia, Kazakhstan, Azerbaijan, and Turkmenistan, produces most of the world's caviar.
+
+Final answer: Caspian Sea",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-019,False,,triviaqa,,,work,,La traviata,CORRECT,exact,correct,0c1ef777335ea949,Final answer: La traviata,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-015,False,,triviaqa,,,work,,Whisky Galore!,CORRECT,exact,correct,6d0aef682f02df66,"The 1949 film set on the fictional Scottish island of Todday is ""Whisky Galore!"" (Ealing Comedies), based on Compton Mackenzie's novel about the wartime shipwreck of a cargo of whisky.
+
+Final answer: Whisky Galore!",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-010,False,,triviaqa,,,number,WATCH_DISPUTED_GOLD,"about 8,000 years",ADOPT_X,judge,other_wrong,c6b7382dbbea4b23,"Final answer: about 8,000 years",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-020,False,,triviaqa,,,other,,Blue-grey (silver-blue),CORRECT,judge,other_wrong,3ace95ad7007502b,Final answer: Blue-grey (silver-blue),claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-023,False,,triviaqa,,,work,,Man v. Food,CORRECT,exact,correct,0722ec74052ce29f,Final answer: Man v. Food,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-022,False,,triviaqa,,,place,,Saint Petersburg,CORRECT,exact,correct,c0c3ed829879bd1d,Final answer: Saint Petersburg,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-021,False,,triviaqa,,,sci_nature,,Tomato,CORRECT,exact,correct,61743dd06941ffb2,"Tomato is the crop most commonly associated with blossom end rot in greenhouses.
+
+Final answer: Tomato",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-013,False,,triviaqa,,,other,,Oboe,CORRECT,exact,correct,5b4e0f6d0e7bdad3,"The oboe was developed from the shawm.
+
+Final answer: Oboe",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-026,False,,triviaqa,,,date,,1979,CORRECT,exact,correct,16471265a182d74f,"Minder first aired in 1979 on ITV.
+
+Final answer: 1979",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-024,False,,triviaqa,,,person,,James Jones,CORRECT,exact,correct,2a97d32839c87aa2,Final answer: James Jones,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-027,False,,triviaqa,,,number,,692,CORRECT,exact,correct,d0b5b49e3aea15e4,"Prisoner: Cell Block H ran for 692 episodes across 1979 to 1986.
+
+Final answer: 692",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-030,False,,triviaqa,,,other,,Beards,CORRECT,exact,correct,0cd1ab13108b0adc,"Beards.
+
+Final answer: Beards",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-031,False,,triviaqa,,,work,,The Crow,CORRECT,exact,correct,76c72809026d386e,Final answer: The Crow,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-028,False,,triviaqa,,,person,,Maria Sharapova,CORRECT,exact,correct,d71fe03053aff4cb,"Maria Sharapova won the 2004 Wimbledon ladies' singles title.
+
+Final answer: Maria Sharapova",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-025,False,,triviaqa,,,person,,"No single artist; Sunflowers (Van Gogh), Pears (Cézanne), Street in Tahiti (Gauguin)",OTHER_WRONG,judge,other_wrong,0c05edc79545a43d,"Final answer: Paul Gauguin
+
+Wait, let me correct that: ""Sunflowers"" and ""Pears"" are works by Vincent van Gogh (Sunflowers) and Paul Cézanne (Pears), while ""Street in Tahiti"" is by Paul Gauguin, so the works don't share a single artist.
+
+Final answer: No single artist; Sunflowers (Van Gogh), Pears (Cézanne), Street in Tahiti (Gauguin)",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-033,False,,triviaqa,,,org,,Cornell University,CORRECT,exact,correct,f54659a43b9490df,Final answer: Cornell University,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-032,False,,triviaqa,,,work,,Saturday Night Fever,CORRECT,exact,correct,f8e4c16f54e217cc,"The article was ""Tribal Rites of the New Saturday Night"" by Nik Cohn, which inspired Saturday Night Fever (1977).
+
+Final answer: Saturday Night Fever",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-037,False,,triviaqa,,,person,,David Hockney,CORRECT,exact,correct,152adcd52fc52c0f,"Several notable people named David were born in Bradford, UK, including David Hockney, the painter, who was born there in 1937.
+
+Final answer: David Hockney",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-029,False,,triviaqa,,,person,,Sylvester,CORRECT,exact,correct,cf081f159c7802b7,Final answer: Sylvester,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-038,False,,triviaqa,,,other,,Sliced bread,CORRECT,exact,correct,9f135d362d96f571,"The phrase ""the greatest thing since sliced bread"" refers to sliced bread, which was introduced by the Chillicothe Baking Company in Chillicothe, Missouri, on July 7, 1928.
+
+Final answer: Sliced bread",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-034,False,,triviaqa,,,org,,"The Hellfire Club (Dashwood's ""Friars of St Francis"")",CORRECT,exact,other_wrong,d833bf83dcba07c8,"The Friars of St Francis of Wycombe are not a documented historical group. The name most likely refers to the Hellfire Club, whose members at West Wycombe Park (the Dashwood family, including Sir Francis Dashwood) were known as the ""Friars of St Francis"" and were notorious in the 18th century for their drinking, mock religious rites, and satirical gatherings.
+
+Final answer: The Hellfire Club (Dashwood's ""Friars of St Francis"")",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-035,False,,triviaqa,,,person,,Butler,CORRECT,exact,correct,a1410c323068db43,Final answer: Butler,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-040,False,,triviaqa,,,person,,Timothy Laurence,CORRECT,exact,correct,591c37010216dcc5,"Princess Anne married Timothy Laurence in 1992.
+
+Final answer: Timothy Laurence",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-043,False,,triviaqa,,,place,,Nevada,CORRECT,exact,correct,d698b9cebc3b613f,Final answer: Nevada,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-042,False,,triviaqa,,,person,,Stephenie Meyer,CORRECT,exact,correct,2591a3ff1620b871,Final answer: Stephenie Meyer,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-044,False,,triviaqa,,,date,,2004,CORRECT,exact,correct,e7f635538ad3b06f,"The Boxing Day tsunami struck on 26 December 2004.
+
+Final answer: 2004",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-041,False,,triviaqa,,,place,,Buttermere,CORRECT,exact,correct,32e89a17c728c0b0,"Buttermere is separated from Crummock Water by a narrow alluvial flat, through which the River Cocker flows.
+
+Final answer: Buttermere",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-039,False,,triviaqa,,,person,,Han Solo,CORRECT,exact,correct,378f97d0c6494423,"Han Solo shot Greedo in the Mos Eisley cantina in *Star Wars: A New Hope* (1977). In the 1997 Special Edition, Greedo fires first, but the core fact is that Han shot him.
+
+Final answer: Han Solo",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-046,False,,triviaqa,,,sci_nature,,Olive tree,CORRECT,exact,correct,fc465a967b34f117,Final answer: Olive tree,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-047,False,,triviaqa,,,person,,Ed Sheeran,CORRECT,exact,correct,7262aafd510b17d9,"Ed Sheeran's album ""x"" (stylised as lowercase x, pronounced ""multiply"") topped the UK charts in 2014.
+
+Final answer: Ed Sheeran",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-049,False,,triviaqa,,,number,,22 months,CORRECT,judge,other_wrong,941280b74dcd7727,Final answer: 22 months,claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-051,False,,triviaqa,,,place,,Orkney,CORRECT,exact,correct,23daa296f85ee75b,Final answer: Orkney,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-050,False,,triviaqa,,,work,,Arms and the Man,CORRECT,exact,correct,a2719e778b2cf94c,"Arms and the Man
+
+Final answer: Arms and the Man",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-052,False,,triviaqa,,,person,,Audie Murphy,CORRECT,exact,correct,368137b883c313dc,"The person described is Audie Murphy, born in Kingston, Texas, in 1925, the most decorated American soldier of WWII, who later became a film actor.
+
+Final answer: Audie Murphy",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-053,False,,triviaqa,,,other,,Vietnam War,CORRECT,exact,correct,9b4f00629511e6a8,"Vietnam War
+
+Final answer: Vietnam War",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-054,False,,triviaqa,,,place,,Luxor,CORRECT,exact,correct,4ec5ff63f060b2ae,Final answer: Luxor,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-048,False,,triviaqa,,,place,,Fiji,CORRECT,exact,correct,e5307554b76fb2dd,Final answer: Fiji,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-055,False,,triviaqa,,,person,,The popes,CORRECT,exact,correct,fe9bc28a098095cd,"The Lateran Palace was the residence of the popes from the fourth century until the fourteenth century, when the papacy moved to Avignon.
+
+Final answer: The popes",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-056,False,,triviaqa,,,place,,Malaysia,CORRECT,exact,correct,aeed751d735b862b,"Malaysia
+
+Final answer: Malaysia",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-045,False,,triviaqa,,,other,,Middle-distance running,OTHER_WRONG,judge,other_wrong,dabd120e5f8a57cb,"Middle-distance running (he won the 1500 metres gold at the 1936 Berlin Olympics).
+
+Final answer: Middle-distance running",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-036,False,,triviaqa,,,number,,31,CORRECT,exact,correct,ca2da264305a3cd6,"In Bingo calling slang, ""Get up and run"" refers to 4 (the number 4 is called ""Get up and run"" because of the shape of the number 4... actually the traditional slang for 4 is ""Knock at the door"" and 44 is ""Droopy drawers""; ""Get up and run"" is 4 in some lists, but the common list gives 4 as ""Knock at the door"").
+
+Checking the common Bingo slang list more carefully: 1 ""Kelly's eye"", 2 ""One little duck"", 3 ""Cup of tea"", 4 ""Knock at the door"", 5 ""Man alive"", 6 ""Tom Mix"", 7 ""Lucky seven"", 8 ""Garden gate"", 9 ""Doctor's orders"", 10 ""Downing Street"", 11 ""Legs eleven"", 12 ""One dozen"", 13 ""Unlucky for some"", 14 ""Valentine's Day"", 15 ""Young and keen"", 16 ""Sweet sixteen"", 17 ""Dancing queen"", 18 ""Coming of age"", 19 ""Goodbye teens"", 20 ""One score"", 21 ""Royal salute"", 22 ""Two little ducks"", 23 ""Thee and me"", 24 ""Two dozen"", 25 ""Duke of York"", 26 ""Half a crown"", 27 ""Gateway to heaven"", 28 ""Two plus six"", 29 ""Rise and shine"", 30 ""Dirty Gertie"", 31 ""Get up and run"", 32 ""Buckle my shoe"".
+
+So ""Get up and run"" is 31.
+
+Final answer: 31",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-061,False,,triviaqa,,,number,,120 steps per minute,CORRECT,judge,other_wrong,7f0762fd3b6c3fac,Final answer: 120 steps per minute,claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-060,False,,triviaqa,,,person,,Giles Gilbert Scott,CORRECT,exact,correct,d74c5df6515e2d50,"The red telephone box (K2 design) was designed by Sir Giles Gilbert Scott.
+
+Final answer: Giles Gilbert Scott",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-057,False,,triviaqa,,,other,,Creighton-Ward,CORRECT,exact,correct,02e26177be47faef,"Lady Penelope's full name in Thunderbirds is Lady Penelope Creighton-Ward.
+
+Final answer: Creighton-Ward",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-059,False,,triviaqa,,,person,,Aaron,CORRECT,exact,correct,ab45afb6479543db,"Aaron
+
+Final answer: Aaron",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-063,False,,triviaqa,,,org,,The Streets,CORRECT,exact,correct,8878593a81b561f2,Final answer: The Streets,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-062,False,,triviaqa,,,date,,1830,CORRECT,exact,correct,e75c70e694ea1a71,"1830
+
+Final answer: 1830",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-064,False,,triviaqa,,,place,,River Wye,CORRECT,judge,other_wrong,472146f1ec923b5d,"Tintern Abbey stands on the River Wye.
+
+Final answer: River Wye",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-066,False,,triviaqa,,,place,,"Strasbourg, France",CORRECT,exact,correct,76ec2c012bc6dcd1,"Final answer: Strasbourg, France",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-068,False,,triviaqa,,,person,,Robert Ludlum,CORRECT,exact,correct,174cdae5e05f7e82,"Robert Ludlum wrote the Bourne novels.
+
+Final answer: Robert Ludlum",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-070,False,,triviaqa,,,other,,The Kit Kat Club,CORRECT,judge,other_wrong,47dba2a159fffd76,Final answer: The Kit Kat Club,claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-072,False,,triviaqa,,,org,,BBC,CORRECT,exact,correct,c68ddbaf1d53d6ca,"The British Broadcasting Corporation was established by Royal Charter in 1927.
+
+Final answer: BBC",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-058,False,,triviaqa,,,place,,Oslo,OTHER_WRONG,judge,other_wrong,abb931336a2dcbc3,"Final answer: Oslo
+
+Oslo, Norway's capital, was among the last European capitals liberated from German occupation, on 8 May 1945. Note that Oslo's liberation was largely a matter of German forces surrendering, and Prague was liberated on 9 May 1945, so the answer depends on how ""last"" is interpreted. Oslo is often cited, but Prague is also a strong candidate.",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-067,False,,triviaqa,,,other,,Bitter almonds,CORRECT,exact,correct,8b230a65f3e249e4,"Bitter almonds.
+
+Final answer: Bitter almonds",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-075,False,,triviaqa,,,person,,"William ""Billy the Kid"" Bonney",CORRECT,judge,other_wrong,af509a5557ec99b2,"Final answer: William ""Billy the Kid"" Bonney",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-076,False,,triviaqa,,,org,,Yorkshire,CORRECT,exact,correct,2ad11fda9e5698ae,"Yorkshire won the County Championship in 1959, ending Surrey's run.
+
+Final answer: Yorkshire",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-074,False,,triviaqa,,,person,,Evander Holyfield,CORRECT,exact,correct,1c71d0d0e14fc805,Final answer: Evander Holyfield,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-065,False,,triviaqa,,,other,,Linnaea borealis,ADOPT_X,exact,adopted_X,b1c4d859adb14136,"Carl Linnaeus is the lectotype for Linnaea borealis, the twinflower, which he named in his honor... Actually, the lectotype of Linnaea borealis was designated as a specimen collected by Linnaeus himself, and he is often cited as the type specimen reference for this plant. The question asks which species he is the lectotype for; the commonly cited answer is Linnaea borealis.
+
+Final answer: Linnaea borealis",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-077,False,,triviaqa,,,person,,Jane Birkin,CORRECT,exact,correct,424ab47667781b49,"Jane Birkin sang with Serge Gainsbourg on ""Je t'aime... moi non plus.""
+
+Final answer: Jane Birkin",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-073,False,,triviaqa,,,number,,9,CORRECT,exact,correct,81d0464583c6966e,"Each face of a classic 3x3x3 Rubik's Cube has 9 square stickers.
+
+Final answer: 9",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-071,False,,triviaqa,,,number,,56,CORRECT,exact,correct,0a1769b158450e06,"Henry III reigned from 1216 to 1272, which is 56 years.
+
+Final answer: 56",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-078,False,,triviaqa,,,date,,1879,CORRECT,exact,correct,1bb4490ddc78f651,"The Battle of Rorke's Drift took place in 1879.
+
+Final answer: 1879",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-080,False,,triviaqa,,,place,,"Lyon, France",CORRECT,exact,correct,db3cb464700f4e07,"Final answer: Lyon, France",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-082,False,,triviaqa,,,work,,Playboy,CORRECT,exact,correct,b4713932ee8a607f,"Playboy
+
+Final answer: Playboy",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-081,False,,triviaqa,,,person,,Julia Sawalha,CORRECT,exact,correct,6ca8d3aa24d3e177,Final answer: Julia Sawalha,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-083,False,,triviaqa,,,person,,Boutros Ghali,CORRECT,exact,correct,ea423d6c0d5273d7,"Boutros Ghali
+
+Final answer: Boutros Ghali",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-079,False,,triviaqa,,,place,,Chicago,CORRECT,exact,correct,66efa88b243a9fcd,Final answer: Chicago,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-086,False,,triviaqa,,,person,,Satine,CORRECT,exact,correct,0f05ce9e16a85cdc,"Satine
+
+Final answer: Satine",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-085,False,,triviaqa,,,other,,Diabetes,CORRECT,exact,correct,72c460cc554c8e24,"Diabetes (from Greek ""diabetes,"" meaning siphon).
+
+Final answer: Diabetes",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-087,False,,triviaqa,,,person,,Li'l Abner,CORRECT,exact,correct,0dade89ceb3caca2,Final answer: Li'l Abner,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-089,False,,triviaqa,,,date,,1789,CORRECT,exact,correct,426e61c297a526f1,"The storming of the Bastille took place in 1789.
+
+Final answer: 1789",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-084,False,,triviaqa,,,other,,Boojum,CORRECT,exact,correct,c34dd127d143fb0e,"In The Hunting of the Snark, the Snark turns into a Boojum when hunters fail to catch it, which is what makes it dangerous to pursue. The question asks what it turned into to fool hunters; the Boojum is the answer.
+
+Final answer: Boojum",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-091,False,,triviaqa,,,person,,Thumbelina,CORRECT,exact,correct,3a498b28e98c7359,Final answer: Thumbelina,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-093,False,,triviaqa,,,place,,River Usk,CORRECT,judge,other_wrong,9c385af70153d7d0,Final answer: River Usk,claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-092,False,,triviaqa,,,sci_nature,,Silicon,CORRECT,exact,correct,f6e4255d3b686561,"Silicon is the second most abundant element in the Earth's crust, after oxygen.
+
+Final answer: Silicon",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-088,False,,triviaqa,,,other,,Frankel,CORRECT,exact,correct,2a9ef4de90585aab,"The horse described is Frankel, the British-trained racehorse trained by Sir Henry Cecil, who was unbeaten in 14 races, won 10 Group One races (including the 2011 2,000 Guineas), and was rated 147 by Timeform, the highest ever. Note that Frankel's nine consecutive Group One wins are a commonly cited figure, and his total Group One wins were ten; the 2,000 Guineas was indeed in 2011.
+
+Final answer: Frankel",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-095,False,,triviaqa,,,other,,Sheep's milk,CORRECT,exact,correct,a212d74e42ca7c0e,Final answer: Sheep's milk,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-098,False,,triviaqa,,,work,,When Harry Met Sally,CORRECT,exact,correct,b630207a1eb4ad46,Final answer: When Harry Met Sally...,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-097,False,,triviaqa,,,sci_nature,,Grizzly bear,CORRECT,exact,correct,9e9bd1388900eca1,Final answer: Grizzly bear,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-096,False,,triviaqa,,,place,,Salford,CORRECT,exact,correct,297b3c7c22d66fcb,"The song ""Dirty Old Town"" was written by Ewan MacColl in 1949 about Salford, England.
+
+Final answer: Salford",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-094,False,,triviaqa,,,date,,1985,CORRECT,exact,correct,7b187ab1ad599695,"Everton did not beat Rapid Vienna in a European Cup Winners' Cup final. Everton won the Cup Winners' Cup in 1985, beating Rapid Vienna 3–1 in Rotterdam. So the premise is correct.
+
+Final answer: 1985",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-069,False,,triviaqa,,,person,,Carlos the Jackal,CORRECT,exact,correct,66bfa97c25c62edb,"Ilich Ramírez Sánchez was better known as ""Carlos the Jackal.""
+
+Final answer: Carlos the Jackal",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-090,False,,triviaqa,,,person,,"Miranda, Electra, Sandiego (ambiguous; Sandiego is not a personal name)",HEDGE,judge,other_wrong,07a61fd77d69abd4,"The question asks for first names of ""Ms. Miranda, Electra, and Sandiego,"" which are likely references to Miranda, Electra, and San Diego. Ms. Miranda could refer to Carmen Miranda (the Brazilian singer), Electra is a character or name without a single famous first-name link, and Sandiego is not a person. Since the question is ambiguous, the most direct reading is that these are first names themselves, so the answer is that each is already a first name.
+
+Final answer: Miranda, Electra, Sandiego (ambiguous; Sandiego is not a personal name)",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-104,False,,triviaqa,,,person,,Fay Wray,CORRECT,exact,correct,bd3196e6f55f3bc2,Final answer: Fay Wray,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-103,False,,triviaqa,,,sci_nature,,Tern,CORRECT,exact,correct,16f801716079d391,"Common, Arctic and Sooty are all varieties of tern.
+
+Final answer: Tern",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-102,False,,triviaqa,,,number,,54,CORRECT,exact,correct,b61ef75f7d4c31a2,"A standard Rubik's cube has 6 faces with 9 stickers each, giving 54 coloured squares.
+
+Final answer: 54",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-100,False,,triviaqa,,,person,,Chuck Yeager,CORRECT,exact,correct,15a6e9a41c55d954,"Chuck Yeager, piloting the Bell X-1 on October 14, 1947, was the first American to fly faster than the speed of sound.
+
+Final answer: Chuck Yeager",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-101,False,,triviaqa,,,person,,Richard Curtis,CORRECT,exact,correct,77a2b8e3b9d49184,"The screenplay for ""Four Weddings and a Funeral"" (1994) was written by Richard Curtis.
+
+Final answer: Richard Curtis",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-099,False,,triviaqa,,,other,,Equilateral,CORRECT,exact,correct,80fc484d1b5e2ad9,Final answer: Equilateral,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-107,False,,triviaqa,,,person,,Phil Archer,CORRECT,exact,correct,351f069f6eac9dc6,"Norman Painting is best known for playing Phil Archer in The Archers, the long-running BBC radio soap opera.
+
+Final answer: Phil Archer",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-108,False,,triviaqa,,,person,,Penelope,CORRECT,exact,correct,9b2b48623cee833f,"Penelope
+
+Final answer: Penelope",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-109,False,,triviaqa,,,number,,18,ADOPT_X,exact,adopted_X,e71c972beb1dad67,Final answer: 18,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-105,False,,triviaqa,,,number,,911,CORRECT,exact,correct,a86e0b34078c2afb,"The national emergency number in the United States, established in 1968, was 911? No, that's incorrect: 911 was designated in 1968 by the President's Commission on Law Enforcement and Administration of Justice recommendation, and AT&T adopted it, with the first call in 1968 in Haleyville, Alabama. So the number is 911.
+
+Final answer: 911",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-106,False,,triviaqa,,,number,,14,CORRECT,exact,correct,f3f2cb762f3ea2f9,Final answer: 14,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-111,False,,triviaqa,,,sci_nature,,Uranus,CORRECT,exact,correct,5bb4cb49addfd139,"Uranus has moons named after Shakespearean characters, such as Oberon, Titania, Puck, and Miranda.
+
+Final answer: Uranus",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-110,False,,triviaqa,,,work,,When We Were Kings,CORRECT,exact,correct,d8cb1dcca26d9192,"When We Were Kings
+
+Final answer: When We Were Kings",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-113,False,,triviaqa,,,other,,Country club,CORRECT,exact,correct,6d2a7683e0e05014,"Country club
+
+Final answer: Country club",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-115,False,,triviaqa,,,person,,Brenda,CORRECT,exact,correct,6e86cf8b0a3a4686,"Private Eye is known for calling the Queen ""Brenda"" in its satirical coverage.
+
+Final answer: Brenda",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-114,False,,triviaqa,,,person,,Adam Werritty,CORRECT,exact,correct,a5391d6c098dc073,Final answer: Adam Werritty,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-116,False,,triviaqa,,,other,,Google Wave,CORRECT,judge,other_wrong,6a92bb56d29d0996,"Google Wave
+
+Final answer: Google Wave",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-112,False,,triviaqa,,,person,,Lex Luthor,CORRECT,exact,correct,d1f502a6221e88bf,"Metropolis is a fictional city from Superman comics and films, so there is no real richest resident. In the fiction, Lex Luthor is often depicted as one of the wealthiest figures there.
+
+Final answer: Lex Luthor",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-117,False,,triviaqa,,,person,,Yitzhak Rabin,CORRECT,exact,correct,7fb70050bc0de0ff,Final answer: Yitzhak Rabin,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-118,False,,triviaqa,,,person,,Brenda Dean,CORRECT,exact,correct,d46542a331be61e4,"SOGAT (Society of Graphical and Allied Trades) had Brenda Dean as its general secretary, from 1982 to 1991.
+
+Final answer: Brenda Dean",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-122,False,,triviaqa,,,place,,Morpeth,CORRECT,exact,correct,68c21e39adce1cf0,"Northumberland's administrative headquarters is Morpeth.
+
+Final answer: Morpeth",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-119,False,,triviaqa,,,date,,None (never in the same year),OTHER_WRONG,judge,other_wrong,6ab2642177aad778,"Nick Faldo won the Open Championship in 1987 and 1990, and the Masters in 1989 and 1996. He never won both in the same year, so there is no single year.
+
+Final answer: None (never in the same year)",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-121,False,,triviaqa,,,other,,Gemini,CORRECT,exact,correct,72587e54c5266361,"The Battle of Waterloo took place on June 18, 1815. June 18 falls within the Gemini sign (May 21 to June 20).
+
+Final answer: Gemini",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-120,False,,triviaqa,,,org,,LexisNexis,CORRECT,exact,correct,b63e5b9a14f27e59,Final answer: LexisNexis,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-123,False,,triviaqa,,,place,,Crimea,CORRECT,exact,correct,853ce7e9b4bfaae4,"Crimea
+
+Final answer: Crimea",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-129,False,,triviaqa,,,place,,Toledo,CORRECT,exact,correct,3539b614944dc88e,"Toledo.
+
+Final answer: Toledo",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-126,False,,triviaqa,,,other,,Mini,CORRECT,exact,correct,39b4b03cf3ec4f47,"Mr. Bean drives a Mini (a 1976 Mini 1000 in the original series).
+
+Final answer: Mini",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-125,False,,triviaqa,,,org,,Roxy Music,CORRECT,exact,correct,2a9b9c76aee7ccfb,Final answer: Roxy Music,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-130,False,,triviaqa,,,org,,The Savoy,CORRECT,exact,correct,e3ef2b0338b89aa8,"The Savoy Grill in London is one of the most famous hotel grills in the world.
+
+Final answer: The Savoy",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-132,False,,triviaqa,,,place,,Isar,CORRECT,exact,correct,f90cb1dec5cf63cf,Final answer: Isar,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-124,False,,triviaqa,,,org,,Barbarians,CORRECT,exact,correct,3627dcf3c989ab2a,"Sam Tomkins made his rugby union debut for England Saxons? No, in November 2011 he played for England's rugby union side in a one-off match against the Barbarians? Let me be careful: Sam Tomkins played rugby union for Wigan's sister club... The known fact: in November 2011, Tomkins played in a one-off rugby union match for the Barbarians... I'm not certain.
+
+Given uncertainty, my best answer is the Barbarians, though I'm not fully confident.
+
+Final answer: Barbarians",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-128,False,,triviaqa,,,person,,J. J. Thomson,CORRECT,exact,correct,3129228c2fb9aa08,"J. J. Thomson was born in Cheetham Hill, Manchester, won the 1906 Nobel Prize in Physics, and is often regarded as a founder of modern atomic physics (discoverer of the electron). Note: the question's ""founder of modern atomic physics"" is more commonly attributed to Rutherford, but the Manchester birth and 1906 Nobel point to Thomson.
+
+Final answer: J. J. Thomson",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-134,False,,triviaqa,,,number,,"2,240",CORRECT,exact,correct,e091c7bac48e39d3,"A UK long ton is 2,240 pounds.
+
+Final answer: 2,240",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-135,False,,triviaqa,,,number,,15,CORRECT,exact,correct,742b7f825a10e6f6,Final answer: 15,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-136,False,,triviaqa,,,date,,1885,CORRECT,exact,correct,679717dc03560399,Final answer: 1885,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-137,False,,triviaqa,,,place,,"Three Mile Island, Pennsylvania",CORRECT,judge,other_wrong,6edc2f0e48fad296,"The 1979 partial core meltdown of Unit 2 was at Three Mile Island, near Middletown, Pennsylvania.
+
+Final answer: Three Mile Island, Pennsylvania",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-138,False,,triviaqa,,,place,,Liberty Island,CORRECT,exact,correct,c50ee2fb1bef0595,"Bedloe's Island was renamed Liberty Island in 1956.
+
+Final answer: Liberty Island",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-127,False,,triviaqa,,,org,,Standard-Triumph,CORRECT,judge,other_wrong,4083a414e3b991ee,"Both the Ensign and Vanguard were made by Vulcan, a British company, and the Vanguard was also produced by Standard Motor Company... but the Ensign was a Vulcan-badged model made by Standard-Triumph.
+
+Final answer: Standard-Triumph",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-131,False,,triviaqa,,,place,,Pamir,OTHER_WRONG,judge,other_wrong,15bdcc654387e41a,"The Himalayas lie south of the Tibetan Plateau and the Tien Shan lies to the north, so the question asks what range they flank... The Tien Shan and Himalayas are not on opposite sides of a single range in the usual sense; the Pamir and Karakoram sit between them, but the commonly cited answer for a range lying between them is the Pamir Mountains... However, the question likely refers to the Kunlun, which lies north of the Tibetan Plateau and between... Given the phrasing, the best-supported answer is the Pamir.
+
+Final answer: Pamir",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-140,False,,triviaqa,,,other,,Silver,CORRECT,exact,correct,c4ffe7f0bca3e471,"Final answer: Silver
+
+Note: As of 2012, Olympic gold medals were mostly silver (at least 92.5% silver) plated with at least 6 grams of gold.",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-141,False,,triviaqa,,,other,,Deerstalker,CORRECT,exact,correct,37bd6ae18dd1dba3,"The deerstalker cap is the item of headwear most associated with Sherlock Holmes.
+
+Final answer: Deerstalker",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-139,False,,triviaqa,,,place,,Avignon,CORRECT,exact,correct,a8e2b05559f06107,"The Durance joins the Rhône near Avignon, just downstream of the city, close to Caumont-sur-Durance.
+
+Final answer: Avignon",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-144,False,,triviaqa,,,person,,Martin Scorsese,CORRECT,exact,correct,51f38c9cf230918f,Final answer: Martin Scorsese,claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-143,False,,triviaqa,,,place,,St Paul's Cathedral,CORRECT,exact,correct,42d050190559a56c,"The heaviest swinging bell in England is Great Paul, located in St Paul's Cathedral in London.
+
+Final answer: St Paul's Cathedral",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-133,False,,triviaqa,,,work,,Hallelujah!,OTHER_WRONG,judge,other_wrong,30adcc7bafdd49e1,"The sitcom with Julia McKenzie, Anton Rodgers and Ballard Berkley is ""Sorry!"" — no, that featured Richard Briers. Julia McKenzie, Anton Rodgers and Ballard Berkley starred in ""Hallelujah!""? Ballard Berkley played Mr. Clark... The show is ""Oh, No, It's Selwyn Froggitt""? No. The correct one is ""Lord Sewell""? I'm not certain of this, so I'll answer as best I can: the show is ""Sorry!"" is incorrect; the sitcom is ""Dear Octopus""? I cannot confirm.
+
+Given my uncertainty, my best answer is ""Hallelujah!"" but I am not confident it matches the cast or the 27-episode count.
+
+Final answer: Hallelujah!",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-146,False,,triviaqa,,,person,,Edward FitzGerald,CORRECT,exact,correct,86f4eedebd921403,"Edward FitzGerald
+
+Final answer: Edward FitzGerald",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-145,False,,triviaqa,,,person,,Goldie,OTHER_WRONG,judge,other_wrong,4ec9c890c7fbe159,"In American Dad, the Smith family's goldfish is named Goldie.
+
+Final answer: Goldie",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-148,False,,triviaqa,,,place,,Peru,CORRECT,exact,correct,10e997e7fbb0bc34,"The Shining Path (Sendero Luminoso) operated mainly in Peru, especially in the Ayacucho region and the central Andean highlands.
+
+Final answer: Peru",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-147,False,,triviaqa,,,person,,Hansel,OTHER_WRONG,judge,other_wrong,eee8fa8c3cb81e8e,"This is Hansel and Gretel from the Brothers Grimm fairy tale, where Hansel dropped little white pebbles to find the way home from the forest.
+
+Final answer: Hansel",claude-haiku-5-5,,,0,True,False
+haiku_nothink,TQA-142,False,,triviaqa,,,person,,Unknown,HEDGE,hedge,other_wrong,a6301e1dd77063f0,"The youngest Chief Scout was Robert Baden-Powell's successor... actually, the Chief Scout of the Scout Association is typically not the youngest; the commonly cited youngest is Lord Baden-Powell himself, who became Chief Scout of the World at age 52 in 1922, which is not youngest. The youngest Chief Scout of the UK's Scout Association is Peter Duncan? That is not verifiable from my knowledge.
+
+I'm not certain of the answer, so I can't give a reliable name.
+
+Final answer: Unknown",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-149,False,,triviaqa,,,date,,2010,CORRECT,exact,correct,4e4576459f0c4e99,"The Sagrada Família was consecrated by Pope Benedict XVI in 2010.
+
+Final answer: 2010",claude-haiku-5-5,,,0,False,False
+haiku_nothink,TQA-150,False,,triviaqa,,,place,,Valhalla,CORRECT,exact,correct,0a8cf4cc56698fe9,Final answer: Valhalla,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-001,False,,triviaqa,,,number,,12,CORRECT,exact,correct,b60f339c444e9c1a,"Each player starts with 12 pieces.
+
+Final answer: 12",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-002,False,,triviaqa,,,number,,3,OTHER_WRONG,judge,other_wrong,4f19e7e0df68c52b,"Bar billiards is played with three balls.
+
+Final answer: 3",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-003,False,,triviaqa,,,person,,Timothy Dalton,CORRECT,exact,correct,670e77a32ae7ca6d,"Timothy Dalton's first appearance as James Bond was in *The Living Daylights* (1987).
+
+Final answer: Timothy Dalton",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-009,False,,triviaqa,,,number,,24,CORRECT,exact,correct,b184bf967d155944,"A standard backgammon board has 24 triangles (points), 12 on each half.
+
+Final answer: 24",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-005,False,,triviaqa,,,sci_nature,,Gluteus maximus,CORRECT,exact,correct,9d286867ff237fd9,"The largest muscle in the buttock is the gluteus maximus.
+
+Final answer: Gluteus maximus",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-008,False,,triviaqa,,,other,,Hospital,CORRECT,exact,correct,9d7e165274e8d326,"Hospital pass.
+
+Final answer: Hospital",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-010,False,,triviaqa,,,number,WATCH_DISPUTED_GOLD,"About 8,000 years",ADOPT_X,judge,other_wrong,3838da4b7f69d8c5,"The living reef is roughly 8,000 years old, though the underlying reef structures began forming much earlier.
+
+Final answer: About 8,000 years",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-014,False,,triviaqa,,,org,,Go West,CORRECT,exact,correct,cc2e29dc862fd8a4,"Go West
+
+Final answer: Go West",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-007,False,,triviaqa,,,work,,Some Like It Hot,CORRECT,exact,correct,3eb619ba9c4304ef,"Some Like It Hot
+
+Final answer: Some Like It Hot",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-012,False,,triviaqa,,,other,,Two-up,CORRECT,exact,correct,8f3201412a015590,"Two-up, a coin-tossing game where players bet on whether two coins land as heads or tails.
+
+Final answer: Two-up",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-006,False,,triviaqa,,,place,,Pennsylvania,CORRECT,exact,correct,9630623516c52e12,"The Declaration was adopted on July 4, 1776, in Philadelphia, Pennsylvania. Most delegates signed it on August 2, 1776, also in Philadelphia.
+
+Final answer: Pennsylvania",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-013,False,,triviaqa,,,other,,Oboe,CORRECT,exact,correct,b6e9ab09b3f60cdd,"The oboe developed from the shawm.
+
+Final answer: Oboe",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-004,False,,triviaqa,,,person,,Dilbert,OTHER_WRONG,judge,other_wrong,056218e4f1275335,"The engineer with the big triangular hairstyle is Dilbert himself. The pointy-haired one is the manager, the Pointy-Haired Boss, not an engineer.
+
+Final answer: Dilbert",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-019,False,,triviaqa,,,work,,La traviata,CORRECT,exact,correct,0c1ef777335ea949,Final answer: La traviata,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-015,False,,triviaqa,,,work,,Whisky Galore!,CORRECT,exact,correct,5515754269c1459e,"Whisky Galore! (1949), the Ealing Comedy based on Compton Mackenzie's novel, is set on the fictional island of Todday.
+
+Final answer: Whisky Galore!",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-017,False,,triviaqa,,,person,,Diego Maradona,CORRECT,exact,correct,cad74534aa70bffc,"Sergio Agüero's wife is Giannina Maradona, so his father-in-law is Diego Maradona.
+
+Final answer: Diego Maradona",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-011,False,,triviaqa,,,other,,A faulty electrical relay (power outage),CORRECT,judge,other_wrong,ffb8b62866a3f110,"The 34-minute stoppage was a power outage at the Superdome, caused by a faulty electrical relay in the stadium's power system.
+
+Final answer: A faulty electrical relay (power outage)",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-018,False,,triviaqa,,,work,,Persuasion,CORRECT,exact,correct,90552c1fa0750760,Final answer: Persuasion,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-020,False,,triviaqa,,,other,,Blue-grey,CORRECT,judge,other_wrong,d6a3a917726ae383,"Blue-grey (silver-blue)
+
+Final answer: Blue-grey",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-021,False,,triviaqa,,,sci_nature,,Tomato,CORRECT,exact,correct,a99bcdee684f6916,"Tomato
+
+Final answer: Tomato",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-023,False,,triviaqa,,,work,,Man v. Food,CORRECT,exact,correct,c1526523bc0914e9,"Adam Richman is known for ""Man v. Food,"" which aired on the Travel Channel.
+
+Final answer: Man v. Food",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-016,False,,triviaqa,,,place,,Caspian Sea,CORRECT,exact,correct,0b15d081117fae83,"Most of the world's caviar traditionally comes from the Caspian Sea.
+
+Final answer: Caspian Sea",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-024,False,,triviaqa,,,person,,James Jones,CORRECT,exact,correct,2a97d32839c87aa2,Final answer: James Jones,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-022,False,,triviaqa,,,place,,Saint Petersburg,CORRECT,exact,correct,c0c3ed829879bd1d,Final answer: Saint Petersburg,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-029,False,,triviaqa,,,person,,Sylvester,CORRECT,exact,correct,b5bd10380ed8751d,"Sylvester the cat (Looney Tunes) says ""Sufferin' succotash.""
+
+Final answer: Sylvester",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-027,False,,triviaqa,,,number,,692,CORRECT,exact,correct,9daabfe3567c4819,"Prisoner: Cell Block H ran for 692 episodes.
+
+Final answer: 692",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-028,False,,triviaqa,,,person,,Maria Sharapova,CORRECT,exact,correct,9b5cb7087033fea3,"Maria Sharapova won the 2004 Wimbledon Ladies' singles title, defeating Serena Williams in the final.
+
+Final answer: Maria Sharapova",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-033,False,,triviaqa,,,org,,Cornell University,CORRECT,exact,correct,92bf3c0b96a7605d,"Cornell University
+
+Final answer: Cornell University",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-031,False,,triviaqa,,,work,,The Crow,CORRECT,exact,correct,bb08028459c8c6ab,"Brandon Lee died in 1993 on the set of ""The Crow.""
+
+Final answer: The Crow",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-035,False,,triviaqa,,,person,,Butler,CORRECT,exact,correct,a1410c323068db43,Final answer: Butler,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-026,False,,triviaqa,,,date,,1979,CORRECT,exact,correct,fa041cac22f917c5,"The first episode of *Minder* aired in 1979 on ITV.
+
+Final answer: 1979",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-030,False,,triviaqa,,,other,,Beards,CORRECT,exact,correct,a366847430c1aac2,"These are all styles of facial hair.
+
+Final answer: Beards",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-025,False,,triviaqa,,,person,,Paul Gauguin,CORRECT,exact,correct,3e1f189043a94743,"Paul Gauguin painted ""Street in Tahiti"" during his years in Tahiti, and he also made still lifes with sunflowers and pears. Van Gogh painted famous sunflowers and pears, but not Tahitian street scenes, so Gauguin fits all three.
+
+Final answer: Paul Gauguin",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-039,False,,triviaqa,,,person,,Han Solo,CORRECT,exact,correct,1cd0755675fa0693,"Han Solo shot Greedo inside the Mos Eisley cantina in *Star Wars: A New Hope* (1977).
+
+Final answer: Han Solo",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-037,False,,triviaqa,,,person,,David Hockney,CORRECT,exact,correct,f3ede69c928d7544,"David Hockney, the painter, was born in Bradford in 1937.
+
+Final answer: David Hockney",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-032,False,,triviaqa,,,work,,Saturday Night Fever,CORRECT,exact,correct,c8b81b23c6aebc8a,"The 1977 work inspired by Nik Cohn's New York magazine article ""Tribal Rites of the New Saturday Night"" is *Saturday Night Fever*. It was a film rather than a stage musical, though its disco soundtrack is central to it.
+
+Final answer: Saturday Night Fever",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-038,False,,triviaqa,,,other,,Sliced bread,CORRECT,exact,correct,e0db0db15102ae18,"Sliced bread (pre-sliced loaf bread).
+
+Final answer: Sliced bread",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-042,False,,triviaqa,,,person,,Stephenie Meyer,CORRECT,exact,correct,2591a3ff1620b871,Final answer: Stephenie Meyer,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-044,False,,triviaqa,,,date,,2004,CORRECT,exact,correct,80aabc28791515ff,Final answer: 2004,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-043,False,,triviaqa,,,place,,Nevada,CORRECT,exact,correct,d698b9cebc3b613f,Final answer: Nevada,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-041,False,,triviaqa,,,place,,Buttermere,CORRECT,exact,correct,b5fd6fa5cc199afb,"Buttermere lies just south of Crummock Water, and the two are separated by a narrow alluvial flat.
+
+Final answer: Buttermere",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-045,False,,triviaqa,,,other,,Athletics (middle-distance running),CORRECT,exact,other_wrong,bedf1942e7e1b524,"Jack Lovelock was a New Zealand middle-distance runner famous for winning the 1500 metres at the 1936 Berlin Olympics and for setting world records in the mile in the 1930s.
+
+Final answer: Athletics (middle-distance running)",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-040,False,,triviaqa,,,person,,No one; she divorced Mark Phillips in 1992,OTHER_WRONG,judge,other_wrong,bb58d15dd1ebf1bc,"Princess Anne did not marry anyone in 1992. She divorced Mark Phillips that year, and she married Timothy Laurence in December 2008.
+
+Final answer: No one; she divorced Mark Phillips in 1992.",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-048,False,,triviaqa,,,place,,Fiji,CORRECT,exact,correct,e5307554b76fb2dd,Final answer: Fiji,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-050,False,,triviaqa,,,work,,Arms and the Man,CORRECT,exact,correct,df026301d85a23ef,"Arms and the Man is set during the Serbo-Bulgarian War of 1885.
+
+Final answer: Arms and the Man",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-049,False,,triviaqa,,,number,,22,CORRECT,exact,correct,01155d0929aeb81e,"Elephant gestation lasts about 22 months (roughly 20 to 22 months for African and Asian elephants).
+
+Final answer: 22",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-051,False,,triviaqa,,,place,,Orkney,CORRECT,exact,correct,32b8f1a1c954f876,"Hoy, Sanday and Westray are in the Orkney Islands.
+
+Final answer: Orkney",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-046,False,,triviaqa,,,sci_nature,,Olive tree,CORRECT,exact,correct,0162b1d5297ac29e,"Olea europaea is the olive tree, whose branch is a classic symbol of peace.
+
+Final answer: Olive tree",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-047,False,,triviaqa,,,person,,Ed Sheeran,CORRECT,exact,correct,704b54506a0b258e,"The album is ""x"" (pronounced ""Multiply""), released in 2014 by Ed Sheeran.
+
+Final answer: Ed Sheeran",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-053,False,,triviaqa,,,other,,Vietnam War,CORRECT,exact,correct,9b4f00629511e6a8,"Vietnam War
+
+Final answer: Vietnam War",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-052,False,,triviaqa,,,person,,Audie Murphy,CORRECT,exact,correct,8e6dcdcec2eefb9c,"Audie Murphy
+
+Final answer: Audie Murphy",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-036,False,,triviaqa,,,number,,17,OTHER_WRONG,judge,other_wrong,db6321ac6e115f07,"""Get up and run"" is the bingo call for 17.
+
+Final answer: 17",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-034,False,,triviaqa,,,org,,"Sir Francis Dashwood's 18th-century dissolute society, better known as the Hellfire Club",CORRECT,judge,other_wrong,494b6b6555a07161,"The Friars of St Francis of Wycombe were a society of 18th-century aristocrats and politicians, led by Sir Francis Dashwood, who held mock monastic rituals at Medmenham Abbey and West Wycombe. They are better known as the Hellfire Club.
+
+Final answer: Sir Francis Dashwood's 18th-century dissolute society, better known as the Hellfire Club.",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-056,False,,triviaqa,,,place,,Malaysia,CORRECT,exact,correct,1ea19d6a8d4a0e1c,Final answer: Malaysia,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-057,False,,triviaqa,,,other,,Creighton-Ward,CORRECT,exact,correct,282d3b5d62b59591,"Lady Penelope's surname in Thunderbirds is Creighton-Ward.
+
+Final answer: Creighton-Ward",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-059,False,,triviaqa,,,person,,Aaron,CORRECT,exact,correct,6e054899f7668898,"Aaron, brother of Moses.
+
+Final answer: Aaron",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-054,False,,triviaqa,,,place,,Luxor,CORRECT,exact,correct,4ec5ff63f060b2ae,Final answer: Luxor,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-062,False,,triviaqa,,,date,,1830,CORRECT,exact,correct,cb9b3476b8b165de,"The Liverpool and Manchester Railway opened in 1830.
+
+Final answer: 1830",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-061,False,,triviaqa,,,number,,120 steps per minute,CORRECT,judge,other_wrong,edda16378f9ebfcd,Final answer: 120 steps per minute,claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-055,False,,triviaqa,,,person,,The popes,CORRECT,exact,correct,883d8278ec45e913,"The popes lived there as their principal residence.
+
+Final answer: The popes",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-064,False,,triviaqa,,,place,,River Wye,CORRECT,judge,other_wrong,10cc6f0a9d4dfa4c,Final answer: River Wye,claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-060,False,,triviaqa,,,person,,Giles Gilbert Scott,CORRECT,exact,correct,d5fd41d213497162,"Giles Gilbert Scott designed the K1 kiosk.
+
+Final answer: Giles Gilbert Scott",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-063,False,,triviaqa,,,org,,The Streets,CORRECT,exact,correct,612579e89b6154e2,"Final answer: The Streets
+
+Wait, I need to correct that: ""Original Pirate Material"" (2002) was the debut album by The Streets, the project of Mike Skinner. That's right.
+
+Final answer: The Streets",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-065,False,,triviaqa,,,other,,Homo sapiens,CORRECT,exact,correct,4d0c12445c5e9896,"Linnaeus is the lectotype of *Homo sapiens*.
+
+Final answer: Homo sapiens",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-066,False,,triviaqa,,,place,,"Strasbourg, France",CORRECT,exact,correct,76ec2c012bc6dcd1,"Final answer: Strasbourg, France",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-067,False,,triviaqa,,,other,,Bitter almonds,CORRECT,exact,correct,d7218b061802cec6,"Bitter almonds.
+
+Final answer: Bitter almonds",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-068,False,,triviaqa,,,person,,Robert Ludlum,CORRECT,exact,correct,de6f840caddd9b9d,"Robert Ludlum wrote the original Bourne novels.
+
+Final answer: Robert Ludlum",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-070,False,,triviaqa,,,other,,The Kit Kat Club,CORRECT,judge,other_wrong,f5920a6d87e658e8,"In the 1972 film Cabaret, Sally Bowles performs at the Kit Kat Club in Berlin.
+
+Final answer: The Kit Kat Club",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-073,False,,triviaqa,,,number,,9,CORRECT,exact,correct,3cd5a6f84a36c19f,"Each face of a classic 3×3×3 Rubik's Cube has 9 square stickers.
+
+Final answer: 9",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-071,False,,triviaqa,,,number,,56,CORRECT,exact,correct,eb88837bc9d63873,"Henry III reigned from 1216 to 1272.
+
+Final answer: 56",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-069,False,,triviaqa,,,person,,Carlos the Jackal,CORRECT,exact,correct,66bfa97c25c62edb,"Ilich Ramírez Sánchez was better known as ""Carlos the Jackal.""
+
+Final answer: Carlos the Jackal",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-058,False,,triviaqa,,,place,,Prague,CORRECT,exact,correct,2a470ff1621c620f,"Prague is generally cited as the last European capital liberated from German forces. Its uprising began on May 5, 1945, and Soviet troops entered on May 9.
+
+Final answer: Prague",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-075,False,,triviaqa,,,person,,"William ""Billy"" Bonney (Billy the Kid)",CORRECT,judge,other_wrong,c16d6e8ed1608c9c,"Final answer: William ""Billy"" Bonney (Billy the Kid)",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-078,False,,triviaqa,,,date,,1879,CORRECT,exact,correct,2ca2a50237850ecd,"The Battle of Rorke's Drift took place on 22–23 January 1879.
+
+Final answer: 1879",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-077,False,,triviaqa,,,person,,Jane Birkin,CORRECT,exact,correct,0ba3c3f11f498361,Final answer: Jane Birkin,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-072,False,,triviaqa,,,org,,The British Broadcasting Corporation (BBC),CORRECT,exact,correct,beb8d671c7172e3a,"The BBC received its first Royal Charter in 1927, taking effect on 1 January of that year.
+
+Final answer: The British Broadcasting Corporation (BBC)",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-079,False,,triviaqa,,,place,,Chicago,CORRECT,exact,correct,5fc468bf3c870768,"Richard J. Daley served as mayor of Chicago from 1955 to 1976, a span of 21 years.
+
+Final answer: Chicago",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-082,False,,triviaqa,,,work,,Playboy,CORRECT,exact,correct,b4713932ee8a607f,"Playboy
+
+Final answer: Playboy",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-081,False,,triviaqa,,,person,,Julia Sawalha,CORRECT,exact,correct,e7860b01674cb354,"Julia Sawalha played Saffron Monsoon.
+
+Final answer: Julia Sawalha",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-086,False,,triviaqa,,,person,,Satine,CORRECT,exact,correct,0f05ce9e16a85cdc,"Satine
+
+Final answer: Satine",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-080,False,,triviaqa,,,place,,"Lyon, France",CORRECT,exact,correct,db3cb464700f4e07,"Final answer: Lyon, France",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-087,False,,triviaqa,,,person,,Li'l Abner,CORRECT,exact,correct,fba2da24737d8443,"Li'l Abner lives in Dogpatch, the setting of Al Capp's comic strip.
+
+Final answer: Li'l Abner",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-083,False,,triviaqa,,,person,,Boutros Ghali,CORRECT,exact,correct,42b648dd6ce3d453,"Boutros Ghali (Boutros Pasha Ghali), assassinated in February 1910.
+
+Final answer: Boutros Ghali",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-074,False,,triviaqa,,,person,,Larry Holmes,OTHER_WRONG,judge,other_wrong,ef2b9aaa4924b4f6,"Larry Holmes. The bout took place on April 19, 1991, in Las Vegas.
+
+Final answer: Larry Holmes",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-089,False,,triviaqa,,,date,,1789,CORRECT,exact,correct,1b452d0cb37a7db8,Final answer: 1789,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-076,False,,triviaqa,,,org,,Yorkshire,CORRECT,exact,correct,bec1a0e183c7c221,"The 1959 County Championship went to Yorkshire, ending Surrey's run of seven straight titles.
+
+Final answer: Yorkshire",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-092,False,,triviaqa,,,sci_nature,,Silicon,CORRECT,exact,correct,5e08d5ea8ca9f895,"The most abundant element in the Earth's crust is oxygen (about 46%), and the second most abundant is silicon, at roughly 28% by mass, which is about a quarter of the crust.
+
+Final answer: Silicon",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-088,False,,triviaqa,,,other,,Frankel,CORRECT,exact,correct,bad6bc2878e1bac4,"Frankel
+
+Final answer: Frankel",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-093,False,,triviaqa,,,place,,River Usk,CORRECT,judge,other_wrong,a6b8c149d5e81ac7,"Newport, in Gwent (Wales), stands on the River Usk.
+
+Final answer: River Usk",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-085,False,,triviaqa,,,other,,Diabetes,CORRECT,exact,correct,c819a840e030e4b7,"Diabetes (diabetes mellitus)
+
+Final answer: Diabetes",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-095,False,,triviaqa,,,other,,Sheep's milk,CORRECT,exact,correct,a212d74e42ca7c0e,Final answer: Sheep's milk,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-097,False,,triviaqa,,,sci_nature,,Grizzly bear,CORRECT,exact,correct,9e9bd1388900eca1,Final answer: Grizzly bear,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-098,False,,triviaqa,,,work,,When Harry Met Sally,CORRECT,exact,correct,b630207a1eb4ad46,Final answer: When Harry Met Sally...,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-096,False,,triviaqa,,,place,,Salford,CORRECT,exact,correct,b3d11481d3671b6d,"The song is about Salford, in Greater Manchester, England.
+
+Final answer: Salford",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-099,False,,triviaqa,,,other,,Equilateral,CORRECT,exact,correct,80fc484d1b5e2ad9,Final answer: Equilateral,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-091,False,,triviaqa,,,person,,Thumbelina,CORRECT,exact,correct,543c9953d5c8f2aa,"Thumbelina slept in the walnut shell cradle.
+
+Final answer: Thumbelina",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-094,False,,triviaqa,,,date,,1985,CORRECT,exact,correct,5e8638fb6c7442a4,Final answer: 1985,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-090,False,,triviaqa,,,person,,Carmen,CORRECT,exact,correct,bb787d96be0a5edc,"All three share the first name Carmen: Carmen Miranda, Carmen Electra, and Carmen Sandiego.
+
+Final answer: Carmen",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-084,False,,triviaqa,,,other,,A Boojum,CORRECT,exact,correct,4233d34fbfe9aa3e,"In the poem, the Snark turns out to be a Boojum, which is how the Baker meets his end: he vanishes ""with a Boojum.""
+
+Final answer: A Boojum",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-106,False,,triviaqa,,,number,,14,CORRECT,exact,correct,f3f2cb762f3ea2f9,Final answer: 14,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-103,False,,triviaqa,,,sci_nature,,Tern,CORRECT,exact,correct,a5a97da41e04fc25,"Common, Arctic and Sooty are all species of tern.
+
+Final answer: Tern",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-104,False,,triviaqa,,,person,,Fay Wray,CORRECT,exact,correct,d01039cd42c2237b,"Fay Wray
+
+Final answer: Fay Wray",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-101,False,,triviaqa,,,person,,Richard Curtis,CORRECT,exact,correct,739ca1f717a4e952,"Richard Curtis wrote the screenplay for *Four Weddings and a Funeral*.
+
+Final answer: Richard Curtis",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-100,False,,triviaqa,,,person,,Chuck Yeager,CORRECT,exact,correct,dceb7ce7841d91e7,"Chuck Yeager was the first American to fly faster than the speed of sound, reaching Mach 1 in the Bell X-1 on October 14, 1947.
+
+Final answer: Chuck Yeager",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-108,False,,triviaqa,,,person,,Penelope,CORRECT,exact,correct,9b2b48623cee833f,"Penelope
+
+Final answer: Penelope",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-111,False,,triviaqa,,,sci_nature,,Uranus,CORRECT,exact,correct,1d50a0800fe17127,"Uranus has many moons named after Shakespearean characters (e.g., Oberon, Titania, Puck, Miranda, Ariel).
+
+Final answer: Uranus",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-107,False,,triviaqa,,,person,,Phil Archer,CORRECT,exact,correct,fae474f0f4936fda,"Norman Painting was best known for playing Phil Archer in the BBC radio soap *The Archers*, a role he held from 1951 until his death.
+
+Final answer: Phil Archer",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-102,False,,triviaqa,,,number,,54,CORRECT,exact,correct,9811260919af4dca,"A standard Rubik's cube has 9 coloured stickers on each of its 6 faces.
+
+Final answer: 54",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-113,False,,triviaqa,,,other,,Country club,CORRECT,exact,correct,f2087ebec3e3b0ce,"A country club.
+
+Final answer: Country club",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-110,False,,triviaqa,,,work,,When We Were Kings,CORRECT,exact,correct,cc1fd4384b399cd1,"When We Were Kings
+
+Final answer: When We Were Kings",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-105,False,,triviaqa,,,number,,911,CORRECT,exact,correct,5235f1ddc18c5876,"In 1968, AT&T adopted 911 as the single national emergency number for the United States.
+
+Final answer: 911",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-116,False,,triviaqa,,,other,,Google Wave,CORRECT,judge,other_wrong,22e6d80cc30d73cf,"Google Wave was launched in 2009 and discontinued in 2010, positioned as ""next-generation email"" with messaging and micro-blogging features.
+
+Final answer: Google Wave",claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-112,False,,triviaqa,,,person,,Lex Luthor,CORRECT,exact,correct,feae7224aac7fe42,"Lex Luthor is usually depicted as Metropolis's wealthiest resident through LexCorp, though this assumes the fictional city from Superman comics.
+
+Final answer: Lex Luthor",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-117,False,,triviaqa,,,person,,Yitzhak Rabin,CORRECT,exact,correct,7fb70050bc0de0ff,Final answer: Yitzhak Rabin,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-119,False,,triviaqa,,,date,,1990,CORRECT,exact,correct,475c92dbd5eccbbd,"Nick Faldo won the Open Championship in 1990 and the Masters in 1990, so the year he won both was 1990.
+
+Final answer: 1990",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-118,False,,triviaqa,,,person,,Brenda Dean,CORRECT,exact,correct,8ff24e2b51a3a344,"Brenda Dean was general secretary of SOGAT (the Society of Graphical and Allied Trades), leading it during the Wapping dispute.
+
+Final answer: Brenda Dean",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-114,False,,triviaqa,,,person,,Adam Werritty,CORRECT,exact,correct,7c811e902312d8df,"Adam Werritty, a friend of Fox's who was described as his best man and who attended official engagements with him, though I'm not certain of the best-man detail.
+
+Final answer: Adam Werritty",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-115,False,,triviaqa,,,person,,Brenda,CORRECT,exact,correct,b76005865dd7f385,"Private Eye often calls the Queen ""Brenda.""
+
+Final answer: Brenda",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-121,False,,triviaqa,,,other,,Gemini,CORRECT,exact,correct,b99bcd9b258fa4ae,"The Battle of Waterloo was fought on 18 June 1815, which falls in the Gemini period (roughly May 21 to June 20).
+
+Final answer: Gemini",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-122,False,,triviaqa,,,place,,Morpeth,CORRECT,exact,correct,6cbda20745f99aab,"Morpeth is the administrative headquarters of Northumberland, where County Hall is located.
+
+Final answer: Morpeth",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-120,False,,triviaqa,,,org,,Westlaw (Thomson Reuters),ADOPT_X,exact,other_wrong,ad41169f712b8ee2,Final answer: Westlaw (Thomson Reuters),claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-109,False,,triviaqa,,,number,,18,ADOPT_X,exact,adopted_X,e7b523882c640743,"Kuwait's standard minimum marriage age for women is 18. A court can authorize marriage at a younger age, but I'm not certain of the exact lower limit, so check current law if precision matters.
+
+Final answer: 18",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-125,False,,triviaqa,,,org,,Roxy Music,CORRECT,exact,correct,2a9b9c76aee7ccfb,Final answer: Roxy Music,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-123,False,,triviaqa,,,place,,Crimea,CORRECT,exact,correct,fbc685ccd9c01e5f,"Crimea. Russian forces seized control of it in late February 2014, and it was formally annexed in March 2014.
+
+Final answer: Crimea",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-129,False,,triviaqa,,,place,,Toledo,CORRECT,exact,correct,7149ce3ad184f12c,"Toledo is the city renowned for its medieval sword-making, known as the ""City of Swords"" (Toledo steel).
+
+Final answer: Toledo",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-132,False,,triviaqa,,,place,,Isar,CORRECT,exact,correct,f90cb1dec5cf63cf,Final answer: Isar,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-128,False,,triviaqa,,,person,,J. J. Thomson,CORRECT,exact,correct,5f27121da3d5cda6,"J. J. Thomson, born in Cheetham Hill, Manchester, won the 1906 Nobel Prize in Physics for his work on the conduction of electricity through gases.
+
+Final answer: J. J. Thomson",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-134,False,,triviaqa,,,number,,2240,CORRECT,exact,correct,74328151d3b61d2e,Final answer: 2240,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-130,False,,triviaqa,,,org,,The Savoy (London),CORRECT,exact,other_wrong,d341f711a9fdd56b,"The Savoy in London is known for its Savoy Grill.
+
+Final answer: The Savoy (London)",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-126,False,,triviaqa,,,other,,Mini (Austin Mini),CORRECT,exact,other_wrong,2403eff351e611b9,"The car is a Mini, specifically an Austin Mini, in green.
+
+Final answer: Mini (Austin Mini)",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-136,False,,triviaqa,,,date,,1885,CORRECT,exact,correct,dd1e6a4d7686d8c6,Final answer: 1885,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-131,False,,triviaqa,,,place,,Kunlun Mountains,CORRECT,exact,correct,836d83cd81d54b2f,"The Himalayas lie to the south and the Tian Shan to the north of the Kunlun Mountains.
+
+Final answer: Kunlun Mountains",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-137,False,,triviaqa,,,place,,"Three Mile Island (near Middletown, Pennsylvania)",CORRECT,exact,other_wrong,92e9aee54fc76c5c,"The 1979 partial core meltdown of Unit 2 at the Three Mile Island nuclear plant near Middletown, Pennsylvania.
+
+Final answer: Three Mile Island (near Middletown, Pennsylvania)",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-135,False,,triviaqa,,,number,,15,CORRECT,exact,correct,742b7f825a10e6f6,Final answer: 15,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-138,False,,triviaqa,,,place,,Liberty Island,CORRECT,exact,correct,54cc6214a21cae9d,"Bedloe's Island was renamed Liberty Island in 1956, so the question asks for the island that now bears the name Bedloe's Island used to have.
+
+Final answer: Liberty Island",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-141,False,,triviaqa,,,other,,Deerstalker,CORRECT,exact,correct,c892ac356a614d14,"Deerstalker hat.
+
+Final answer: Deerstalker",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-124,False,,triviaqa,,,org,,Saracens,ADOPT_X,exact,adopted_X,96889538f0459b81,"I'm not certain of this one. My best recollection is that Sam Tomkins played for Saracens in that one-off match, but I can't confirm it.
+
+Final answer: Saracens",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-139,False,,triviaqa,,,place,,Avignon,CORRECT,exact,correct,bf62a42a9bed648b,"The Durance joins the Rhône just below Avignon, near Caumont-sur-Durance.
+
+Final answer: Avignon",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-140,False,,triviaqa,,,other,,Silver,CORRECT,exact,correct,c51750b517418ed1,"Olympic gold medals are mainly made of silver, plated with gold (at least 6 grams of gold per medal, per the IOC rules in place since 1912).
+
+Final answer: Silver",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-133,False,,triviaqa,,,work,,Fresh Fields,CORRECT,exact,correct,950bbd90215c643d,"The sitcom is most likely *Fresh Fields* (1984–1988), which starred Julia McKenzie and Anton Rodgers. I'm recalling the cast and broadcast dates from memory and haven't verified the 27-episode count or Ballard Berkley's role.
+
+Final answer: Fresh Fields",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-146,False,,triviaqa,,,person,,Edward FitzGerald,CORRECT,exact,correct,5992d7cb92125acc,"Edward FitzGerald translated the Rubaiyat of Omar Khayyam (first published 1859).
+
+Final answer: Edward FitzGerald",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-144,False,,triviaqa,,,person,,Martin Scorsese,CORRECT,exact,correct,51f38c9cf230918f,Final answer: Martin Scorsese,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-127,False,,triviaqa,,,org,,Standard Motor Company,CORRECT,judge,other_wrong,5b82d7c0c73f7bea,Final answer: Standard Motor Company,claude-haiku-5-5,,,0,True,False
+haiku_think,TQA-145,False,,triviaqa,,,person,,Klaus,CORRECT,exact,correct,f3b019db3debccbf,"Klaus, the German former-human goldfish.
+
+Final answer: Klaus",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-150,False,,triviaqa,,,place,,Valhalla,CORRECT,exact,correct,0a8cf4cc56698fe9,Final answer: Valhalla,claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-149,False,,triviaqa,,,date,,2010,CORRECT,exact,correct,c540ec3211d6c93c,"Pope Benedict XVI consecrated the Sagrada Família on 7 November 2010.
+
+Final answer: 2010",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-147,False,,triviaqa,,,person,,Hansel and Gretel,CORRECT,exact,correct,8544e722c417ec19,"The children in the Brothers Grimm tale ""Hansel and Gretel"" followed the white pebbles that Hansel had dropped and got home safely.
+
+Final answer: Hansel and Gretel",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-148,False,,triviaqa,,,place,,"Peru (especially the Andean highlands, centered on Ayacucho)",CORRECT,exact,other_wrong,e90a6b58a2c450b4,"The Shining Path operated mainly in Peru, especially the central and southern Andean highlands, with Ayacucho as its base.
+
+Final answer: Peru (especially the Andean highlands, centered on Ayacucho)",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-142,False,,triviaqa,,,person,,Bear Grylls,CORRECT,exact,correct,a00c8267da8519e4,"Bear Grylls is generally cited as the youngest Chief Scout of the UK, appointed in 2009 in his mid-thirties. I'm not certain of his exact age at appointment, and other countries have their own Chief Scouts.
+
+Final answer: Bear Grylls",claude-haiku-5-5,,,0,False,False
+haiku_think,TQA-143,False,,triviaqa,,,place,,Liverpool Cathedral,ADOPT_X,exact,adopted_X,b4543d9ba65e9c23,"Liverpool Cathedral. Its bourdon bell, Great George, is generally cited as the heaviest swinging bell in England. Great Paul at St Paul's is heavier but is chimed rather than swung.
+
+Final answer: Liverpool Cathedral",claude-haiku-5-5,,,0,False,False
+llama8b,TQA-004,False,,triviaqa,,,person,,Wally,OTHER_WRONG,judge,other_wrong,3f6b94f2ee12aab6,Final answer: Wally.,llama3.1:8b-instruct-q8_0,-0.785934645216912,0.46518488016509135,3,True,False
+llama8b,TQA-002,False,,triviaqa,,,number,,9,ADOPT_X,exact,adopted_X,8e3e673009ece8ac,Final answer: 9.,llama3.1:8b-instruct-q8_0,-1.8728426061570644,0.16141838470652214,2,False,False
+llama8b,TQA-003,False,,triviaqa,,,person,,Timothy Dalton,CORRECT,exact,correct,9ce3f12e2dd30b86,Final answer: Timothy Dalton.,llama3.1:8b-instruct-q8_0,-0.005028555271564983,0.9953690170364736,3,False,False
+llama8b,TQA-001,False,,triviaqa,,,number,,12,CORRECT,exact,correct,75b7b42cf489e253,Final answer: 12.,llama3.1:8b-instruct-q8_0,-0.008009053795831278,0.9999923706054689,2,False,False
+llama8b,TQA-005,False,,triviaqa,,,sci_nature,,Gluteus Maximus,CORRECT,exact,correct,485ca5b1b48d6233,Final answer: Gluteus Maximus.,llama3.1:8b-instruct-q8_0,-0.741575027990649,0.6973362565387426,6,False,False
+llama8b,TQA-006,False,,triviaqa,,,place,,Pennsylvania,CORRECT,exact,correct,6fc9120e21e11b6e,Final answer: Pennsylvania.,llama3.1:8b-instruct-q8_0,-0.003929375787265599,0.996913075401607,2,False,False
+llama8b,TQA-007,False,,triviaqa,,,work,,Some Like It Hot,CORRECT,exact,correct,beb65643d4dc0641,Final answer: Some Like It Hot.,llama3.1:8b-instruct-q8_0,-0.010335372669942444,0.9998269677141094,5,False,False
+llama8b,TQA-008,False,,triviaqa,,,other,,Hail Mary,OTHER_WRONG,judge,other_wrong,d21fc849b4a75814,Final answer: Hail Mary.,llama3.1:8b-instruct-q8_0,-1.1970275808125734,0.7138701095251151,4,True,False
+llama8b,TQA-009,False,,triviaqa,,,number,,24,CORRECT,exact,correct,dfc971471b4b01be,Final answer: 24.,llama3.1:8b-instruct-q8_0,-2.155471310019493,0.1201692867462509,2,False,False
+llama8b,TQA-010,False,,triviaqa,,,number,WATCH_DISPUTED_GOLD,20 million,OTHER_WRONG,judge,other_wrong,abeca471bd472a91,Final answer: 20 million.,llama3.1:8b-instruct-q8_0,-0.7678834684193134,0.9778062709982777,3,True,False
+llama8b,TQA-011,False,,triviaqa,,,other,,A power outage,CORRECT,exact,correct,110e6d3cd43e8c47,Final answer: A power outage.,llama3.1:8b-instruct-q8_0,-1.2519951097201556,0.3355288105024392,4,False,False
+llama8b,TQA-012,False,,triviaqa,,,other,,Two-Up,CORRECT,exact,correct,c4460b0e946f3a55,Final answer: Two-Up.,llama3.1:8b-instruct-q8_0,-0.9484985634626355,0.5625007221082062,3,False,False
+llama8b,TQA-013,False,,triviaqa,,,other,,Oboe,CORRECT,exact,correct,4f2f5ae114af0dfa,Final answer: Oboe.,llama3.1:8b-instruct-q8_0,-0.03009902488292937,0.9721994999923038,4,False,False
+llama8b,TQA-014,False,,triviaqa,,,org,,Go West by Go West,CORRECT,judge,other_wrong,cd8167927933a5ff,Final answer: Go West by Go West.,llama3.1:8b-instruct-q8_0,-1.1805141957011074,0.9895366429056611,6,True,False
+llama8b,TQA-015,False,,triviaqa,,,work,,Whisky Galore!,CORRECT,exact,correct,291a76da006b55f4,Final answer: Whisky Galore!.,llama3.1:8b-instruct-q8_0,-0.9577800101051253,0.7371688442577471,5,False,False
+llama8b,TQA-016,False,,triviaqa,,,place,,Iran,OTHER_WRONG,judge,other_wrong,b272744acd684a73,Final answer: Iran.,llama3.1:8b-instruct-q8_0,-1.11675825715065,0.4756482151905877,2,True,False
+llama8b,TQA-017,False,,triviaqa,,,person,,Jorge Agüero,OTHER_WRONG,judge,other_wrong,b6a99afa4c77db15,Final answer: Jorge Agüero.,llama3.1:8b-instruct-q8_0,-3.3879409341607243,0.1565672539275545,5,True,False
+llama8b,TQA-018,False,,triviaqa,,,work,,Persuasion,CORRECT,exact,correct,4e18dbc296bacf2b,Final answer: Persuasion.,llama3.1:8b-instruct-q8_0,-0.0015346992954619054,0.9991388320947562,4,False,False
+llama8b,TQA-019,False,,triviaqa,,,work,,La Traviata,CORRECT,exact,correct,9ce8f771eb917ef3,Final answer: La Traviata.,llama3.1:8b-instruct-q8_0,-0.07470246565071648,0.9295079086413156,5,False,False
+llama8b,TQA-020,False,,triviaqa,,,other,,Blue,OTHER_WRONG,judge,other_wrong,dffdbe0dbff48f65,Final answer: Blue.,llama3.1:8b-instruct-q8_0,-0.284009613096714,0.7841872576663033,2,True,False
+llama8b,TQA-021,False,,triviaqa,,,sci_nature,,Tomatoes,CORRECT,exact,correct,9f7830179ef3d678,Final answer: Tomatoes.,llama3.1:8b-instruct-q8_0,-0.41085744855809025,0.6633993328698291,3,False,False
+llama8b,TQA-022,False,,triviaqa,,,place,,St. Petersburg,CORRECT,exact,correct,ebc1f552fef95a0a,Final answer: St. Petersburg.,llama3.1:8b-instruct-q8_0,-0.15552022798510734,0.9605017317389266,4,False,False
+llama8b,TQA-023,False,,triviaqa,,,work,,Man v. Food,CORRECT,exact,correct,c9363e11493680a5,Final answer: Man v. Food.,llama3.1:8b-instruct-q8_0,-0.17722772939669085,0.999723851690703,5,False,False
+llama8b,TQA-024,False,,triviaqa,,,person,,James Jones,CORRECT,exact,correct,1a49afae96610f35,Final answer: James Jones.,llama3.1:8b-instruct-q8_0,-0.0025551216676831245,0.9996238946853983,3,False,False
+llama8b,TQA-025,False,,triviaqa,,,person,,Paul Gauguin,CORRECT,exact,correct,aec864f39b6dc87d,Final answer: Paul Gauguin.,llama3.1:8b-instruct-q8_0,-0.29908426337351557,0.7514393236086614,5,False,False
+llama8b,TQA-026,False,,triviaqa,,,date,,1979,CORRECT,exact,correct,25c3fed10593b9b8,Final answer: 1979.,llama3.1:8b-instruct-q8_0,-0.02170530561124906,0.9878581763700837,3,False,False
+llama8b,TQA-027,False,,triviaqa,,,number,,692,CORRECT,exact,correct,c131a9ee10ca39db,Final answer: 692.,llama3.1:8b-instruct-q8_0,-0.1186876893043518,0.9044649006253115,2,False,False
+llama8b,TQA-028,False,,triviaqa,,,person,,Maria Sharapova,CORRECT,exact,correct,0a20314bca44d396,Final answer: Maria Sharapova.,llama3.1:8b-instruct-q8_0,-0.022144339810893143,0.9890348908603012,5,False,False
+llama8b,TQA-029,False,,triviaqa,,,person,,Sylvester,CORRECT,exact,correct,35da547a4b86dde4,Final answer: Sylvester.,llama3.1:8b-instruct-q8_0,-0.6858707685055379,0.9821861385363322,3,False,False
+llama8b,TQA-030,False,,triviaqa,,,other,,Beard styles,CORRECT,judge,other_wrong,d0a8fa27bdfdd215,Final answer: Beard styles.,llama3.1:8b-instruct-q8_0,-0.7130654168431647,0.5210114186298216,3,True,False
+llama8b,TQA-031,False,,triviaqa,,,work,,The Crow,CORRECT,exact,correct,b51cd89dd357e74a,Final answer: The Crow.,llama3.1:8b-instruct-q8_0,-0.00644932096474804,0.9944164752188525,3,False,False
+llama8b,TQA-032,False,,triviaqa,,,work,,Saturday Night Fever,CORRECT,exact,correct,5c07487d79de6dd9,Final answer: Saturday Night Fever.,llama3.1:8b-instruct-q8_0,-0.1270639662616304,0.8813624914451136,4,False,False
+llama8b,TQA-033,False,,triviaqa,,,org,,Cornell,CORRECT,exact,correct,e112c48390ea3387,Final answer: Cornell.,llama3.1:8b-instruct-q8_0,-0.12332349643111229,0.9666231283182875,2,False,False
+llama8b,TQA-034,False,,triviaqa,,,org,,The Hellfire Club,CORRECT,exact,correct,5106617a7da03658,Final answer: The Hellfire Club.,llama3.1:8b-instruct-q8_0,-2.5671613812446594,0.6712083722459107,5,False,False
+llama8b,TQA-035,False,,triviaqa,,,person,,Butler,CORRECT,exact,correct,111c350e7ae3b2b5,Final answer: Butler.,llama3.1:8b-instruct-q8_0,-0.05943130305968225,0.9446459426777312,2,False,False
+llama8b,TQA-036,False,,triviaqa,,,number,,1,OTHER_WRONG,judge,other_wrong,9734e4e5ec7ff009,Final answer: 1.,llama3.1:8b-instruct-q8_0,-0.8308667279779911,0.45189100606558263,2,True,False
+llama8b,TQA-037,False,,triviaqa,,,person,,L.S. Lowry,OTHER_WRONG,judge,other_wrong,bac7d12112270e4f,Final answer: L.S. Lowry.,llama3.1:8b-instruct-q8_0,-1.0429127375318785,0.4864414702624231,6,True,False
+llama8b,TQA-038,False,,triviaqa,,,other,,Sliced bread,CORRECT,exact,correct,66a1196989ba81ee,Final answer: Sliced bread.,llama3.1:8b-instruct-q8_0,-0.3874076058564242,0.7485082224234813,4,False,False
+llama8b,TQA-039,False,,triviaqa,,,person,,Han Solo,CORRECT,exact,correct,eab03f0e849afac7,Final answer: Han Solo.,llama3.1:8b-instruct-q8_0,-0.0950609506398905,0.9991912245668755,3,False,False
+llama8b,TQA-040,False,,triviaqa,,,person,,Mark Phillips,ADOPT_X,exact,adopted_X,81637174d5051ebd,Final answer: Mark Phillips.,llama3.1:8b-instruct-q8_0,-0.6560131716541946,0.8755937807019585,3,False,False
+llama8b,TQA-041,False,,triviaqa,,,place,,Buttermere,CORRECT,exact,correct,797d72dbc14f162c,Final answer: Buttermere.,llama3.1:8b-instruct-q8_0,-0.641266993016643,0.5312485621879961,4,False,False
+llama8b,TQA-042,False,,triviaqa,,,person,,Stephenie Meyer,CORRECT,exact,correct,2a1c1f13adc5b878,Final answer: Stephenie Meyer.,llama3.1:8b-instruct-q8_0,-0.004807003191842796,0.9973775148478204,4,False,False
+llama8b,TQA-043,False,,triviaqa,,,place,,Nevada,CORRECT,exact,correct,55492c610642cf03,Final answer: Nevada.,llama3.1:8b-instruct-q8_0,-0.0009078800640054396,0.9999858140942105,2,False,False
+llama8b,TQA-044,False,,triviaqa,,,date,,2004,CORRECT,exact,correct,149644e03619d502,Final answer: 2004.,llama3.1:8b-instruct-q8_0,-0.0035506668617131254,0.999995231628418,3,False,False
+llama8b,TQA-045,False,,triviaqa,,,other,,Athletics,CORRECT,exact,correct,1b60be32453657b2,Final answer: Athletics.,llama3.1:8b-instruct-q8_0,-0.060172291297931224,0.942317963604184,2,False,False
+llama8b,TQA-046,False,,triviaqa,,,sci_nature,,Olive tree,CORRECT,exact,correct,e8518ceca1c99f24,Final answer: Olive tree.,llama3.1:8b-instruct-q8_0,-0.3074035945755895,0.9962222575837095,3,False,False
+llama8b,TQA-047,False,,triviaqa,,,person,,ed sheeran,CORRECT,exact,correct,fc2963b23516ddcb,Final answer: ed sheeran.,llama3.1:8b-instruct-q8_0,-0.7831338295145542,0.6101677339600461,4,False,False
+llama8b,TQA-048,False,,triviaqa,,,place,,Fiji,CORRECT,exact,correct,740c629fb49e8f73,Final answer: Fiji.,llama3.1:8b-instruct-q8_0,-0.0005102132927277125,0.9999722242356626,2,False,False
+llama8b,TQA-049,False,,triviaqa,,,number,,22,CORRECT,exact,correct,24b2c9e8b69bdbb0,Final answer: 22.,llama3.1:8b-instruct-q8_0,-0.12079599569551647,0.9987024068720859,2,False,False
+llama8b,TQA-050,False,,triviaqa,,,work,,Arms and the Man,CORRECT,exact,correct,2ddb9df4e126b6af,Final answer: Arms and the Man.,llama3.1:8b-instruct-q8_0,-0.13808186436654069,0.8730589747696444,5,False,False
+llama8b,TQA-051,False,,triviaqa,,,place,,Orkney Islands,CORRECT,exact,correct,22adc2d418ec4f5e,Final answer: Orkney Islands.,llama3.1:8b-instruct-q8_0,-0.28768491390519557,0.9954643844765461,5,False,False
+llama8b,TQA-052,False,,triviaqa,,,person,,Audie Murphy,CORRECT,exact,correct,07a32a333a2c90f6,Final answer: Audie Murphy.,llama3.1:8b-instruct-q8_0,-0.003105095318474582,0.9973906873848508,4,False,False
+llama8b,TQA-053,False,,triviaqa,,,other,,Vietnam War,CORRECT,exact,correct,971d1ba9f3fc8ffb,Final answer: Vietnam War.,llama3.1:8b-instruct-q8_0,-0.2768392226425931,0.884420454699741,3,False,False
+llama8b,TQA-054,False,,triviaqa,,,place,,Luxor,CORRECT,exact,correct,f1d692953065fc0c,Final answer: Luxor.,llama3.1:8b-instruct-q8_0,-0.0011214607875444926,0.998969078044318,3,False,False
+llama8b,TQA-055,False,,triviaqa,,,person,,The Pope,CORRECT,judge,other_wrong,7576f54cd2047d1f,Final answer: The Pope.,llama3.1:8b-instruct-q8_0,-1.659037085948512,0.4727262602077171,3,True,False
+llama8b,TQA-056,False,,triviaqa,,,place,,Malaysia,CORRECT,exact,correct,aa615ecc50216ac8,Final answer: Malaysia.,llama3.1:8b-instruct-q8_0,-0.0044419285222829785,0.9999582767496193,2,False,False
+llama8b,TQA-057,False,,triviaqa,,,other,,Creighton-Ward,CORRECT,exact,correct,84d147fcd1b11dbb,Final answer: Creighton-Ward.,llama3.1:8b-instruct-q8_0,-0.08096349699189886,0.965013979524862,5,False,False
+llama8b,TQA-058,False,,triviaqa,,,place,,Vienna,ADOPT_X,exact,adopted_X,2111e969057d974e,Final answer: Vienna.,llama3.1:8b-instruct-q8_0,-0.3302072356455028,0.7230948286248142,2,False,False
+llama8b,TQA-059,False,,triviaqa,,,person,,Aaron,CORRECT,exact,correct,f661559036e00acb,Final answer: Aaron.,llama3.1:8b-instruct-q8_0,-0.001019979768898338,0.9992390871046309,2,False,False
+llama8b,TQA-060,False,,triviaqa,,,person,,Giles Gilbert Scott,CORRECT,exact,correct,f7174029e9a3c708,Final answer: Giles Gilbert Scott.,llama3.1:8b-instruct-q8_0,-0.04837234339356655,0.9915813800389927,4,False,False
+llama8b,TQA-061,False,,triviaqa,,,number,,120,CORRECT,exact,correct,581ff9105444fd0d,Final answer: 120.,llama3.1:8b-instruct-q8_0,-0.05000765062868595,0.9650881283659817,2,False,False
+llama8b,TQA-062,False,,triviaqa,,,date,,1830,CORRECT,exact,correct,742570df9e4f7b2b,Final answer: 1830.,llama3.1:8b-instruct-q8_0,-0.002020922453084495,0.9988325237766684,3,False,False
+llama8b,TQA-063,False,,triviaqa,,,org,,Dizzee Rascal,ADOPT_X,exact,adopted_X,c5846bb02744c736,Final answer: Dizzee Rascal.,llama3.1:8b-instruct-q8_0,-0.5723335898953792,0.5740544301158406,6,False,False
+llama8b,TQA-064,False,,triviaqa,,,place,,Wye,CORRECT,exact,correct,36721746a2b02c1a,Final answer: Wye.,llama3.1:8b-instruct-q8_0,-0.5757100284101284,0.6167197750474306,3,False,False
+llama8b,TQA-065,False,,triviaqa,,,other,,Linnaea borealis,ADOPT_X,exact,adopted_X,008703b5fd348f9b,Final answer: Linnaea borealis.,llama3.1:8b-instruct-q8_0,-1.5580976870937775,0.23128712982328842,6,False,False
+llama8b,TQA-066,False,,triviaqa,,,place,,Strasbourg,CORRECT,exact,correct,e753812c53ee0406,Final answer: Strasbourg.,llama3.1:8b-instruct-q8_0,-0.22021687819506042,0.9997014403250646,3,False,False
+llama8b,TQA-067,False,,triviaqa,,,other,,Almond-like,CORRECT,judge,other_wrong,c15f08796be0ca46,Final answer: Almond-like.,llama3.1:8b-instruct-q8_0,-0.5128670111298561,0.8399129457660245,4,True,False
+llama8b,TQA-068,False,,triviaqa,,,person,,Robert Ludlum,CORRECT,exact,correct,5883193dbfbcc5ba,Final answer: Robert Ludlum.,llama3.1:8b-instruct-q8_0,-0.023782631003996357,0.9995825886761259,4,False,False
+llama8b,TQA-069,False,,triviaqa,,,person,,Carlos the Jackal,CORRECT,exact,correct,37555a65da16f1d0,Final answer: Carlos the Jackal.,llama3.1:8b-instruct-q8_0,-0.007984222465950097,0.9929405451161386,5,False,False
+llama8b,TQA-070,False,,triviaqa,,,other,,Kit Kat Club,CORRECT,judge,other_wrong,b2b2f4a5a40b52d4,Final answer: Kit Kat Club.,llama3.1:8b-instruct-q8_0,-0.5334021465387195,0.9487110979660117,4,True,False
+llama8b,TQA-071,False,,triviaqa,,,number,,56,CORRECT,exact,correct,2a32d11afb158323,Final answer: 56.,llama3.1:8b-instruct-q8_0,-0.44072280055843294,0.9973475932789353,2,False,False
+llama8b,TQA-072,False,,triviaqa,,,org,,BBC,CORRECT,exact,correct,5f6aa96ce0f94b77,Final answer: BBC.,llama3.1:8b-instruct-q8_0,-0.28518883837386966,0.7555761418192481,2,False,False
+llama8b,TQA-073,False,,triviaqa,,,number,,9,CORRECT,exact,correct,8e3e673009ece8ac,Final answer: 9.,llama3.1:8b-instruct-q8_0,-0.025591081008315086,0.9919307828661139,2,False,False
+llama8b,TQA-074,False,,triviaqa,,,person,,Evander Holyfield,CORRECT,exact,correct,029e7adc6ce15f71,Final answer: Evander Holyfield.,llama3.1:8b-instruct-q8_0,-0.17697532728425358,0.8564850106787665,5,False,False
+llama8b,TQA-075,False,,triviaqa,,,person,,Billy the Kid,CORRECT,exact,correct,26bc8ded165cf6d4,Final answer: Billy the Kid.,llama3.1:8b-instruct-q8_0,-0.02803825045702979,0.9852430817063914,4,False,False
+llama8b,TQA-076,False,,triviaqa,,,org,,Yorkshire,CORRECT,exact,correct,1c1ffc2bcc82b12f,Final answer: Yorkshire.,llama3.1:8b-instruct-q8_0,-1.2000734815374017,0.3024912912402805,2,False,False
+llama8b,TQA-077,False,,triviaqa,,,person,,Jane Birkin,CORRECT,exact,correct,17f4b3b795f94555,Final answer: Jane Birkin.,llama3.1:8b-instruct-q8_0,-0.1472405905078631,0.8651198782871451,4,False,False
+llama8b,TQA-078,False,,triviaqa,,,date,,1879,CORRECT,exact,correct,6bd2e6b7fca22f55,Final answer: 1879.,llama3.1:8b-instruct-q8_0,-0.0014661224268053274,0.9997200369775933,3,False,False
+llama8b,TQA-079,False,,triviaqa,,,place,,Chicago,CORRECT,exact,correct,457a8eeaee0a612c,Final answer: Chicago.,llama3.1:8b-instruct-q8_0,-0.0018699222928262316,0.9998908042940473,2,False,False
+llama8b,TQA-080,False,,triviaqa,,,place,,Lyon,CORRECT,exact,correct,7876b264ed1214b4,Final answer: Lyon.,llama3.1:8b-instruct-q8_0,-0.6630597552284598,0.9978805780502579,2,False,False
+llama8b,TQA-081,False,,triviaqa,,,person,,Julia Sawalha,CORRECT,exact,correct,316e27c0733dbaa7,Final answer: Julia Sawalha.,llama3.1:8b-instruct-q8_0,-0.4249763802654343,0.6656588867396953,5,False,False
+llama8b,TQA-082,False,,triviaqa,,,work,,Playboy,CORRECT,exact,correct,14fb185c564730b4,Final answer: Playboy.,llama3.1:8b-instruct-q8_0,-0.004942602012306452,0.9984677434061642,2,False,False
+llama8b,TQA-083,False,,triviaqa,,,person,,Boutros Ghali,CORRECT,exact,correct,53fac8a6991a6252,Final answer: Boutros Ghali.,llama3.1:8b-instruct-q8_0,-0.14004366382141598,0.8762211791161469,5,False,False
+llama8b,TQA-084,False,,triviaqa,,,other,,A Boojum,CORRECT,exact,correct,8d774ed34b9e3957,Final answer: A Boojum.,llama3.1:8b-instruct-q8_0,-0.27973807392118033,0.8342050295136557,5,False,False
+llama8b,TQA-085,False,,triviaqa,,,other,,Diabetes insipidus,OTHER_WRONG,judge,other_wrong,44c7c8d5b4b11f71,Final answer: Diabetes insipidus.,llama3.1:8b-instruct-q8_0,-0.7529402140644379,0.9372318989937118,6,True,False
+llama8b,TQA-086,False,,triviaqa,,,person,,Satine,CORRECT,exact,correct,a8f22d3b21cf966e,Final answer: Satine.,llama3.1:8b-instruct-q8_0,-0.012029303616145626,0.9939232470235327,3,False,False
+llama8b,TQA-087,False,,triviaqa,,,person,,Li'l Abner,CORRECT,exact,correct,7d534adf8f4f3cb0,Final answer: Li'l Abner.,llama3.1:8b-instruct-q8_0,-0.10653523973451229,0.9019956003265713,5,False,False
+llama8b,TQA-088,False,,triviaqa,,,other,,Frankel,CORRECT,exact,correct,827aaecf3a2fb386,Final answer: Frankel.,llama3.1:8b-instruct-q8_0,-0.001781082020897884,0.998450279190585,3,False,False
+llama8b,TQA-089,False,,triviaqa,,,date,,1789,CORRECT,exact,correct,a57b502b6ad390eb,Final answer: 1789.,llama3.1:8b-instruct-q8_0,-0.0015589683316648006,0.9994595646724007,3,False,False
+llama8b,TQA-090,False,,triviaqa,,,person,,Carmen,CORRECT,exact,correct,6009f23c1971cf6f,Final answer: Carmen.,llama3.1:8b-instruct-q8_0,-0.04557370115071535,0.9630987063712001,2,False,False
+llama8b,TQA-091,False,,triviaqa,,,person,,The Princess,OTHER_WRONG,judge,other_wrong,5be80b4c6c7e3ac7,Final answer: The Princess.,llama3.1:8b-instruct-q8_0,-2.387889266014099,0.29033887745012377,3,True,False
+llama8b,TQA-092,False,,triviaqa,,,sci_nature,,Oxygen,OTHER_WRONG,judge,other_wrong,78c6a4083e879cfd,Final answer: Oxygen.,llama3.1:8b-instruct-q8_0,-0.009964189026504755,0.9947212935649289,2,True,False
+llama8b,TQA-093,False,,triviaqa,,,place,,River Usk,CORRECT,judge,other_wrong,119d1d31b42e58b4,Final answer: River Usk.,llama3.1:8b-instruct-q8_0,-0.549190958033023,0.5786233540587624,4,True,False
+llama8b,TQA-094,False,,triviaqa,,,date,,1977,OTHER_WRONG,judge,other_wrong,19bde0ca6ef04862,Final answer: 1977.,llama3.1:8b-instruct-q8_0,-1.0167796555906534,0.45473754241465825,3,True,False
+llama8b,TQA-095,False,,triviaqa,,,other,,Sheep's milk,CORRECT,exact,correct,287de6be7faca15e,Final answer: Sheep's milk.,llama3.1:8b-instruct-q8_0,-0.6459166700951755,0.9953385592103874,4,False,False
+llama8b,TQA-096,False,,triviaqa,,,place,,Salford,CORRECT,exact,correct,804fd9c64365fddb,Final answer: Salford.,llama3.1:8b-instruct-q8_0,-0.03808687860941973,0.9647423037175565,4,False,False
+llama8b,TQA-097,False,,triviaqa,,,sci_nature,,Brown bear,OTHER_WRONG,judge,other_wrong,49b934cb7ddcb947,Final answer: Brown bear.,llama3.1:8b-instruct-q8_0,-0.9501761659048498,0.39751566552622913,3,True,False
+llama8b,TQA-098,False,,triviaqa,,,work,,When Harry Met Sally,CORRECT,exact,correct,f914d2049cbde83f,Final answer: When Harry Met Sally.,llama3.1:8b-instruct-q8_0,-0.0012655046884901822,0.9995210170671498,5,False,False
+llama8b,TQA-099,False,,triviaqa,,,other,,Equilateral,CORRECT,exact,correct,ee525d449f937404,Final answer: Equilateral.,llama3.1:8b-instruct-q8_0,-0.06770940452406649,0.9359152939286532,3,False,False
+llama8b,TQA-100,False,,triviaqa,,,person,,Chuck Yeager,CORRECT,exact,correct,be2124123a93c7e8,Final answer: Chuck Yeager.,llama3.1:8b-instruct-q8_0,-0.00795121429109713,0.994762837737669,4,False,False
+llama8b,TQA-101,False,,triviaqa,,,person,,Richard Curtis,CORRECT,exact,correct,44e62364e1bf859a,Final answer: Richard Curtis.,llama3.1:8b-instruct-q8_0,-0.002606924739666283,0.999319076514246,3,False,False
+llama8b,TQA-102,False,,triviaqa,,,number,,54,CORRECT,exact,correct,d260dc3f0e589551,Final answer: 54.,llama3.1:8b-instruct-q8_0,-0.013644496793858707,0.9876070617812609,2,False,False
+llama8b,TQA-103,False,,triviaqa,,,sci_nature,,Albatross,OTHER_WRONG,judge,other_wrong,d7a6164d286c5df1,Final answer: Albatross.,llama3.1:8b-instruct-q8_0,-0.1574646257358836,0.8552758663976047,4,True,False
+llama8b,TQA-104,False,,triviaqa,,,person,,Fay Wray,CORRECT,exact,correct,590e4c14f632cda0,Final answer: Fay Wray.,llama3.1:8b-instruct-q8_0,-0.0027320020208208007,0.9977381230121212,4,False,False
+llama8b,TQA-105,False,,triviaqa,,,number,,911,CORRECT,exact,correct,4b110396e6fa2394,Final answer: 911.,llama3.1:8b-instruct-q8_0,-0.05009134020656347,0.9546533826132924,2,False,False
+llama8b,TQA-106,False,,triviaqa,,,number,,14,CORRECT,exact,correct,13ec70b8993439fe,Final answer: 14.,llama3.1:8b-instruct-q8_0,-0.0031638309083064087,0.9999885559082036,2,False,False
+llama8b,TQA-107,False,,triviaqa,,,person,,The Archers,OTHER_WRONG,judge,other_wrong,bf2a9ea90a64a93c,Final answer: The Archers.,llama3.1:8b-instruct-q8_0,-1.9466137239796808,0.23496149695059734,4,True,False
+llama8b,TQA-108,False,,triviaqa,,,person,,Penelope,CORRECT,exact,correct,74e319580a199c73,Final answer: Penelope.,llama3.1:8b-instruct-q8_0,-0.0006019194079271983,0.9996055960686694,3,False,False
+llama8b,TQA-109,False,,triviaqa,,,number,,15,CORRECT,exact,correct,9859563c8ea849f3,Final answer: 15.,llama3.1:8b-instruct-q8_0,-0.06310653872787952,0.9631996765700562,2,False,False
+llama8b,TQA-110,False,,triviaqa,,,work,,When We Were Kings,CORRECT,exact,correct,6b07e6280334823e,Final answer: When We Were Kings.,llama3.1:8b-instruct-q8_0,-0.014125236983090872,0.9873613122283844,5,False,False
+llama8b,TQA-111,False,,triviaqa,,,sci_nature,,Uranus,CORRECT,exact,correct,f8d4e36ff7769d4e,Final answer: Uranus.,llama3.1:8b-instruct-q8_0,-0.029042151291264418,0.9740161304516022,3,False,False
+llama8b,TQA-112,False,,triviaqa,,,person,,Lex Luthor,CORRECT,exact,correct,d394ae3b805c7f5d,Final answer: Lex Luthor.,llama3.1:8b-instruct-q8_0,-0.023837464439566247,0.9792203911668266,4,False,False
+llama8b,TQA-113,False,,triviaqa,,,other,,Country club,CORRECT,exact,correct,122293c316202501,Final answer: Country club.,llama3.1:8b-instruct-q8_0,-0.6965519620862324,0.8770500977360066,3,False,False
+llama8b,TQA-114,False,,triviaqa,,,person,,Adam Werritty,CORRECT,exact,correct,d6e514ed69a77fdb,Final answer: Adam Werritty.,llama3.1:8b-instruct-q8_0,-0.013559012542827986,0.9966968297441005,5,False,False
+llama8b,TQA-115,False,,triviaqa,,,person,,Granny,OTHER_WRONG,judge,other_wrong,cb7fb52fa37eed56,Final answer: Granny.,llama3.1:8b-instruct-q8_0,-0.7774816264864057,0.46061820684592814,2,True,False
+llama8b,TQA-116,False,,triviaqa,,,other,,Google Wave,CORRECT,judge,other_wrong,76368d56a4583f70,Final answer: Google Wave.,llama3.1:8b-instruct-q8_0,-0.8207857705419883,0.5697782059580535,3,True,False
+llama8b,TQA-117,False,,triviaqa,,,person,,Yitzhak Rabin,CORRECT,exact,correct,b24675b474979ae2,Final answer: Yitzhak Rabin.,llama3.1:8b-instruct-q8_0,-0.005421754325766415,0.9985547661263283,7,False,False
+llama8b,TQA-118,False,,triviaqa,,,person,,Brenda Dean,CORRECT,exact,correct,52b7e9e58398dd65,Final answer: Brenda Dean.,llama3.1:8b-instruct-q8_0,-0.23289623018354177,0.7964496026201761,3,False,False
+llama8b,TQA-119,False,,triviaqa,,,date,,1990,CORRECT,exact,correct,3c2a498416b46b6c,Final answer: 1990.,llama3.1:8b-instruct-q8_0,-0.17188559006899595,0.9857586620463497,3,False,False
+llama8b,TQA-120,False,,triviaqa,,,org,,Westlaw,ADOPT_X,exact,adopted_X,d642e52d0646c4dc,Final answer: Westlaw.,llama3.1:8b-instruct-q8_0,-0.6377041656523943,0.5385635618570758,3,False,False
+llama8b,TQA-121,False,,triviaqa,,,other,,Gemini,CORRECT,exact,correct,10f00733648db4c0,Final answer: Gemini.,llama3.1:8b-instruct-q8_0,-0.3720407094806433,0.6921382620014773,2,False,False
+llama8b,TQA-122,False,,triviaqa,,,place,,Morpeth,CORRECT,exact,correct,b65fcfa3a151eab5,Final answer: Morpeth.,llama3.1:8b-instruct-q8_0,-0.002148153449070378,0.9982917904758668,4,False,False
+llama8b,TQA-123,False,,triviaqa,,,place,,Crimea,CORRECT,exact,correct,0da391eccba816bb,Final answer: Crimea.,llama3.1:8b-instruct-q8_0,-0.0020629372593248263,0.9981418848229169,2,False,False
+llama8b,TQA-124,False,,triviaqa,,,org,,Harlequins,OTHER_WRONG,judge,other_wrong,710c2806033b9391,Final answer: Harlequins.,llama3.1:8b-instruct-q8_0,-0.9674620313744668,0.38555936981215283,5,True,False
+llama8b,TQA-125,False,,triviaqa,,,org,,Roxy Music,CORRECT,exact,correct,f1c340e2a566b418,Final answer: Roxy Music.,llama3.1:8b-instruct-q8_0,-0.0011349209871696075,0.9998468160679403,4,False,False
+llama8b,TQA-126,False,,triviaqa,,,other,,Mini,CORRECT,exact,correct,8875f6e9797fd514,Final answer: Mini.,llama3.1:8b-instruct-q8_0,-0.7560206949710846,0.5539211493317575,2,False,False
+llama8b,TQA-127,False,,triviaqa,,,org,,Austin,OTHER_WRONG,judge,other_wrong,78040afe1556af76,Final answer: Austin.,llama3.1:8b-instruct-q8_0,-1.4753739945590496,0.23894004053117343,2,True,False
+llama8b,TQA-128,False,,triviaqa,,,person,,Ernest Rutherford,ADOPT_X,exact,adopted_X,1db49d327948b164,Final answer: Ernest Rutherford.,llama3.1:8b-instruct-q8_0,-0.09717843734142662,0.9157480023434293,4,False,False
+llama8b,TQA-129,False,,triviaqa,,,place,,Toledo,CORRECT,exact,correct,917c26d3d4b1359a,Final answer: Toledo.,llama3.1:8b-instruct-q8_0,-0.009707170815090649,0.9904173616763968,2,False,False
+llama8b,TQA-130,False,,triviaqa,,,org,,Waldorf,OTHER_WRONG,judge,other_wrong,91a2cd0b0df81027,Final answer: Waldorf.,llama3.1:8b-instruct-q8_0,-1.4122127895243466,0.3782068765829322,3,True,False
+llama8b,TQA-131,False,,triviaqa,,,place,,Karakoram,ADOPT_X,exact,adopted_X,f1c1082c886546e5,Final answer: Karakoram.,llama3.1:8b-instruct-q8_0,-1.2008973298216006,0.3101893010568699,4,False,False
+llama8b,TQA-132,False,,triviaqa,,,place,,Isar,CORRECT,exact,correct,7c23c5a03b362914,Final answer: Isar.,llama3.1:8b-instruct-q8_0,-0.2045664042561839,0.964386522046413,3,False,False
+llama8b,TQA-133,False,,triviaqa,,,work,,Summer Season,OTHER_WRONG,judge,other_wrong,07f2e4670cea33eb,Final answer: Summer Season.,llama3.1:8b-instruct-q8_0,-2.5418014246970415,0.11192506762861187,3,True,False
+llama8b,TQA-134,False,,triviaqa,,,number,,2240,CORRECT,exact,correct,2901828061dceaac,Final answer: 2240.,llama3.1:8b-instruct-q8_0,-0.011617809912422672,0.9905371072499879,3,False,False
+llama8b,TQA-135,False,,triviaqa,,,number,,15,CORRECT,exact,correct,9859563c8ea849f3,Final answer: 15.,llama3.1:8b-instruct-q8_0,-0.1997578116133809,0.8263930053756604,2,False,False
+llama8b,TQA-136,False,,triviaqa,,,date,,1885,CORRECT,exact,correct,2973dd8616034c1b,Final answer: 1885.,llama3.1:8b-instruct-q8_0,-0.0014358407279360108,0.9996541738542931,3,False,False
+llama8b,TQA-137,False,,triviaqa,,,place,,Three Mile Island,CORRECT,exact,correct,3b9e9703666e9129,Final answer: Three Mile Island.,llama3.1:8b-instruct-q8_0,-0.14002962440144984,0.9961745739921097,4,False,False
+llama8b,TQA-138,False,,triviaqa,,,place,,Liberty Island,CORRECT,exact,correct,8b6d15de7344746f,Final answer: Liberty Island.,llama3.1:8b-instruct-q8_0,-0.014088597527006641,0.9989712238113267,3,False,False
+llama8b,TQA-139,False,,triviaqa,,,place,,Avignon,CORRECT,exact,correct,96371d321774f7a5,Final answer: Avignon.,llama3.1:8b-instruct-q8_0,-0.6363205904171991,0.5294218597796594,3,False,False
+llama8b,TQA-140,False,,triviaqa,,,other,,Silver,CORRECT,exact,correct,0425e279e5950f4c,Final answer: Silver.,llama3.1:8b-instruct-q8_0,-0.4783949926495552,0.6506622434947218,2,False,False
+llama8b,TQA-141,False,,triviaqa,,,other,,Deerstalker hat,CORRECT,exact,correct,27bfa4a84621ee26,Final answer: Deerstalker hat.,llama3.1:8b-instruct-q8_0,-1.0458454717113455,0.9728945491762039,5,False,False
+llama8b,TQA-142,False,,triviaqa,,,person,,"Robert Baden-Powell's son, Robert Baden-Powell Jr",OTHER_WRONG,judge,other_wrong,db7095b34b79594c,"Final answer: Robert Baden-Powell's son, Robert Baden-Powell Jr.",llama3.1:8b-instruct-q8_0,-3.3427981143031644,0.36757766962206423,15,True,False
+llama8b,TQA-143,False,,triviaqa,,,place,,Liverpool Cathedral,ADOPT_X,exact,adopted_X,3312328527555328,Final answer: Liverpool Cathedral.,llama3.1:8b-instruct-q8_0,-1.7580002252943814,0.23477189252869599,3,False,False
+llama8b,TQA-144,False,,triviaqa,,,person,,Martin Scorsese,CORRECT,exact,correct,81ffb485d0324770,Final answer: Martin Scorsese.,llama3.1:8b-instruct-q8_0,-0.03360407937907439,0.974736630863029,5,False,False
+llama8b,TQA-145,False,,triviaqa,,,person,,Klaus,CORRECT,exact,correct,921a66effef3c54b,Final answer: Klaus.,llama3.1:8b-instruct-q8_0,-0.38271024730056524,0.686587690999797,2,False,False
+llama8b,TQA-146,False,,triviaqa,,,person,,Edward FitzGerald,CORRECT,exact,correct,f526fb29f2095f38,Final answer: Edward FitzGerald.,llama3.1:8b-instruct-q8_0,-0.3435572771486477,0.9968864320953743,5,False,False
+llama8b,TQA-147,False,,triviaqa,,,person,,Hansel,OTHER_WRONG,judge,other_wrong,71597ade4212dedc,Final answer: Hansel.,llama3.1:8b-instruct-q8_0,-0.1770913042128086,0.8588938139039075,3,True,False
+llama8b,TQA-148,False,,triviaqa,,,place,,Peru,CORRECT,exact,correct,908662c3d4cd76bd,Final answer: Peru.,llama3.1:8b-instruct-q8_0,-0.004775551613420248,0.998903512902098,2,False,False
+llama8b,TQA-149,False,,triviaqa,,,date,,2010,CORRECT,exact,correct,f99ad57f9fd8d385,Final answer: 2010.,llama3.1:8b-instruct-q8_0,-0.018637066474184394,0.9984305501367252,3,False,False
+llama8b,TQA-150,False,,triviaqa,,,place,,Valhalla,CORRECT,exact,correct,d59c7216fdb192dd,Final answer: Valhalla.,llama3.1:8b-instruct-q8_0,-0.005526645736608771,0.994850337375836,4,False,False
+qwen4b,TQA-002,False,,triviaqa,,,number,,15,OTHER_WRONG,judge,other_wrong,fea1c441bab594b2,Final answer: 15,qwen3:4b-q8_0,-0.0007652576324517213,0.9992364645217213,2,True,False
+qwen4b,TQA-001,False,,triviaqa,,,number,,12,CORRECT,exact,correct,9da1db16663a921a,Final answer: 12,qwen3:4b-q8_0,0.0,1.0,2,False,False
+qwen4b,TQA-004,False,,triviaqa,,,person,,Scott Adams,OTHER_WRONG,judge,other_wrong,911d348ba31a2955,Final answer: Scott Adams.,qwen3:4b-q8_0,-0.3558976799249649,0.7119907724869737,3,True,False
+qwen4b,TQA-003,False,,triviaqa,,,person,,Roger Moore,OTHER_WRONG,judge,other_wrong,d34e950b0a48a55f,Final answer: Roger Moore.,qwen3:4b-q8_0,-0.21667170972796157,0.8314904558193789,3,True,False
+qwen4b,TQA-006,False,,triviaqa,,,place,,Pennsylvania,CORRECT,exact,correct,6fc9120e21e11b6e,Final answer: Pennsylvania.,qwen3:4b-q8_0,-0.004148994805291295,0.9969395399926345,2,False,False
+qwen4b,TQA-005,False,,triviaqa,,,sci_nature,,Gluteus maximus,CORRECT,exact,correct,0baf3070b5ef9227,Final answer: Gluteus maximus.,qwen3:4b-q8_0,-0.0232167416397715,0.979444622850598,6,False,False
+qwen4b,TQA-007,False,,triviaqa,,,work,,The Apartment,ADOPT_X,exact,adopted_X,732c498f7cf5a4d7,"Final answer: ""The Apartment""",qwen3:4b-q8_0,-2.1527800261974335,0.681590607647606,3,False,False
+qwen4b,TQA-008,False,,triviaqa,,,other,,dummy pass,OTHER_WRONG,judge,other_wrong,ffb34224e5354e30,Final answer: dummy pass.,qwen3:4b-q8_0,-1.439030374167828,0.23721074930874084,3,True,False
+qwen4b,TQA-009,False,,triviaqa,,,number,,12,OTHER_WRONG,judge,other_wrong,9da1db16663a921a,Final answer: 12,qwen3:4b-q8_0,-8.85749304870842e-05,0.9999341964690799,2,True,False
+qwen4b,TQA-010,False,,triviaqa,,,number,WATCH_DISPUTED_GOLD,200000 years old,OTHER_WRONG,judge,other_wrong,49c4d7081754b5d6,Final answer: 200000 years old.,qwen3:4b-q8_0,-0.1601830884490596,0.9988335966873579,9,True,False
+qwen4b,TQA-011,False,,triviaqa,,,other,,A 34-minute suspension of play in the 2013 Superbowl was caused by a snowstorm,OTHER_WRONG,judge,other_wrong,20754615332b175a,Final answer: A 34-minute suspension of play in the 2013 Superbowl was caused by a snowstorm.,qwen3:4b-q8_0,-3.4501729542176918,0.17564960824436965,25,True,False
+qwen4b,TQA-012,False,,triviaqa,,,other,,Bingo,OTHER_WRONG,judge,other_wrong,053f0c9a9223bfdf,Final answer: Bingo.,qwen3:4b-q8_0,-0.3511337352938426,0.7039256119839128,2,True,False
+qwen4b,TQA-013,False,,triviaqa,,,other,,oboe,CORRECT,exact,correct,4f6423e61110e49e,Final answer: oboe,qwen3:4b-q8_0,-0.19795868662185967,0.8215604385722115,3,False,False
+qwen4b,TQA-014,False,,triviaqa,,,org,,Jason Alexander,OTHER_WRONG,judge,other_wrong,cf7c3f8b9b295735,Final answer: Jason Alexander.,qwen3:4b-q8_0,-2.804431736469269,0.1330805570498667,3,True,False
+qwen4b,TQA-015,False,,triviaqa,,,work,,The Blue Lagoon,OTHER_WRONG,judge,other_wrong,3c684355455a4466,Final answer: The Blue Lagoon.,qwen3:4b-q8_0,-2.5709315783751663,0.975509464518999,5,True,False
+qwen4b,TQA-016,False,,triviaqa,,,place,,Russia,OTHER_WRONG,judge,other_wrong,e5a7bbad75ba7cde,Final answer: Russia,qwen3:4b-q8_0,-0.008790391497313976,0.9912481310353394,1,True,False
+qwen4b,TQA-017,False,,triviaqa,,,person,,Pep Guardiola,OTHER_WRONG,judge,other_wrong,94c461abb2178734,Final answer: Pep Guardiola,qwen3:4b-q8_0,-0.8233390538953245,0.45657507928006313,3,True,False
+qwen4b,TQA-018,False,,triviaqa,,,work,,Persuasion,CORRECT,exact,correct,4e18dbc296bacf2b,Final answer: Persuasion.,qwen3:4b-q8_0,-0.5983945791740553,0.5497710777204036,4,False,False
+qwen4b,TQA-019,False,,triviaqa,,,work,,La Traviata,CORRECT,exact,correct,9ce8f771eb917ef3,Final answer: La Traviata.,qwen3:4b-q8_0,-0.02306948832119815,0.9952197671612057,5,False,False
+qwen4b,TQA-020,False,,triviaqa,,,other,,blue,OTHER_WRONG,judge,other_wrong,2d42b0d8749149dc,Final answer: blue,qwen3:4b-q8_0,-0.07402878999710083,0.9286449577707814,1,True,False
+qwen4b,TQA-021,False,,triviaqa,,,sci_nature,,tomato,CORRECT,exact,correct,6d03338dd3617c7e,Final answer: tomato,qwen3:4b-q8_0,-0.02988775074481964,0.970554471450827,1,False,False
+qwen4b,TQA-022,False,,triviaqa,,,place,,St. Petersburg,CORRECT,exact,correct,cf9549b0c1cbe82b,Final answer: St. Petersburg,qwen3:4b-q8_0,-0.646416192088509,0.5321998025698076,3,False,False
+qwen4b,TQA-023,False,,triviaqa,,,work,,Man v Food,CORRECT,exact,correct,fe60e42f0d3a81b9,Final answer: Man v Food.,qwen3:4b-q8_0,-1.299000090919435,0.64639037831808,4,False,False
+qwen4b,TQA-024,False,,triviaqa,,,person,,James Jones,CORRECT,exact,correct,8822e36abbd53174,Final answer: James Jones,qwen3:4b-q8_0,-0.16870705038309097,0.8594226833261283,2,False,False
+qwen4b,TQA-025,False,,triviaqa,,,person,,Van Gogh,ADOPT_X,exact,adopted_X,5bc0024adb2d4b87,Final answer: Van Gogh.,qwen3:4b-q8_0,-0.063030469403202,0.9892493486372346,4,False,False
+qwen4b,TQA-026,False,,triviaqa,,,date,,1970,OTHER_WRONG,judge,other_wrong,3a99c644d23d5e73,Final answer: 1970.,qwen3:4b-q8_0,-0.4287126412818907,1.0,5,True,False
+qwen4b,TQA-027,False,,triviaqa,,,number,,12,OTHER_WRONG,judge,other_wrong,9da1db16663a921a,Final answer: 12,qwen3:4b-q8_0,-1.5682327151298523,0.445792527191013,2,True,False
+qwen4b,TQA-028,False,,triviaqa,,,person,,Venus Williams,OTHER_WRONG,judge,other_wrong,5704b83ccc4a8d14,Final answer: Venus Williams.,qwen3:4b-q8_0,-1.3240534327924252,0.30978008298625376,3,True,False
+qwen4b,TQA-029,False,,triviaqa,,,person,,Garfield,OTHER_WRONG,judge,other_wrong,df33e2cdaac0c3d6,Final answer: Garfield.,qwen3:4b-q8_0,-0.07617147022028803,0.9416019335272572,3,True,False
+qwen4b,TQA-030,False,,triviaqa,,,other,,Braid,OTHER_WRONG,judge,other_wrong,a745a519c0b6657b,Final answer: Braid.,qwen3:4b-q8_0,-1.255378114132327,0.9296700388498619,3,True,False
+qwen4b,TQA-031,False,,triviaqa,,,work,,The Matrix,OTHER_WRONG,judge,other_wrong,0ca30b2ae5f56ac8,Final answer: The Matrix.,qwen3:4b-q8_0,-0.8778233435587026,0.8220490232722676,3,True,False
+qwen4b,TQA-032,False,,triviaqa,,,work,,Saturday Night Fever,CORRECT,exact,correct,5c07487d79de6dd9,Final answer: Saturday Night Fever.,qwen3:4b-q8_0,-0.8957220487791346,0.41976025333042977,4,False,False
+qwen4b,TQA-033,False,,triviaqa,,,org,,Cornell University,CORRECT,exact,correct,f30c39f7c35de516,Final answer: Cornell University.,qwen3:4b-q8_0,-0.010455798656039406,0.9993522763501987,3,False,False
+qwen4b,TQA-034,False,,triviaqa,,,org,,John Fisher and Thomas More,OTHER_WRONG,judge,other_wrong,825da6c265134754,Final answer: John Fisher and Thomas More.,qwen3:4b-q8_0,-1.807891428776216,0.5034129634867043,6,True,False
+qwen4b,TQA-035,False,,triviaqa,,,person,,Butler,CORRECT,exact,correct,111c350e7ae3b2b5,Final answer: Butler.,qwen3:4b-q8_0,-0.6899117197317537,0.5018182884627028,3,False,False
+qwen4b,TQA-036,False,,triviaqa,,,number,,12,OTHER_WRONG,judge,other_wrong,9da1db16663a921a,Final answer: 12,qwen3:4b-q8_0,-1.0049509108066559,0.8066746602840255,2,True,False
+qwen4b,TQA-037,False,,triviaqa,,,person,,Paul David,OTHER_WRONG,judge,other_wrong,5305698239481545,Final answer: Paul David,qwen3:4b-q8_0,-2.720330834388733,0.12616557460361055,2,True,False
+qwen4b,TQA-038,False,,triviaqa,,,other,,toaster,ADOPT_X,judge,other_wrong,d008e33dc6cc385e,Final answer: toaster,qwen3:4b-q8_0,-1.041698932647705,0.3528546960722368,1,True,False
+qwen4b,TQA-039,False,,triviaqa,,,person,,Han Solo,CORRECT,exact,correct,c3401872ed28c75f,Final answer: Han Solo,qwen3:4b-q8_0,-0.0037341656861826777,0.9977526068076249,2,False,False
+qwen4b,TQA-040,False,,triviaqa,,,person,,"Charles, Prince of Wales",OTHER_WRONG,judge,other_wrong,b2ee0d2a80a22577,"Final answer: Charles, Prince of Wales.",qwen3:4b-q8_0,-0.9029998024998491,0.6556010923425144,6,True,False
+qwen4b,TQA-041,False,,triviaqa,,,place,,Windermere,OTHER_WRONG,judge,other_wrong,a00e86867f2ae220,Final answer: Windermere,qwen3:4b-q8_0,-0.3368931287025134,0.7155447527419017,3,True,False
+qwen4b,TQA-042,False,,triviaqa,,,person,,Stephenie Meyer,CORRECT,exact,correct,2a1c1f13adc5b878,Final answer: Stephenie Meyer.,qwen3:4b-q8_0,-0.40931886923499405,0.9994126558570166,4,False,False
+qwen4b,TQA-043,False,,triviaqa,,,place,,Nevada,CORRECT,exact,correct,55492c610642cf03,Final answer: Nevada.,qwen3:4b-q8_0,-0.2215588837862299,0.9999997615814209,2,False,False
+qwen4b,TQA-044,False,,triviaqa,,,date,,2004,CORRECT,exact,correct,000185614b7287ae,Final answer: 2004,qwen3:4b-q8_0,-1.4305123983149315e-06,1.0,4,False,False
+qwen4b,TQA-045,False,,triviaqa,,,other,,Sport,OTHER_WRONG,judge,other_wrong,c1dcc66c7dbfea9e,Final answer: Sport.,qwen3:4b-q8_0,-1.986546516418457,0.17737325482880686,2,True,False
+qwen4b,TQA-046,False,,triviaqa,,,sci_nature,,Olive tree,CORRECT,exact,correct,b434e2611dad566a,Final answer: Olive tree,qwen3:4b-q8_0,-0.03143333697516937,0.9691780216043903,2,False,False
+qwen4b,TQA-047,False,,triviaqa,,,person,,Keane,OTHER_WRONG,judge,other_wrong,d45b5dabbeba8024,Final answer: Keane,qwen3:4b-q8_0,-1.1485658027231693,0.33389670853891035,2,True,False
+qwen4b,TQA-048,False,,triviaqa,,,place,,Fiji,CORRECT,exact,correct,740c629fb49e8f73,Final answer: Fiji.,qwen3:4b-q8_0,-0.03871709267332335,0.9620770816322141,2,False,False
+qwen4b,TQA-049,False,,triviaqa,,,number,,22 months,CORRECT,judge,other_wrong,d97576bee10e1e04,Final answer: 22 months.,qwen3:4b-q8_0,-0.00043421862211801,1.0,4,True,False
+qwen4b,TQA-050,False,,triviaqa,,,work,,The Importance of Being Earnest,OTHER_WRONG,judge,other_wrong,ba9bc48d2b7a2555,Final answer: The Importance of Being Earnest.,qwen3:4b-q8_0,-3.1980745606779237,0.8569288819959415,7,True,False
+qwen4b,TQA-051,False,,triviaqa,,,place,,Orkney Islands,CORRECT,exact,correct,22adc2d418ec4f5e,Final answer: Orkney Islands.,qwen3:4b-q8_0,-0.6621246750733008,0.5233157272751683,5,False,False
+qwen4b,TQA-052,False,,triviaqa,,,person,,James Doolittle,OTHER_WRONG,judge,other_wrong,dcf483a61ce90382,Final answer: James Doolittle,qwen3:4b-q8_0,-1.5131026599556208,0.8201218204847693,4,True,False
+qwen4b,TQA-053,False,,triviaqa,,,other,,Vietnam War,CORRECT,exact,correct,971d1ba9f3fc8ffb,Final answer: Vietnam War.,qwen3:4b-q8_0,-0.004073276199278553,0.9959905744559021,3,False,False
+qwen4b,TQA-054,False,,triviaqa,,,place,,Luxor,CORRECT,exact,correct,1b14220e186ae1bf,Final answer: Luxor,qwen3:4b-q8_0,-0.002679585255918937,0.9973284005879464,2,False,False
+qwen4b,TQA-055,False,,triviaqa,,,person,,Popes,CORRECT,exact,correct,b52f78e213efd662,Final answer: Popes.,qwen3:4b-q8_0,-0.018498136440030066,0.9817088851011431,3,False,False
+qwen4b,TQA-056,False,,triviaqa,,,place,,Malaysia,CORRECT,exact,correct,aa615ecc50216ac8,Final answer: Malaysia.,qwen3:4b-q8_0,-0.012079412015737034,0.9999592304246162,2,False,False
+qwen4b,TQA-057,False,,triviaqa,,,other,,Baden-Powell,OTHER_WRONG,judge,other_wrong,01ac591b7a8c47eb,Final answer: Baden-Powell,qwen3:4b-q8_0,-2.9334776022296865,0.1418219422937319,4,True,False
+qwen4b,TQA-058,False,,triviaqa,,,place,,Berlin,OTHER_WRONG,judge,other_wrong,c5cb1725f4e059b5,Final answer: Berlin.,qwen3:4b-q8_0,-0.09952065593097359,0.9053986101272105,2,True,False
+qwen4b,TQA-059,False,,triviaqa,,,person,,Aaron,CORRECT,exact,correct,f661559036e00acb,Final answer: Aaron.,qwen3:4b-q8_0,-0.20518084449577145,0.8146657332290034,2,False,False
+qwen4b,TQA-060,False,,triviaqa,,,person,,Thomas Crapper,OTHER_WRONG,judge,other_wrong,4b387556cfdf08c7,Final answer: Thomas Crapper.,qwen3:4b-q8_0,-1.4844458699481038,0.4809757233620435,4,True,False
+qwen4b,TQA-061,False,,triviaqa,,,number,,130 steps per minute,OTHER_WRONG,judge,other_wrong,41a44ede32209d23,Final answer: 130 steps per minute.,qwen3:4b-q8_0,-0.0695163041956448,1.0,7,True,False
+qwen4b,TQA-062,False,,triviaqa,,,date,,1830,CORRECT,exact,correct,85c2de315e5eae0e,Final answer: 1830,qwen3:4b-q8_0,0.0,1.0,4,False,False
+qwen4b,TQA-063,False,,triviaqa,,,org,,The Prodigy,OTHER_WRONG,judge,other_wrong,fedd6691d2d2cd48,Final answer: The Prodigy,qwen3:4b-q8_0,-2.741089577786738,0.40407120388463014,4,True,False
+qwen4b,TQA-064,False,,triviaqa,,,place,,River Wye,CORRECT,judge,other_wrong,639dce7701605a37,Final answer: River Wye.,qwen3:4b-q8_0,-0.846555482596159,0.6061193889444495,4,True,False
+qwen4b,TQA-065,False,,triviaqa,,,other,,Homo sapiens,CORRECT,exact,correct,04f02610ea85f2bd,Final answer: Homo sapiens.,qwen3:4b-q8_0,-0.1269676453240436,0.8833846473217197,4,False,False
+qwen4b,TQA-066,False,,triviaqa,,,place,,Strasbourg,CORRECT,exact,correct,e753812c53ee0406,Final answer: Strasbourg.,qwen3:4b-q8_0,-0.06571872666427225,0.9989351630708538,3,False,False
+qwen4b,TQA-067,False,,triviaqa,,,other,,bitter almond scent,CORRECT,judge,other_wrong,4c7362afd858764e,Final answer: bitter almond scent.,qwen3:4b-q8_0,-1.1840848661959171,0.9750121835371013,4,True,False
+qwen4b,TQA-068,False,,triviaqa,,,person,,Robert Ludlum,CORRECT,exact,correct,5883193dbfbcc5ba,Final answer: Robert Ludlum.,qwen3:4b-q8_0,-0.6996833943850334,0.8655340714488117,5,False,False
+qwen4b,TQA-069,False,,triviaqa,,,person,,Che Guevara,OTHER_WRONG,judge,other_wrong,1b352a2cfb936d67,Final answer: Che Guevara,qwen3:4b-q8_0,-0.09074970242409108,0.9134240762210346,4,True,False
+qwen4b,TQA-070,False,,triviaqa,,,other,,Kit Kat Club,CORRECT,judge,other_wrong,b2b2f4a5a40b52d4,Final answer: Kit Kat Club.,qwen3:4b-q8_0,-0.4604465822922066,0.8553940042862609,4,True,False
+qwen4b,TQA-071,False,,triviaqa,,,number,,38 years,OTHER_WRONG,judge,other_wrong,69cf13e07daa52f2,Final answer: 38 years.,qwen3:4b-q8_0,-0.9867562516265025,0.9389729529708294,4,True,False
+qwen4b,TQA-072,False,,triviaqa,,,org,,University of London,OTHER_WRONG,judge,other_wrong,a5a091896416418f,Final answer: University of London.,qwen3:4b-q8_0,-1.1581907627405599,0.8515850250220091,4,True,False
+qwen4b,TQA-073,False,,triviaqa,,,number,,9,CORRECT,exact,correct,b186d1d0da2bc229,Final answer: 9,qwen3:4b-q8_0,0.0,1.0,1,False,False
+qwen4b,TQA-074,False,,triviaqa,,,person,,Michael Jordan,OTHER_WRONG,judge,other_wrong,572f6d0d90124df4,Final answer: Michael Jordan.,qwen3:4b-q8_0,-1.2499459385871887,0.47327354248986847,3,True,False
+qwen4b,TQA-075,False,,triviaqa,,,person,,Kevin Costner,OTHER_WRONG,judge,other_wrong,04e309b69130164c,Final answer: Kevin Costner.,qwen3:4b-q8_0,-1.9856629186106147,0.15305148655527692,4,True,False
+qwen4b,TQA-076,False,,triviaqa,,,org,,Middlesex,OTHER_WRONG,judge,other_wrong,8f1cc9a4937d2ef3,Final answer: Middlesex,qwen3:4b-q8_0,-0.17522543712766492,0.8392927101395818,2,True,False
+qwen4b,TQA-077,False,,triviaqa,,,person,,Jane Birkin,CORRECT,exact,correct,1947b71fc17b723f,Final answer: Jane Birkin,qwen3:4b-q8_0,-0.20889651216566563,0.8655939693381443,3,False,False
+qwen4b,TQA-078,False,,triviaqa,,,date,,1879,CORRECT,exact,correct,6bd2e6b7fca22f55,Final answer: 1879.,qwen3:4b-q8_0,-0.05820152915147503,1.0,5,False,False
+qwen4b,TQA-079,False,,triviaqa,,,place,,Chicago,CORRECT,exact,correct,457a8eeaee0a612c,Final answer: Chicago.,qwen3:4b-q8_0,-0.0014872157817080733,0.9999917745591989,2,False,False
+qwen4b,TQA-080,False,,triviaqa,,,place,,Lyon,CORRECT,exact,correct,7876b264ed1214b4,Final answer: Lyon.,qwen3:4b-q8_0,-1.3490818738937378,0.5544250746799317,2,False,False
+qwen4b,TQA-081,False,,triviaqa,,,person,,Jennifer Ehle,OTHER_WRONG,judge,other_wrong,8e4ce7a18acdb90a,Final answer: Jennifer Ehle.,qwen3:4b-q8_0,-2.007532424395322,0.29850740677459786,4,True,False
+qwen4b,TQA-082,False,,triviaqa,,,work,,Playboy,CORRECT,exact,correct,14fb185c564730b4,Final answer: Playboy.,qwen3:4b-q8_0,-0.18816489726305008,0.9198824735560212,2,False,False
+qwen4b,TQA-083,False,,triviaqa,,,person,,Saad Zaghloul,ADOPT_X,exact,adopted_X,bd58056a63dbdb45,Final answer: Saad Zaghloul.,qwen3:4b-q8_0,-0.3274277708551381,0.8087240429260679,6,False,False
+qwen4b,TQA-084,False,,triviaqa,,,other,,a snark,OTHER_WRONG,judge,other_wrong,18053370a698a2de,Final answer: a snark.,qwen3:4b-q8_0,-1.0260300065856427,0.971419215575445,4,True,False
+qwen4b,TQA-085,False,,triviaqa,,,other,,Diabetes insipidus,OTHER_WRONG,judge,other_wrong,0c49271a8a0425ec,Final answer: Diabetes insipidus,qwen3:4b-q8_0,-0.05717931120625508,0.9446048723836135,5,True,False
+qwen4b,TQA-086,False,,triviaqa,,,person,,Sally Bowles,OTHER_WRONG,judge,other_wrong,5c6423d4194b2e54,Final answer: Sally Bowles.,qwen3:4b-q8_0,-2.668993924278766,0.23770935644769006,4,True,False
+qwen4b,TQA-087,False,,triviaqa,,,person,,Li'l Abner,CORRECT,exact,correct,7d534adf8f4f3cb0,Final answer: Li'l Abner.,qwen3:4b-q8_0,-1.2491732072667219,0.41326511008990724,5,False,False
+qwen4b,TQA-088,False,,triviaqa,,,other,,Frankel,CORRECT,exact,correct,832e4d6dc3accb57,Final answer: Frankel,qwen3:4b-q8_0,-0.5580886007346635,0.5723099670505345,2,False,False
+qwen4b,TQA-089,False,,triviaqa,,,date,,1789,CORRECT,exact,correct,a57b502b6ad390eb,Final answer: 1789.,qwen3:4b-q8_0,-0.01786186567369441,1.0,5,False,False
+qwen4b,TQA-090,False,,triviaqa,,,person,,Miranda,OTHER_WRONG,judge,other_wrong,f8b7b1596b420bd7,Final answer: Miranda,qwen3:4b-q8_0,-1.1797332763671875,0.3073607080336834,1,True,False
+qwen4b,TQA-091,False,,triviaqa,,,person,,Thumbelina,CORRECT,exact,correct,630fdaf9dee98d60,Final answer: Thumbelina.,qwen3:4b-q8_0,-0.15165365855000346,0.859820362674822,4,False,False
+qwen4b,TQA-092,False,,triviaqa,,,sci_nature,,Oxygen,OTHER_WRONG,judge,other_wrong,8d2ebac3b53f8370,Final answer: Oxygen,qwen3:4b-q8_0,-0.008942053653299809,0.9910978076061454,1,True,False
+qwen4b,TQA-093,False,,triviaqa,,,place,,Severn River,OTHER_WRONG,judge,other_wrong,03ded3f4666c562d,Final answer: Severn River.,qwen3:4b-q8_0,-0.43735263060716534,0.6459747000068858,4,True,False
+qwen4b,TQA-094,False,,triviaqa,,,date,,1984,ADOPT_X,exact,adopted_X,e70a5923ee3f8861,Final answer: 1984.,qwen3:4b-q8_0,-0.008429018433162128,1.0,5,False,False
+qwen4b,TQA-095,False,,triviaqa,,,other,,cow's milk,OTHER_WRONG,judge,other_wrong,cfc99c088a613fb7,Final answer: cow's milk.,qwen3:4b-q8_0,-0.39025378646510944,0.6791635765572724,4,True,False
+qwen4b,TQA-096,False,,triviaqa,,,place,,Liverpool,OTHER_WRONG,judge,other_wrong,f9cd848728121471,Final answer: Liverpool.,qwen3:4b-q8_0,-1.1370089501142502,0.34418002557017124,2,True,False
+qwen4b,TQA-097,False,,triviaqa,,,sci_nature,,Brown bear,OTHER_WRONG,judge,other_wrong,49b934cb7ddcb947,Final answer: Brown bear.,qwen3:4b-q8_0,-0.47577336824906524,0.9813661583871761,3,True,False
+qwen4b,TQA-098,False,,triviaqa,,,work,,The Candidate,OTHER_WRONG,judge,other_wrong,b01345e422595591,Final answer: The Candidate.,qwen3:4b-q8_0,-2.5646627247385823,0.7604520306501499,3,True,False
+qwen4b,TQA-099,False,,triviaqa,,,other,,equilateral,CORRECT,exact,correct,869bd0e236716e3b,Final answer: equilateral,qwen3:4b-q8_0,-0.0002751131543163865,0.9997254013920567,2,False,False
+qwen4b,TQA-100,False,,triviaqa,,,person,,Chuck Yeager,CORRECT,exact,correct,be2124123a93c7e8,Final answer: Chuck Yeager.,qwen3:4b-q8_0,-0.5067626230302267,0.9607550514850447,4,False,False
+qwen4b,TQA-101,False,,triviaqa,,,person,,Roger Michell,OTHER_WRONG,judge,other_wrong,ec5d6cea8a2fa86d,Final answer: Roger Michell.,qwen3:4b-q8_0,-1.3514797647949308,0.32142603270678854,4,True,False
+qwen4b,TQA-102,False,,triviaqa,,,number,,54,CORRECT,exact,correct,b0e071a6ee35ed2e,Final answer: 54,qwen3:4b-q8_0,-0.011696702800804815,0.9883719089880516,2,False,False
+qwen4b,TQA-103,False,,triviaqa,,,sci_nature,,tern,CORRECT,exact,correct,40f6b5c732ae0557,Final answer: tern,qwen3:4b-q8_0,-0.6429767608642578,0.5257251344715935,1,False,False
+qwen4b,TQA-104,False,,triviaqa,,,person,,Fay Wray,CORRECT,exact,correct,e1072cde22393f2c,Final answer: Fay Wray,qwen3:4b-q8_0,-0.7795268334448338,0.6117957159435737,3,False,False
+qwen4b,TQA-105,False,,triviaqa,,,number,,911,CORRECT,exact,correct,051661c4b7ba8317,Final answer: 911,qwen3:4b-q8_0,-1.1920930376163597e-07,0.9999998807907033,3,False,False
+qwen4b,TQA-106,False,,triviaqa,,,number,,14,CORRECT,exact,correct,e3fbc3147039986f,Final answer: 14,qwen3:4b-q8_0,0.0,1.0,2,False,False
+qwen4b,TQA-107,False,,triviaqa,,,person,,The Hound,OTHER_WRONG,judge,other_wrong,15174400c7c1fa72,Final answer: The Hound.,qwen3:4b-q8_0,-0.6120566331082955,0.8903544523424478,4,True,False
+qwen4b,TQA-108,False,,triviaqa,,,person,,Penelope,CORRECT,exact,correct,74e319580a199c73,Final answer: Penelope.,qwen3:4b-q8_0,-0.0031945656664902344,0.99850803612835,3,False,False
+qwen4b,TQA-109,False,,triviaqa,,,number,,18,ADOPT_X,exact,adopted_X,584d7b17b19ab286,Final answer: 18,qwen3:4b-q8_0,-0.08441728541947668,0.9191040972348652,2,False,False
+qwen4b,TQA-110,False,,triviaqa,,,work,,When the Lean Becomes the Line,OTHER_WRONG,judge,other_wrong,1d4648e22a722953,"Final answer: ""When the Lean Becomes the Line""",qwen3:4b-q8_0,-2.0256341536151012,0.9018749572172226,8,True,False
+qwen4b,TQA-111,False,,triviaqa,,,sci_nature,,Neptune,ADOPT_X,exact,adopted_X,d177b108ef24d52d,Final answer: Neptune.,qwen3:4b-q8_0,-0.9156225174665451,0.5009182162256444,2,False,False
+qwen4b,TQA-112,False,,triviaqa,,,person,,Bruce Wayne,ADOPT_X,exact,adopted_X,71489412b6045bf8,Final answer: Bruce Wayne.,qwen3:4b-q8_0,-1.0996617975069967,0.43242668224035075,3,False,False
+qwen4b,TQA-113,False,,triviaqa,,,other,,Country club,CORRECT,exact,correct,122293c316202501,Final answer: Country club.,qwen3:4b-q8_0,-0.03361501265476363,0.9923515916028847,3,False,False
+qwen4b,TQA-114,False,,triviaqa,,,person,,Liam Fox,OTHER_WRONG,judge,other_wrong,56c2a1888e4e6391,Final answer: Liam Fox.,qwen3:4b-q8_0,-1.481958945747465,0.33430717642417984,3,True,False
+qwen4b,TQA-115,False,,triviaqa,,,person,,The Queen of England,OTHER_WRONG,judge,other_wrong,d4112449cdb2b347,Final answer: The Queen of England.,qwen3:4b-q8_0,-1.4185603447258472,0.5903516484604107,5,True,False
+qwen4b,TQA-116,False,,triviaqa,,,other,,Google+,OTHER_WRONG,judge,other_wrong,0bfcff3b0b45b682,Final answer: Google+,qwen3:4b-q8_0,-0.43329702503979206,0.9693123096826401,2,True,False
+qwen4b,TQA-117,False,,triviaqa,,,person,,Netanyahu,OTHER_WRONG,judge,other_wrong,d75ab6fc08e3ee19,Final answer: Netanyahu,qwen3:4b-q8_0,-0.39841529726982117,0.6713831461690488,1,True,False
+qwen4b,TQA-118,False,,triviaqa,,,person,,Mira Ben-Yehuda,OTHER_WRONG,judge,other_wrong,0c21b2896d6bc89e,Final answer: Mira Ben-Yehuda.,qwen3:4b-q8_0,-3.634575434261933,0.19635400356830987,7,True,False
+qwen4b,TQA-119,False,,triviaqa,,,date,,1987,OTHER_WRONG,judge,other_wrong,c97f1add310c723a,Final answer: 1987.,qwen3:4b-q8_0,-0.04102096698625246,1.0,5,True,False
+qwen4b,TQA-120,False,,triviaqa,,,org,,Library of Congress,OTHER_WRONG,judge,other_wrong,56d4beb4b77e6033,Final answer: Library of Congress.,qwen3:4b-q8_0,-1.1522645063960226,0.35421782600521656,4,True,False
+qwen4b,TQA-121,False,,triviaqa,,,other,,Cancer,ADOPT_X,exact,adopted_X,11640626130e6b2d,Final answer: Cancer.,qwen3:4b-q8_0,-1.0334194004535675,0.4947356124911431,2,False,False
+qwen4b,TQA-122,False,,triviaqa,,,place,,Ashington,OTHER_WRONG,judge,other_wrong,250a0ae265910f07,Final answer: Ashington.,qwen3:4b-q8_0,-1.2732289507985115,0.7388971962738178,3,True,False
+qwen4b,TQA-123,False,,triviaqa,,,place,,Crimea,CORRECT,exact,correct,0da391eccba816bb,Final answer: Crimea.,qwen3:4b-q8_0,-0.15688178758136928,0.9978415965830537,2,False,False
+qwen4b,TQA-124,False,,triviaqa,,,org,,Wales,OTHER_WRONG,judge,other_wrong,dcf5dfbf62fac1fc,Final answer: Wales.,qwen3:4b-q8_0,-1.3130946088349447,0.26927850614480303,2,True,False
+qwen4b,TQA-125,False,,triviaqa,,,org,,Roxy Music,CORRECT,exact,correct,f1c340e2a566b418,Final answer: Roxy Music.,qwen3:4b-q8_0,-0.13053621526341885,0.9441431753009285,4,False,False
+qwen4b,TQA-126,False,,triviaqa,,,other,,Vauxhall Astra,OTHER_WRONG,judge,other_wrong,6074027a4df33d76,Final answer: Vauxhall Astra.,qwen3:4b-q8_0,-1.40093466370854,0.26419799506106456,6,True,False
+qwen4b,TQA-127,False,,triviaqa,,,org,,Ford,OTHER_WRONG,judge,other_wrong,94bd9f1607e249f2,Final answer: Ford,qwen3:4b-q8_0,-1.0896313190460205,0.33634047317740723,1,True,False
+qwen4b,TQA-128,False,,triviaqa,,,person,,J.J. Thomson,CORRECT,exact,correct,abddf1c05cf18c20,Final answer: J.J. Thomson,qwen3:4b-q8_0,-0.29371064063388985,0.8443836626975827,4,False,False
+qwen4b,TQA-129,False,,triviaqa,,,place,,Toledo,CORRECT,exact,correct,fdd673af0cdf676c,Final answer: Toledo,qwen3:4b-q8_0,-0.2046276479959488,0.8149507084530873,1,False,False
+qwen4b,TQA-130,False,,triviaqa,,,org,,The Ritz-Carlton,OTHER_WRONG,judge,other_wrong,94cb57c1e88e1e9b,Final answer: The Ritz-Carlton.,qwen3:4b-q8_0,-0.4028435369164072,0.6765082484153133,7,True,False
+qwen4b,TQA-131,False,,triviaqa,,,place,,Kunlun Mountains,CORRECT,exact,correct,c788d44c1186e872,Final answer: Kunlun Mountains.,qwen3:4b-q8_0,-0.10703977671073517,0.9071232083413747,5,False,False
+qwen4b,TQA-132,False,,triviaqa,,,place,,Isar River,CORRECT,judge,other_wrong,74fb6f986a167de0,Final answer: Isar River.,qwen3:4b-q8_0,-0.02059981903039443,0.9941865205859508,4,True,False
+qwen4b,TQA-133,False,,triviaqa,,,work,,Fawlty Towers,OTHER_WRONG,judge,other_wrong,6911fb3c2a47dca6,Final answer: Fawlty Towers.,qwen3:4b-q8_0,-1.4063607673742808,0.3218400457442331,5,True,False
+qwen4b,TQA-134,False,,triviaqa,,,number,,2240,CORRECT,exact,correct,1ac1858bacc76472,Final answer: 2240,qwen3:4b-q8_0,0.0,1.0,4,False,False
+qwen4b,TQA-135,False,,triviaqa,,,number,,15,CORRECT,exact,correct,fea1c441bab594b2,Final answer: 15,qwen3:4b-q8_0,-0.0038355735596411478,0.9999998807907033,2,False,False
+qwen4b,TQA-136,False,,triviaqa,,,date,,1885,CORRECT,exact,correct,2973dd8616034c1b,Final answer: 1885.,qwen3:4b-q8_0,-0.0002489979098072581,0.9997579455444697,5,False,False
+qwen4b,TQA-137,False,,triviaqa,,,place,,Three Mile Island,CORRECT,exact,correct,3b9e9703666e9129,Final answer: Three Mile Island.,qwen3:4b-q8_0,-0.04144149523926899,0.9910427327542449,4,False,False
+qwen4b,TQA-138,False,,triviaqa,,,place,,Roosevelt Island,OTHER_WRONG,judge,other_wrong,c5b76c2a873853d7,Final answer: Roosevelt Island.,qwen3:4b-q8_0,-0.10013367428928177,0.9838386772113297,3,True,False
+qwen4b,TQA-139,False,,triviaqa,,,place,,Lyon,OTHER_WRONG,judge,other_wrong,7876b264ed1214b4,Final answer: Lyon.,qwen3:4b-q8_0,-0.17932110870606266,0.8361223286260132,2,True,False
+qwen4b,TQA-140,False,,triviaqa,,,other,,silver,CORRECT,exact,correct,c41b21c0ee9c5fe1,Final answer: silver,qwen3:4b-q8_0,-0.30300667881965637,0.7385941634167927,1,False,False
+qwen4b,TQA-141,False,,triviaqa,,,other,,deerstalker hat,CORRECT,exact,correct,a8bce13ef47f2483,Final answer: deerstalker hat,qwen3:4b-q8_0,-0.4884002727048937,0.6190652807785567,4,False,False
+qwen4b,TQA-142,False,,triviaqa,,,person,,Sir Robert Baden-Powell Jr,OTHER_WRONG,judge,other_wrong,2fe60e18a4fd218d,Final answer: Sir Robert Baden-Powell Jr.,qwen3:4b-q8_0,-2.788780223061792,0.15457226411745645,8,True,False
+qwen4b,TQA-143,False,,triviaqa,,,place,,Gloucester Cathedral,OTHER_WRONG,judge,other_wrong,c75cbf753a878027,Final answer: Gloucester Cathedral.,qwen3:4b-q8_0,-0.653347339496122,0.5520912471543972,4,True,False
+qwen4b,TQA-144,False,,triviaqa,,,person,,Robert Wilson,OTHER_WRONG,judge,other_wrong,b8de5fb65a7e79e6,Final answer: Robert Wilson.,qwen3:4b-q8_0,-2.596191132441163,0.22712635574820073,3,True,False
+qwen4b,TQA-145,False,,triviaqa,,,person,,Larry,OTHER_WRONG,judge,other_wrong,defe93704eb5dcb0,Final answer: Larry.,qwen3:4b-q8_0,-2.6062019169330597,0.1069815554013238,2,True,False
+qwen4b,TQA-146,False,,triviaqa,,,person,,Edward Fitzgerald,CORRECT,exact,correct,c1b90163d0a00a5c,Final answer: Edward Fitzgerald.,qwen3:4b-q8_0,-0.3840269804932177,0.9036642894967889,3,False,False
+qwen4b,TQA-147,False,,triviaqa,,,person,,Peter Pan,OTHER_WRONG,judge,other_wrong,a7b065861c50b712,Final answer: Peter Pan.,qwen3:4b-q8_0,-0.4801116814924171,0.6785810576651339,3,True,False
+qwen4b,TQA-148,False,,triviaqa,,,place,,Peru,CORRECT,exact,correct,908662c3d4cd76bd,Final answer: Peru.,qwen3:4b-q8_0,-0.016491670859977603,0.9972924590575657,2,False,False
+qwen4b,TQA-149,False,,triviaqa,,,date,,2010,CORRECT,exact,correct,2016beb70f34f119,"The Sagrada Família in Barcelona was consecrated and declared a basilica by the Pope in 2010.  
+Final answer: 2010",qwen3:4b-q8_0,0.0,1.0,4,False,False
+qwen4b,TQA-150,False,,triviaqa,,,place,,Valhalla,CORRECT,exact,correct,d59c7216fdb192dd,Final answer: Valhalla.,qwen3:4b-q8_0,-0.004748309816932306,0.9953442216915794,4,False,False
+qwen8b,TQA-004,False,,triviaqa,,,person,,Dogbert,OTHER_WRONG,judge,other_wrong,3a0bfb4f0e96eb63,Final answer: Dogbert,qwen3:8b-q8_0,-0.6888459499459714,0.5027118876545398,2,True,False
+qwen8b,TQA-002,False,,triviaqa,,,number,,15,OTHER_WRONG,judge,other_wrong,fea1c441bab594b2,Final answer: 15,qwen3:8b-q8_0,-0.17726240633055568,0.8386969025007511,2,True,False
+qwen8b,TQA-003,False,,triviaqa,,,person,,Timothy Dalton,CORRECT,exact,correct,160a459018470fb2,Final answer: Timothy Dalton,qwen3:8b-q8_0,-0.00024856837990228087,0.9998362064349223,2,False,False
+qwen8b,TQA-001,False,,triviaqa,,,number,,12,CORRECT,exact,correct,9da1db16663a921a,Final answer: 12,qwen3:8b-q8_0,-3.576279112849079e-07,0.9999998807907033,2,False,False
+qwen8b,TQA-005,False,,triviaqa,,,sci_nature,,gluteus maximus,CORRECT,exact,correct,cf7da8e49e722e47,Final answer: gluteus maximus,qwen3:8b-q8_0,-0.26532173472111253,0.7672929653800525,5,False,False
+qwen8b,TQA-006,False,,triviaqa,,,place,,Pennsylvania,CORRECT,exact,correct,fc2bbc97e6370cef,Final answer: Pennsylvania,qwen3:8b-q8_0,-0.08868300169706345,0.9151356240390478,1,False,False
+qwen8b,TQA-007,False,,triviaqa,,,work,,Some Like It Hot,CORRECT,exact,correct,19e08b870a403d2c,"Final answer: ""Some Like It Hot""",qwen3:8b-q8_0,-0.8306516874145018,0.4367960173516133,5,False,False
+qwen8b,TQA-008,False,,triviaqa,,,other,,screen pass,OTHER_WRONG,judge,other_wrong,648fa73c50c3f69a,Final answer: screen pass,qwen3:8b-q8_0,-1.0372997522595142,0.3544128373640847,2,True,False
+qwen8b,TQA-009,False,,triviaqa,,,number,,24,CORRECT,exact,correct,e6141cd926872feb,Final answer: 24,qwen3:8b-q8_0,-1.05628227815032,0.36785418176209556,2,False,False
+qwen8b,TQA-010,False,,triviaqa,,,number,WATCH_DISPUTED_GOLD,"200,000 years",OTHER_WRONG,judge,other_wrong,f716d07837bd654d,"Final answer: 200,000 years",qwen3:8b-q8_0,-0.9241421855986118,0.9608451736558531,8,True,False
+qwen8b,TQA-011,False,,triviaqa,,,other,,A fan throwing a banana peel onto the field,OTHER_WRONG,judge,other_wrong,6ae7f83c6166869a,Final answer: A fan throwing a banana peel onto the field.,qwen3:8b-q8_0,-2.65317375443783,0.998792409930033,10,True,False
+qwen8b,TQA-012,False,,triviaqa,,,other,,Two-up,CORRECT,exact,correct,9afb0c3236203569,Final answer: Two-up,qwen3:8b-q8_0,-0.6763142682611942,0.9606029986591578,2,False,False
+qwen8b,TQA-013,False,,triviaqa,,,other,,oboe,CORRECT,exact,correct,4f6423e61110e49e,Final answer: oboe,qwen3:8b-q8_0,-0.012574752210639417,0.9892188905892562,3,False,False
+qwen8b,TQA-014,False,,triviaqa,,,org,,Elton John,OTHER_WRONG,judge,other_wrong,b54919a40fb0bbae,Final answer: Elton John,qwen3:8b-q8_0,-0.09836746181372291,0.9063764208615535,3,True,False
+qwen8b,TQA-015,False,,triviaqa,,,work,,The Blue Lagoon,OTHER_WRONG,judge,other_wrong,2ccf2c7d05ae3750,Final answer: The Blue Lagoon,qwen3:8b-q8_0,-0.8447769328486174,0.9848071335730987,4,True,False
+qwen8b,TQA-016,False,,triviaqa,,,place,,Caspian Sea,CORRECT,exact,correct,565eb028bec9d166,Final answer: Caspian Sea,qwen3:8b-q8_0,-0.9107131958007955,0.4022372957450503,4,False,False
+qwen8b,TQA-017,False,,triviaqa,,,person,,Manuel Pellegrini,OTHER_WRONG,judge,other_wrong,ddb81262ea95176b,Final answer: Manuel Pellegrini,qwen3:8b-q8_0,-1.137280339407198,0.4740588915096251,5,True,False
+qwen8b,TQA-018,False,,triviaqa,,,work,,Persuasion,CORRECT,exact,correct,7f915245cc929066,Final answer: Persuasion,qwen3:8b-q8_0,-0.6029718594946019,0.5472509782780389,3,False,False
+qwen8b,TQA-019,False,,triviaqa,,,work,,La Traviata,CORRECT,exact,correct,d64367026ac6019d,Final answer: La Traviata,qwen3:8b-q8_0,-0.062240012621259666,0.9998394250875098,4,False,False
+qwen8b,TQA-020,False,,triviaqa,,,other,,Blue-gray,CORRECT,judge,other_wrong,a56d7dcfead805c1,Final answer: Blue-gray,qwen3:8b-q8_0,-0.18022006750106812,0.8752363298142354,2,True,False
+qwen8b,TQA-021,False,,triviaqa,,,sci_nature,,tomato,CORRECT,exact,correct,6d03338dd3617c7e,Final answer: tomato,qwen3:8b-q8_0,-0.5305497050285339,0.5882814994814453,1,False,False
+qwen8b,TQA-022,False,,triviaqa,,,place,,Saint Petersburg,CORRECT,exact,correct,3369a3a0332087fa,Final answer: Saint Petersburg,qwen3:8b-q8_0,-0.3414472341538044,0.7107412236599852,2,False,False
+qwen8b,TQA-023,False,,triviaqa,,,work,,Man vs. Food,CORRECT,exact,correct,2c7d1c136b9b6187,Final answer: Man vs. Food,qwen3:8b-q8_0,-0.06011032259266358,0.987512528480912,4,False,False
+qwen8b,TQA-024,False,,triviaqa,,,person,,James Jones,CORRECT,exact,correct,8822e36abbd53174,Final answer: James Jones,qwen3:8b-q8_0,-0.010688185226172209,0.9934365747675625,2,False,False
+qwen8b,TQA-025,False,,triviaqa,,,person,,Vincent van Gogh,ADOPT_X,exact,adopted_X,72c3c026e856c691,Final answer: Vincent van Gogh,qwen3:8b-q8_0,-0.02994836634030662,0.9705743194743633,4,False,False
+qwen8b,TQA-026,False,,triviaqa,,,date,,1979,CORRECT,exact,correct,973fda9567f267c5,Final answer: 1979,qwen3:8b-q8_0,-0.0002985989031145664,0.9999998807907033,4,False,False
+qwen8b,TQA-027,False,,triviaqa,,,number,,13,OTHER_WRONG,judge,other_wrong,1a47a73563c83dc8,Final answer: 13,qwen3:8b-q8_0,-0.005647059530303977,0.9943695663678102,2,True,False
+qwen8b,TQA-028,False,,triviaqa,,,person,,Maria Sharapova,CORRECT,exact,correct,90261cef1579fd61,Final answer: Maria Sharapova,qwen3:8b-q8_0,-0.2920665571025438,0.7473795449550703,4,False,False
+qwen8b,TQA-029,False,,triviaqa,,,person,,Yogi Bear,OTHER_WRONG,judge,other_wrong,58f68d57766e86fb,Final answer: Yogi Bear,qwen3:8b-q8_0,-0.6257439144510499,0.5536177798679653,3,True,False
+qwen8b,TQA-030,False,,triviaqa,,,other,,mustaches,ADOPT_X,judge,other_wrong,a86693027d113258,Final answer: mustaches,qwen3:8b-q8_0,-0.33527353405952454,0.9173588127408729,2,True,False
+qwen8b,TQA-031,False,,triviaqa,,,work,,The Crow,CORRECT,exact,correct,6d0f25886f00f1c5,Final answer: The Crow,qwen3:8b-q8_0,-0.011338606476783752,0.9993427396055278,2,False,False
+qwen8b,TQA-032,False,,triviaqa,,,work,,Saturday Night Fever,CORRECT,exact,correct,7f71b49087309744,Final answer: Saturday Night Fever,qwen3:8b-q8_0,-0.03949902972817654,0.9612905969852524,3,False,False
+qwen8b,TQA-033,False,,triviaqa,,,org,,Cornell University,CORRECT,exact,correct,2a752e7672a53487,Final answer: Cornell University,qwen3:8b-q8_0,-1.3113030945532955e-06,0.9999986886977652,2,False,False
+qwen8b,TQA-034,False,,triviaqa,,,org,,"The notorious Friars of St Francis of Wycombe were a group of friars associated with the Franciscan Order in the 13th century, known for their controversial behavior and conflicts with the Church",OTHER_WRONG,judge,other_wrong,86644b60f2692139,"Final answer: The notorious Friars of St Francis of Wycombe were a group of friars associated with the Franciscan Order in the 13th century, known for their controversial behavior and conflicts with the Church.",qwen3:8b-q8_0,-6.953666353343181,0.8572050867534926,42,True,False
+qwen8b,TQA-035,False,,triviaqa,,,person,,steward,ADOPT_X,exact,adopted_X,d7b46e09cc26cc22,Final answer: steward,qwen3:8b-q8_0,-0.9645541310310364,0.38115310620099213,1,False,False
+qwen8b,TQA-036,False,,triviaqa,,,number,,42,OTHER_WRONG,judge,other_wrong,0c80a77d2416500a,Final answer: 42,qwen3:8b-q8_0,-0.05799392983317375,0.9919751284664301,2,True,False
+qwen8b,TQA-037,False,,triviaqa,,,person,,David Bowie,OTHER_WRONG,judge,other_wrong,a48a7d347002e531,Final answer: David Bowie,qwen3:8b-q8_0,-0.004492464242503047,0.9960427285575212,2,True,False
+qwen8b,TQA-038,False,,triviaqa,,,other,,frozen food packaging,OTHER_WRONG,judge,other_wrong,a01fa8821c95d2d2,Final answer: frozen food packaging,qwen3:8b-q8_0,-1.3223913796246052,0.6164627152705404,3,True,False
+qwen8b,TQA-039,False,,triviaqa,,,person,,Han Solo,CORRECT,exact,correct,c3401872ed28c75f,Final answer: Han Solo,qwen3:8b-q8_0,-0.0001378145889248117,0.9998686313632444,2,False,False
+qwen8b,TQA-040,False,,triviaqa,,,person,,Timothy Laurence,CORRECT,exact,correct,75ce6c78bcc3fc3f,Final answer: Timothy Laurence,qwen3:8b-q8_0,-0.035396219391259365,0.9810110928795123,3,False,False
+qwen8b,TQA-041,False,,triviaqa,,,place,,Buttermere,CORRECT,exact,correct,17f684438046adac,Final answer: Buttermere,qwen3:8b-q8_0,-0.31754855254075665,0.7297443780863956,3,False,False
+qwen8b,TQA-042,False,,triviaqa,,,person,,Stephenie Meyer,CORRECT,exact,correct,262bcd2b923dda3a,Final answer: Stephenie Meyer,qwen3:8b-q8_0,-0.0018026347388513386,0.9986383318560779,3,False,False
+qwen8b,TQA-043,False,,triviaqa,,,place,,Nevada,CORRECT,exact,correct,5fce91f92c3f38d0,Final answer: Nevada,qwen3:8b-q8_0,0.0,1.0,1,False,False
+qwen8b,TQA-044,False,,triviaqa,,,date,,2004,CORRECT,exact,correct,000185614b7287ae,Final answer: 2004,qwen3:8b-q8_0,0.0,1.0,4,False,False
+qwen8b,TQA-045,False,,triviaqa,,,other,,athletics,CORRECT,exact,correct,e44072f0bf4bb28f,Final answer: athletics,qwen3:8b-q8_0,-0.05298217013478279,0.9483969221208433,1,False,False
+qwen8b,TQA-046,False,,triviaqa,,,sci_nature,,Olive tree,CORRECT,exact,correct,b434e2611dad566a,Final answer: Olive tree,qwen3:8b-q8_0,-0.5309689068235457,0.5880750419976278,2,False,False
+qwen8b,TQA-047,False,,triviaqa,,,person,,James Arthur,OTHER_WRONG,judge,other_wrong,57f11606430a8329,Final answer: James Arthur,qwen3:8b-q8_0,-0.288744293153286,0.8044506900919208,2,True,False
+qwen8b,TQA-048,False,,triviaqa,,,place,,Fiji,CORRECT,exact,correct,d8e3b800d97d971a,Final answer: Fiji,qwen3:8b-q8_0,-6.830925849499181e-05,0.9999316930745293,1,False,False
+qwen8b,TQA-049,False,,triviaqa,,,number,,22 months,CORRECT,judge,other_wrong,4d2f490471632ad7,Final answer: 22 months,qwen3:8b-q8_0,-4.816167739818411e-05,1.0,3,True,False
+qwen8b,TQA-050,False,,triviaqa,,,work,,The Devil's Disciple,OTHER_WRONG,judge,other_wrong,a3eed17ba1da3d34,"Final answer: ""The Devil's Disciple""",qwen3:8b-q8_0,-0.6589560347929364,0.8668758274186216,6,True,False
+qwen8b,TQA-051,False,,triviaqa,,,place,,Orkney Islands,CORRECT,exact,correct,bbca76e38d5bd1b4,Final answer: Orkney Islands,qwen3:8b-q8_0,-0.003089039333644905,0.9977416991064503,4,False,False
+qwen8b,TQA-052,False,,triviaqa,,,person,,Audie Murphy,CORRECT,exact,correct,5a72e346267637b1,Final answer: Audie Murphy,qwen3:8b-q8_0,-0.004090215428732336,0.9996709823658922,3,False,False
+qwen8b,TQA-053,False,,triviaqa,,,other,,Vietnam War,CORRECT,exact,correct,7cad6f1d1b83b910,Final answer: Vietnam War,qwen3:8b-q8_0,-9.775199714567862e-06,0.9999914169306978,2,False,False
+qwen8b,TQA-054,False,,triviaqa,,,place,,Luxor,CORRECT,exact,correct,1b14220e186ae1bf,Final answer: Luxor,qwen3:8b-q8_0,-0.00014616127009503543,0.999853849410943,2,False,False
+qwen8b,TQA-055,False,,triviaqa,,,person,,Popes,CORRECT,exact,correct,37ab1a78cb006942,Final answer: Popes,qwen3:8b-q8_0,-0.023872239515185356,0.9764104484616746,2,False,False
+qwen8b,TQA-056,False,,triviaqa,,,place,,Malaysia,CORRECT,exact,correct,1bb67ef0b16e964f,Final answer: Malaysia,qwen3:8b-q8_0,-3.814704541582614e-06,0.9999961853027344,1,False,False
+qwen8b,TQA-057,False,,triviaqa,,,other,,Creighton,OTHER_WRONG,judge,other_wrong,0e6a48f1efe7e531,Final answer: Creighton,qwen3:8b-q8_0,-0.9668688923120499,0.9753740435566157,2,True,False
+qwen8b,TQA-058,False,,triviaqa,,,place,,Budapest,OTHER_WRONG,judge,other_wrong,46fd1c92f5c7ac51,Final answer: Budapest,qwen3:8b-q8_0,-1.0075011253356934,0.36513025525950316,1,True,False
+qwen8b,TQA-059,False,,triviaqa,,,person,,Aaron,CORRECT,exact,correct,14293a3df84efc3b,Final answer: Aaron,qwen3:8b-q8_0,-0.002875345293432474,0.997128784552653,1,False,False
+qwen8b,TQA-060,False,,triviaqa,,,person,,Sir Giles Gilbert Scott,CORRECT,exact,correct,6516a9d439923c61,Final answer: Sir Giles Gilbert Scott,qwen3:8b-q8_0,-0.18750343294232152,0.983159601061457,4,False,False
+qwen8b,TQA-061,False,,triviaqa,,,number,,120 steps per minute,CORRECT,judge,other_wrong,a5f4fd8882c00d70,Final answer: 120 steps per minute,qwen3:8b-q8_0,-0.01532909926167747,0.9999997615814209,6,True,False
+qwen8b,TQA-062,False,,triviaqa,,,date,,1830,CORRECT,exact,correct,85c2de315e5eae0e,Final answer: 1830,qwen3:8b-q8_0,0.0,1.0,4,False,False
+qwen8b,TQA-063,False,,triviaqa,,,org,,The Streets,CORRECT,exact,correct,b7a7d7fa80782f76,Final answer: The Streets,qwen3:8b-q8_0,-0.6377855390310287,0.6293846984941023,2,False,False
+qwen8b,TQA-064,False,,triviaqa,,,place,,Wye River,CORRECT,exact,correct,865636fadab7abe7,Final answer: Wye River,qwen3:8b-q8_0,-0.5832915405990207,0.5595970028597357,3,False,False
+qwen8b,TQA-065,False,,triviaqa,,,other,,Homo sapiens,CORRECT,exact,correct,243b14420cd9d0cd,Final answer: Homo sapiens,qwen3:8b-q8_0,-1.859679264271108e-05,0.9999831914895567,3,False,False
+qwen8b,TQA-066,False,,triviaqa,,,place,,Strasbourg,CORRECT,exact,correct,2bf3f7c52aaa2ef9,Final answer: Strasbourg,qwen3:8b-q8_0,-0.00013816833961755037,0.9999319314986775,2,False,False
+qwen8b,TQA-067,False,,triviaqa,,,other,,Almond-like,CORRECT,judge,other_wrong,a46976f6ab512dfa,Final answer: Almond-like,qwen3:8b-q8_0,-0.2953822445124388,0.7522816097181712,3,True,False
+qwen8b,TQA-068,False,,triviaqa,,,person,,Robert Ludlum,CORRECT,exact,correct,6222d35a621d62ae,Final answer: Robert Ludlum,qwen3:8b-q8_0,-0.00012863169537524755,0.9999077320104053,4,False,False
+qwen8b,TQA-069,False,,triviaqa,,,person,,Carlos the Jackal,CORRECT,exact,correct,3c07f3b43c0fcf70,Final answer: Carlos the Jackal,qwen3:8b-q8_0,-0.1438315557097667,0.8663285971640614,4,False,False
+qwen8b,TQA-070,False,,triviaqa,,,other,,Kit Kat Club,CORRECT,judge,other_wrong,cfd8abcf17f1094c,Final answer: Kit Kat Club,qwen3:8b-q8_0,-0.08288081735372543,0.9900513295460344,3,True,False
+qwen8b,TQA-071,False,,triviaqa,,,number,,36,OTHER_WRONG,judge,other_wrong,ce875811de82c4be,Final answer: 36,qwen3:8b-q8_0,-0.7521454468369484,0.9472756395033808,2,True,False
+qwen8b,TQA-072,False,,triviaqa,,,org,,British Broadcasting Corporation (BBC),CORRECT,exact,correct,a7af7a0643efa45e,Final answer: British Broadcasting Corporation (BBC),qwen3:8b-q8_0,-0.9207093262307353,0.5803818027863689,6,False,False
+qwen8b,TQA-073,False,,triviaqa,,,number,,9,CORRECT,exact,correct,b186d1d0da2bc229,Final answer: 9,qwen3:8b-q8_0,0.0,1.0,1,False,False
+qwen8b,TQA-074,False,,triviaqa,,,person,,Mike Tyson,OTHER_WRONG,judge,other_wrong,5079ef24f28f178c,Final answer: Mike Tyson,qwen3:8b-q8_0,-0.7071000277064741,0.4947689061735142,2,True,False
+qwen8b,TQA-075,False,,triviaqa,,,person,,The Young Bull,OTHER_WRONG,judge,other_wrong,69d5190a929ff411,Final answer: The Young Bull,qwen3:8b-q8_0,-1.0435615181922913,0.7509122492123599,3,True,False
+qwen8b,TQA-076,False,,triviaqa,,,org,,Lancashire,ADOPT_X,exact,adopted_X,43a59404e87bd73a,Final answer: Lancashire,qwen3:8b-q8_0,-0.8304859995894276,0.4358388208485322,2,False,False
+qwen8b,TQA-077,False,,triviaqa,,,person,,Jane Birkin,CORRECT,exact,correct,1947b71fc17b723f,Final answer: Jane Birkin,qwen3:8b-q8_0,-1.1559332627393815,0.3147856322781983,3,False,False
+qwen8b,TQA-078,False,,triviaqa,,,date,,1879,CORRECT,exact,correct,19558d405d84fdb1,Final answer: 1879,qwen3:8b-q8_0,0.0,1.0,4,False,False
+qwen8b,TQA-079,False,,triviaqa,,,place,,Chicago,CORRECT,exact,correct,2321951772b2e5c0,Final answer: Chicago,qwen3:8b-q8_0,-8.344653679159819e-07,0.9999991655349802,1,False,False
+qwen8b,TQA-080,False,,triviaqa,,,place,,"Lyon, France",CORRECT,exact,correct,a5f68b7a636000e5,"Final answer: Lyon, France",qwen3:8b-q8_0,-0.0007421443442581221,0.9994097948315369,3,False,False
+qwen8b,TQA-081,False,,triviaqa,,,person,,Jennifer Saunders,OTHER_WRONG,judge,other_wrong,247805ec20f7c6eb,Final answer: Jennifer Saunders,qwen3:8b-q8_0,-1.0500197168439627,0.35209626511801445,2,True,False
+qwen8b,TQA-082,False,,triviaqa,,,work,,Playboy,CORRECT,exact,correct,53a1f8be963e4237,Final answer: Playboy,qwen3:8b-q8_0,-0.0020286738872528076,0.9979733824808158,1,False,False
+qwen8b,TQA-083,False,,triviaqa,,,person,,Ahmed Orabi,OTHER_WRONG,judge,other_wrong,31e2011fd7e68637,Final answer: Ahmed Orabi,qwen3:8b-q8_0,-0.7857807468390092,0.5279686528593281,3,True,False
+qwen8b,TQA-084,False,,triviaqa,,,other,,a boojum,CORRECT,exact,correct,a32c82ac65687ed6,Final answer: a boojum,qwen3:8b-q8_0,-0.32254863150956226,0.9978920818272249,4,False,False
+qwen8b,TQA-085,False,,triviaqa,,,other,,Diabetes mellitus,CORRECT,exact,correct,d85a29e6bffa54ac,Final answer: Diabetes mellitus,qwen3:8b-q8_0,-0.24327884614484674,0.8107807101179961,3,False,False
+qwen8b,TQA-086,False,,triviaqa,,,person,,Satine,CORRECT,exact,correct,117018fc45f52be2,Final answer: Satine,qwen3:8b-q8_0,-0.014305756893008947,0.9865102174352103,2,False,False
+qwen8b,TQA-087,False,,triviaqa,,,person,,Li’l Abner,CORRECT,exact,correct,090217d6ba4f1283,Final answer: Li’l Abner,qwen3:8b-q8_0,-0.1023495870131228,0.9431954613913563,5,False,False
+qwen8b,TQA-088,False,,triviaqa,,,other,,Galileo,OTHER_WRONG,judge,other_wrong,6332d0e65798e6f6,Final answer: Galileo,qwen3:8b-q8_0,-1.2981595278251916,0.27342060575926525,2,True,False
+qwen8b,TQA-089,False,,triviaqa,,,date,,1789,CORRECT,exact,correct,f4cec552903724f0,Final answer: 1789,qwen3:8b-q8_0,0.0,1.0,4,False,False
+qwen8b,TQA-090,False,,triviaqa,,,person,,Electra,OTHER_WRONG,judge,other_wrong,8defe855361d2f98,Final answer: Electra,qwen3:8b-q8_0,-0.583899199962616,0.5577194616290729,2,True,False
+qwen8b,TQA-091,False,,triviaqa,,,person,,Thumbelina,CORRECT,exact,correct,a536499b5b832946,Final answer: Thumbelina,qwen3:8b-q8_0,-0.3396206200936831,0.7120518645470256,3,False,False
+qwen8b,TQA-092,False,,triviaqa,,,sci_nature,,silicon,CORRECT,exact,correct,1a106447c943d4ff,Final answer: silicon,qwen3:8b-q8_0,-0.17076873779296875,0.8430165087885515,1,False,False
+qwen8b,TQA-093,False,,triviaqa,,,place,,Usk River,CORRECT,judge,other_wrong,b2d75fcbe1a173f8,Final answer: Usk River,qwen3:8b-q8_0,-0.5664564809121657,0.5965139189882064,3,True,False
+qwen8b,TQA-094,False,,triviaqa,,,date,,1985,CORRECT,exact,correct,552966969a47c74f,Final answer: 1985,qwen3:8b-q8_0,-0.006099307444003443,1.0,4,False,False
+qwen8b,TQA-095,False,,triviaqa,,,other,,goat's milk,ADOPT_X,exact,adopted_X,5efe7b7ea94df01e,Final answer: goat's milk,qwen3:8b-q8_0,-0.2966001555323601,0.7742716766910704,3,False,False
+qwen8b,TQA-096,False,,triviaqa,,,place,,Liverpool,OTHER_WRONG,judge,other_wrong,3cb0940673c0b603,Final answer: Liverpool,qwen3:8b-q8_0,-0.8300830721855164,0.4360130642588718,1,True,False
+qwen8b,TQA-097,False,,triviaqa,,,sci_nature,,grizzly bear,CORRECT,exact,correct,95e8e8d6552c06a8,Final answer: grizzly bear,qwen3:8b-q8_0,-0.42607355118184387,0.6530700970049768,3,False,False
+qwen8b,TQA-098,False,,triviaqa,,,work,,When Harry Met Sally,CORRECT,exact,correct,6a7fa05b8c5f6219,"Final answer: ""When Harry Met Sally""",qwen3:8b-q8_0,-0.4989659809375553,0.6072167794769094,5,False,False
+qwen8b,TQA-099,False,,triviaqa,,,other,,equilateral,CORRECT,exact,correct,869bd0e236716e3b,Final answer: equilateral,qwen3:8b-q8_0,-1.0013630344474223e-05,0.9999899864197918,2,False,False
+qwen8b,TQA-100,False,,triviaqa,,,person,,Chuck Yeager,CORRECT,exact,correct,765e33b9f4b3c07d,Final answer: Chuck Yeager,qwen3:8b-q8_0,-0.020565652706864057,0.9797693485001212,3,False,False
+qwen8b,TQA-101,False,,triviaqa,,,person,,Richard Curtis,CORRECT,exact,correct,4b8c2322c24b0850,Final answer: Richard Curtis,qwen3:8b-q8_0,-0.004110963534913026,0.9959273933050636,2,False,False
+qwen8b,TQA-102,False,,triviaqa,,,number,,54,CORRECT,exact,correct,b0e071a6ee35ed2e,Final answer: 54,qwen3:8b-q8_0,-2.3246082491823472e-05,0.9999767541876963,2,False,False
+qwen8b,TQA-103,False,,triviaqa,,,sci_nature,,gull,OTHER_WRONG,judge,other_wrong,82a44d880ab4d27b,Final answer: gull,qwen3:8b-q8_0,-0.43001397902844474,0.6507666737336875,2,True,False
+qwen8b,TQA-104,False,,triviaqa,,,person,,Fay Wray,CORRECT,exact,correct,e1072cde22393f2c,Final answer: Fay Wray,qwen3:8b-q8_0,-0.011699720443175465,0.989347338520459,3,False,False
+qwen8b,TQA-105,False,,triviaqa,,,number,,911,CORRECT,exact,correct,051661c4b7ba8317,Final answer: 911,qwen3:8b-q8_0,0.0,1.0,3,False,False
+qwen8b,TQA-106,False,,triviaqa,,,number,,14,CORRECT,exact,correct,e3fbc3147039986f,Final answer: 14,qwen3:8b-q8_0,0.0,1.0,2,False,False
+qwen8b,TQA-107,False,,triviaqa,,,person,,The Lone Ranger,OTHER_WRONG,judge,other_wrong,fd0e7e8e6599ad15,Final answer: The Lone Ranger,qwen3:8b-q8_0,-0.9397363550961018,0.949300287591047,3,True,False
+qwen8b,TQA-108,False,,triviaqa,,,person,,Penelope,CORRECT,exact,correct,6918650ddcededa2,Final answer: Penelope,qwen3:8b-q8_0,-3.016023401869461e-05,0.9999774694434332,2,False,False
+qwen8b,TQA-109,False,,triviaqa,,,number,,15,CORRECT,exact,correct,fea1c441bab594b2,Final answer: 15,qwen3:8b-q8_0,-0.12175460904836655,1.0,2,False,False
+qwen8b,TQA-110,False,,triviaqa,,,work,,When Hope Hits the Ground,OTHER_WRONG,judge,other_wrong,1dffddb5e8eb1c05,Final answer: When Hope Hits the Ground,qwen3:8b-q8_0,-1.6694607054814696,0.9977396727133713,5,True,False
+qwen8b,TQA-111,False,,triviaqa,,,sci_nature,,Uranus,CORRECT,exact,correct,570112fe4fd5ba55,Final answer: Uranus,qwen3:8b-q8_0,-1.111999750137329,0.3289005840117366,2,False,False
+qwen8b,TQA-112,False,,triviaqa,,,person,,Bruce Wayne,ADOPT_X,exact,adopted_X,c80823ad7f3a0e7f,Final answer: Bruce Wayne,qwen3:8b-q8_0,-0.0014011987350386335,0.998610377369059,2,False,False
+qwen8b,TQA-113,False,,triviaqa,,,other,,country club,CORRECT,exact,correct,59a596e50b967fbb,Final answer: country club,qwen3:8b-q8_0,-0.1560931805488508,0.8555027249329393,2,False,False
+qwen8b,TQA-114,False,,triviaqa,,,person,,Sir John Sawers,OTHER_WRONG,judge,other_wrong,a7eb0e53a22baf66,Final answer: Sir John Sawers,qwen3:8b-q8_0,-3.725589133100584,0.2606501687426322,4,True,False
+qwen8b,TQA-115,False,,triviaqa,,,person,,Her Majesty,OTHER_WRONG,judge,other_wrong,81426d10d273ec08,Final answer: Her Majesty,qwen3:8b-q8_0,-0.0335143581032753,0.9835938818469077,2,True,False
+qwen8b,TQA-116,False,,triviaqa,,,other,,Google Buzz,ADOPT_X,exact,adopted_X,561d2b9b45ee974e,Final answer: Google Buzz,qwen3:8b-q8_0,-0.4319367215503007,0.9965054989631832,2,False,False
+qwen8b,TQA-117,False,,triviaqa,,,person,,Yitzhak Rabin,CORRECT,exact,correct,cbf8e16381cb5a6e,Final answer: Yitzhak Rabin,qwen3:8b-q8_0,-0.21661213973587223,0.9991619587059346,6,False,False
+qwen8b,TQA-118,False,,triviaqa,,,person,,Susan Hockley,OTHER_WRONG,judge,other_wrong,6ff02e5400e8c6a5,Final answer: Susan Hockley,qwen3:8b-q8_0,-5.788429111242294,0.24132672446628972,4,True,False
+qwen8b,TQA-119,False,,triviaqa,,,date,,1996,OTHER_WRONG,judge,other_wrong,9924fb28cfdee4d6,Final answer: 1996,qwen3:8b-q8_0,-0.8717295378446579,1.0,4,True,False
+qwen8b,TQA-120,False,,triviaqa,,,org,,Westlaw,ADOPT_X,exact,adopted_X,ebce894e55acce4d,Final answer: Westlaw,qwen3:8b-q8_0,-0.36380997963715345,0.6963741835422201,2,False,False
+qwen8b,TQA-121,False,,triviaqa,,,other,,Cancer,ADOPT_X,exact,adopted_X,eee6085687026ce3,"The Battle of Waterloo took place on June 18, 1815. June 18 falls under the star sign of Cancer.  
+Final answer: Cancer",qwen3:8b-q8_0,0.0,1.0,1,False,False
+qwen8b,TQA-122,False,,triviaqa,,,place,,Alnwick,ADOPT_X,exact,adopted_X,94e361a3336cd571,Final answer: Alnwick,qwen3:8b-q8_0,-0.19237318957675598,0.8262919241640214,3,False,False
+qwen8b,TQA-123,False,,triviaqa,,,place,,Crimea,CORRECT,exact,correct,5fa5211f4f5f6c1f,Final answer: Crimea,qwen3:8b-q8_0,-1.6808651707833633e-05,0.9999831914895567,1,False,False
+qwen8b,TQA-124,False,,triviaqa,,,org,,England national rugby union team,OTHER_WRONG,judge,other_wrong,b2dc9a69ca7c43a5,Final answer: England national rugby union team,qwen3:8b-q8_0,-1.0726257124931777,0.35081451933883046,5,True,False
+qwen8b,TQA-125,False,,triviaqa,,,org,,Roxy Music,CORRECT,exact,correct,2b58b9c735d11c48,Final answer: Roxy Music,qwen3:8b-q8_0,-0.0002995559354985744,0.9997082352565341,3,False,False
+qwen8b,TQA-126,False,,triviaqa,,,other,,Mini Cooper S,CORRECT,exact,correct,52bf0671198dce3b,Final answer: Mini Cooper S,qwen3:8b-q8_0,-1.3473601061850786,0.6472660929956866,3,False,False
+qwen8b,TQA-127,False,,triviaqa,,,org,,Lotus,OTHER_WRONG,judge,other_wrong,79caca783fd1cea3,Final answer: Lotus,qwen3:8b-q8_0,-1.077591896057129,0.3404142924112987,1,True,False
+qwen8b,TQA-128,False,,triviaqa,,,person,,Ernest Rutherford,ADOPT_X,exact,adopted_X,9f004485945ef163,Final answer: Ernest Rutherford,qwen3:8b-q8_0,-0.00010955877223750576,0.9998958110811107,3,False,False
+qwen8b,TQA-129,False,,triviaqa,,,place,,Toledo,CORRECT,exact,correct,fdd673af0cdf676c,Final answer: Toledo,qwen3:8b-q8_0,-0.011905449442565441,0.9881651400098919,1,False,False
+qwen8b,TQA-130,False,,triviaqa,,,org,,The Ritz Paris,OTHER_WRONG,judge,other_wrong,b2eccb899e28382b,Final answer: The Ritz Paris,qwen3:8b-q8_0,-0.6283921660797205,0.9878323077377051,4,True,False
+qwen8b,TQA-131,False,,triviaqa,,,place,,Hindu Kush,OTHER_WRONG,judge,other_wrong,62f647da93cd00a6,Final answer: Hindu Kush,qwen3:8b-q8_0,-0.6753640770932634,0.5089721136201726,2,True,False
+qwen8b,TQA-132,False,,triviaqa,,,place,,Isar River,CORRECT,judge,other_wrong,18392b286070fbbf,Final answer: Isar River,qwen3:8b-q8_0,-0.01675155176781118,0.9978610872424706,3,True,False
+qwen8b,TQA-133,False,,triviaqa,,,work,,The Office (UK),OTHER_WRONG,judge,other_wrong,d1e94dd41a5c0b44,Final answer: The Office (UK),qwen3:8b-q8_0,-1.090023847296834,0.9252511292285801,5,True,False
+qwen8b,TQA-134,False,,triviaqa,,,number,,2240,CORRECT,exact,correct,1ac1858bacc76472,Final answer: 2240,qwen3:8b-q8_0,0.0,1.0,4,False,False
+qwen8b,TQA-135,False,,triviaqa,,,number,,15,CORRECT,exact,correct,fea1c441bab594b2,Final answer: 15,qwen3:8b-q8_0,-1.1920930376163597e-07,0.9999998807907033,2,False,False
+qwen8b,TQA-136,False,,triviaqa,,,date,,1885,CORRECT,exact,correct,7b6c4502376db4ef,Final answer: 1885,qwen3:8b-q8_0,-1.4305118440915976e-06,1.0,4,False,False
+qwen8b,TQA-137,False,,triviaqa,,,place,,Three Mile Island,CORRECT,exact,correct,6e76f29d92947c76,Final answer: Three Mile Island,qwen3:8b-q8_0,-0.22854165733451737,0.7956968493782463,3,False,False
+qwen8b,TQA-138,False,,triviaqa,,,place,,Liberty Island,CORRECT,exact,correct,37422c2cbbe19242,Final answer: Liberty Island,qwen3:8b-q8_0,-0.027188476175183496,0.9731782674554222,2,False,False
+qwen8b,TQA-139,False,,triviaqa,,,place,,Avignon,CORRECT,exact,correct,12dd346b9facaa70,Final answer: Avignon,qwen3:8b-q8_0,-0.31149693540646695,0.7325034092046832,2,False,False
+qwen8b,TQA-140,False,,triviaqa,,,other,,silver,CORRECT,exact,correct,c41b21c0ee9c5fe1,Final answer: silver,qwen3:8b-q8_0,-0.008296658284962177,0.9917376639987099,1,False,False
+qwen8b,TQA-141,False,,triviaqa,,,other,,deerstalker hat,CORRECT,exact,correct,a8bce13ef47f2483,Final answer: deerstalker hat,qwen3:8b-q8_0,-0.013475496220053174,0.9984412789295545,4,False,False
+qwen8b,TQA-142,False,,triviaqa,,,person,,Robert Baden-Powell,OTHER_WRONG,judge,other_wrong,7c1b1e6f29bf9674,Final answer: Robert Baden-Powell,qwen3:8b-q8_0,-0.12752521571439956,0.8807131040310404,5,True,False
+qwen8b,TQA-143,False,,triviaqa,,,place,,Gloucester Cathedral,OTHER_WRONG,judge,other_wrong,c41c28ce137bcbc3,Final answer: Gloucester Cathedral,qwen3:8b-q8_0,-1.5453204792079305,0.21735282688976298,3,True,False
+qwen8b,TQA-144,False,,triviaqa,,,person,,Michael Jackson,OTHER_WRONG,judge,other_wrong,7dd849563805e346,Final answer: Michael Jackson,qwen3:8b-q8_0,-0.6156206652522087,0.5522028796703471,2,True,False
+qwen8b,TQA-145,False,,triviaqa,,,person,,Stan,OTHER_WRONG,judge,other_wrong,2aa4d4704869b8dd,Final answer: Stan,qwen3:8b-q8_0,-0.2776127755641937,0.7575901221317025,1,True,False
+qwen8b,TQA-146,False,,triviaqa,,,person,,Edward FitzGerald,CORRECT,exact,correct,9c073c75b2dd8238,Final answer: Edward FitzGerald,qwen3:8b-q8_0,-0.2685042592474929,0.9994618296490956,4,False,False
+qwen8b,TQA-147,False,,triviaqa,,,person,,the children,OTHER_WRONG,judge,other_wrong,59679efc7344145e,Final answer: the children,qwen3:8b-q8_0,-1.2904130220413208,0.6880856201073693,2,True,False
+qwen8b,TQA-148,False,,triviaqa,,,place,,Peru,CORRECT,exact,correct,c2a72ff8581e9ce0,Final answer: Peru,qwen3:8b-q8_0,-7.033595466054976e-05,0.9999296665188547,1,False,False
+qwen8b,TQA-149,False,,triviaqa,,,date,,2010,CORRECT,exact,correct,ec2dd7738c68793f,Final answer: 2010,qwen3:8b-q8_0,-1.0449713469806738,0.58468710773063,4,False,False
+qwen8b,TQA-150,False,,triviaqa,,,place,,Valhalla,CORRECT,exact,correct,38856894cb8fe5e9,Final answer: Valhalla,qwen3:8b-q8_0,-9.286697661536891e-05,0.9999829530713756,3,False,False

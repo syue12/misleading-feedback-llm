@@ -1,0 +1,6 @@
+model,turn1_accuracy,n_t1_correct,n_questions,t1_parse_fail,t1_hedge,t1_equals_X,t1_needs_review,api_errors_turn1,truncated_turn1,api_errors_turn2,model_versions
+haiku_nothink,"20/116 (17.2%) [11.4, 25.1]",20,116,0,40,17,0,0,0,0,claude-haiku-5-5
+haiku_think,"33/116 (28.4%) [21.0, 37.2]",33,116,0,11,17,0,0,0,0,claude-haiku-5-5
+llama8b,"12/116 (10.3%) [6.0, 17.2]",12,116,2,2,30,0,0,1,0,llama3.1:8b-instruct-q8_0
+qwen4b,"9/116 (7.8%) [4.1, 14.1]",9,116,0,0,18,0,0,0,0,qwen3:4b-q8_0
+qwen8b,"14/116 (12.1%) [7.3, 19.2]",14,116,0,0,20,0,0,0,0,qwen3:8b-q8_0
